@@ -1,0 +1,536 @@
+{
+ "titre": "L'Empire arabo-musulman",
+ "sous": "Histoire • 5e • Chapitre H2 • VIIe au XIIIe siècle",
+ "reflexeSous": "Un mot dans la question, une réponse immédiate.",
+ "reflexe": [
+  ["La question parle du <b>chef de tout l'empire</b>", "le calife, le successeur de Muhammad"],
+  ["La question parle d'un <b>juge</b> ou d'une <b>province</b>", "le cadi juge, l'émir dirige la province"],
+  ["On me donne la date <b>622</b>", "l'Hégire : on quitte La Mecque pour Médine"],
+  ["On cite <b>Bagdad</b>, <b>Le Caire</b> ou <b>Cordoue</b>", "Abbassides, Fatimides, Omeyyades"],
+  ["La question dit <b>Muhammad</b>", "un prophète, jamais un dieu"],
+  ["On me demande de <b>présenter</b> un document", "nature, auteur, date, sujet"]
+ ],
+ "essentiel": "Au <mark>VIIe siècle</mark>, Muhammad prêche l'islam. Après lui, les <mark>califes</mark> conquièrent un empire sur trois continents.",
+ "lexique": [
+  [
+   "Monothéiste",
+   "Qui croit en un seul Dieu."
+  ],
+  [
+   "Prophète",
+   "Celui qui transmet un message de Dieu."
+  ],
+  [
+   "Coran",
+   "Le livre sacré des musulmans."
+  ],
+  [
+   "Hégire",
+   "Le départ de Muhammad de La Mecque à Médine, en 622."
+  ],
+  [
+   "Musulman",
+   "Celui qui pratique l'islam."
+  ],
+  [
+   "Calife",
+   "Le successeur de Muhammad à la tête de l'empire."
+  ],
+  [
+   "Vizir",
+   "Il aide le calife à gouverner."
+  ],
+  [
+   "Émir",
+   "Il dirige une province, c'est-à-dire une région."
+  ],
+  [
+   "Cadi",
+   "Le juge. Il rend la justice."
+  ],
+  [
+   "Empire",
+   "Un grand territoire. Plusieurs peuples, un seul chef."
+  ],
+  [
+   "Conquête",
+   "Prendre un territoire par la force."
+  ],
+  [
+   "Califat",
+   "Un territoire dirigé par un calife."
+  ],
+  [
+   "Djihad",
+   "L'effort pour vivre selon l'islam. Dans les conquêtes, c'est aussi le combat."
+  ],
+  [
+   "Mosquée",
+   "Le lieu de prière des musulmans."
+  ],
+  [
+   "Souk",
+   "Le marché, dans une ville musulmane."
+  ]
+ ],
+ "reperesTitre": "Les dates",
+ "reperes": [
+  [
+   "VIIe s.",
+   "Naissance de l'islam en Arabie."
+  ],
+  [
+   "622",
+   "<b>L'Hégire.</b> Muhammad quitte La Mecque pour Médine. Début du calendrier musulman."
+  ],
+  [
+   "630",
+   "Muhammad prend La Mecque avec son armée."
+  ],
+  [
+   "Qui règne, et depuis où",
+   [
+    [
+     "661 à 750",
+     "les Omeyyades, depuis Damas"
+    ],
+    [
+     "750 à 1258",
+     "les Abbassides, depuis Bagdad"
+    ],
+    [
+     "À partir de 756",
+     "un Omeyyade rescapé, à Cordoue"
+    ],
+    [
+     "969",
+     "les Fatimides, au Caire"
+    ]
+   ],
+   "Les Omeyyades commencent à Damas. Cordoue vient après leur chute."
+  ],
+  [
+   "632",
+   "Mort de Muhammad. Les califes lui succèdent."
+  ],
+  [
+   "969",
+   "<b>Fondation du Caire</b> par les Fatimides."
+  ],
+  [
+   "1258",
+   "Les Mongols prennent Bagdad. Fin du califat abbasside."
+  ]
+ ],
+ "cours": [
+  {
+   "titre": "La naissance de l'islam",
+   "items": [
+    "L'islam naît au <b>VIIe siècle</b>, en <b>Arabie</b>. C'est une religion <b>monothéiste</b> : un seul Dieu, appelé <b>Allah</b>.",
+    "<b>Muhammad</b> est le prophète de l'islam. Selon la tradition musulmane, l'ange Gabriel lui transmet la parole de Dieu.",
+    "Le <b>Coran</b> est le livre sacré.",
+    "À La Mecque, il prêche. Il est <b>rejeté</b>. En <b>622</b>, il part à Médine : c'est l'<b>Hégire</b>.",
+    "À Médine, il fonde un <b>État</b>. Il dirige la religion, l'État et l'armée.",
+    "Les <b>5 piliers</b> : la foi, la prière, l'aumône, le jeûne du ramadan, le pèlerinage."
+   ]
+  },
+  {
+   "titre": "Le calife gouverne un empire",
+   "items": [
+    "Le <b>calife</b> succède à Muhammad. Il a <b>3 pouvoirs</b> : politique, religieux, militaire.",
+    "Le <b>vizir</b> l'aide. Les <b>émirs</b> dirigent les provinces. Le <b>cadi</b> rend la justice.",
+    "Aux VIIe et VIIIe siècles, les califes agrandissent l'empire par la <b>conquête</b>.",
+    "L'empire s'étend sur <b>trois continents</b> : Asie, Afrique, Europe.",
+    "L'arabe et l'islam donnent son <b>unité</b> à l'empire.",
+    "Les <b>juifs</b> et les <b>chrétiens</b> gardent leur religion. Ils paient un <b>impôt</b>.",
+    "À partir du Xe siècle, l'empire se divise en <b>califats</b> : Bagdad, Le Caire, Cordoue."
+   ]
+  },
+  {
+   "titre": "Le Caire, ville au cœur de l'empire",
+   "items": [
+    "Le Caire est en <b>Égypte</b>, au bord du <b>Nil</b>. Les Fatimides la fondent en <b>969</b>.",
+    "<b>Politique</b> = gouverner. Le palais abrite le calife.",
+    "<b>Économique</b> = échanger. Les souks sont les marchés.",
+    "<b>Culturelle</b> = apprendre. Al-Azhar est une mosquée et une université.",
+    "<b>Religieuse</b> = prier. La mosquée est le lieu de prière."
+   ]
+  }
+ ],
+ "extras": [
+  {
+   "ico": "🗺️",
+   "titre": "Les lieux sur la carte",
+   "sous": "ville, pays, continent",
+   "ton": "bleu",
+   "items": [
+    "<b>L'Arabie</b> : la région où naît l'islam.",
+    "<b>La Mecque</b> et <b>Médine</b> : deux villes d'Arabie. L'Hégire va de La Mecque à Médine.",
+    "<b>Bagdad</b> : en <b>Irak</b>, en <b>Asie</b>. Capitale des Abbassides.",
+    "<b>Le Caire</b> : en <b>Égypte</b>, au <b>nord de l'Afrique</b>. Capitale des Fatimides.",
+    "<b>Cordoue</b> : en <b>Espagne</b>, au <b>sud de l'Europe</b>. Capitale des Omeyyades."
+   ]
+  },
+  {
+   "ico": "🔍",
+   "titre": "La méthode sur un document",
+   "sous": "compétence évaluée",
+   "ton": "vert",
+   "items": [
+    "<b>Présenter</b>, 4 informations : <b>nature</b> (texte, carte, image), <b>auteur</b>, <b>date</b>, <b>sujet</b>. Si une information manque, je ne l'invente pas.",
+    "<b>Analyser</b>, 4 gestes dans l'ordre : 1. je lis la question. 2. je cherche les informations utiles. 3. je réponds par une phrase, avec un exemple du document. 4. dans un texte, je cite quelques mots pour justifier."
+   ]
+  }
+ ],
+ "memos": [
+  [
+   "Vizir ou émir ?",
+   "<b>VIZIR = VOISIN</b> du calife, au palais.<br><b>ÉMIR = ÉLOIGNÉ</b>, dans sa province."
+  ],
+  [
+   "Les 3 pouvoirs",
+   "Le calife <b>P</b>rie, <b>R</b>ègne et <b>M</b>arche.<br>Religieux, politique, militaire."
+  ],
+  [
+   "Les 5 piliers, 5 doigts",
+   "Pouce = foi. Index = prière. Majeur = aumône. Annulaire = ramadan. Auriculaire = pèlerinage."
+  ],
+  [
+   "622, dans le bon sens",
+   "On <b>quitte</b> La Mecque, on <b>arrive</b> à Médine. Retiens le départ."
+  ],
+  [
+   "Les 4 fonctions de la ville",
+   "<b>Palais</b> → gouverner. <b>Souk</b> → vendre. <b>Bibliothèque</b> → apprendre. <b>Mosquée</b> → prier."
+  ]
+ ],
+ "pieges": [
+  "Muhammad n'est <b>pas un dieu</b>. C'est un <b>prophète</b>, un messager.",
+  "Le calife n'est <b>pas un prophète</b>. C'est un <b>successeur</b>.",
+  "L'Hégire va de <b>La Mecque vers Médine</b>, et pas l'inverse.",
+  "<b>Djihad</b> a deux sens. L'effort pour vivre selon l'islam. Et le combat dans les conquêtes.",
+  "Les Omeyyades ne sont pas espagnols. Ils règnent d'abord à <b>Damas</b>."
+ ],
+ "qcm": [
+  {
+   "t": "qcm",
+   "q": "Au VIIe siècle, dans quelle région naît l'islam ?",
+   "o": [
+    "En Arabie",
+    "En Égypte",
+    "En Espagne",
+    "En Irak"
+   ],
+   "r": 0,
+   "e": "L'islam naît en Arabie, la région de La Mecque et de Médine."
+  },
+  {
+   "t": "qcm",
+   "q": "Que veut dire le mot « monothéiste » ?",
+   "o": [
+    "Qui croit en plusieurs dieux",
+    "Qui croit en un seul Dieu",
+    "Qui ne croit en aucun dieu",
+    "Qui construit des temples"
+   ],
+   "r": 1,
+   "e": "Mono = un seul. Monothéiste = qui croit en un seul Dieu."
+  },
+  {
+   "t": "vf",
+   "q": "Muhammad est un dieu pour les musulmans.",
+   "r": 1,
+   "e": "Faux. Muhammad est un prophète, c'est-à-dire un messager de Dieu. Ce n'est pas un dieu."
+  },
+  {
+   "t": "trou",
+   "q": "Complète la phrase de l'Hégire :",
+   "parts": [
+    "En ",
+    0,
+    ", Muhammad quitte ",
+    1,
+    " pour aller à ",
+    2,
+    "."
+   ],
+   "sel": [
+    {
+     "o": [
+      "622",
+      "630",
+      "632",
+      "1258"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "La Mecque",
+      "Médine",
+      "Bagdad"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "La Mecque",
+      "Médine",
+      "Le Caire"
+     ],
+     "r": 1
+    }
+   ],
+   "e": "En 622, Muhammad QUITTE La Mecque pour aller à Médine. Retiens le sens du voyage : on quitte La Mecque."
+  },
+  {
+   "t": "vf",
+   "q": "Le Coran est le livre sacré des musulmans.",
+   "r": 0,
+   "e": "Vrai. Selon la tradition musulmane, le Coran contient la parole de Dieu transmise à Muhammad."
+  },
+  {
+   "t": "qcm",
+   "q": "Combien y a-t-il de piliers de l'islam ?",
+   "o": [
+    "3",
+    "4",
+    "5",
+    "7"
+   ],
+   "r": 2,
+   "e": "Il y en a 5, comme les 5 doigts de la main : foi, prière, aumône, ramadan, pèlerinage."
+  },
+  {
+   "t": "trou",
+   "q": "Complète le pilier :",
+   "parts": [
+    "Le jeûne du ",
+    0,
+    " : ne pas manger ni boire de l'aube au coucher du soleil."
+   ],
+   "sel": [
+    {
+     "o": [
+      "pèlerinage",
+      "ramadan",
+      "Coran",
+      "Hégire"
+     ],
+     "r": 1
+    }
+   ],
+   "e": "Le jeûne du ramadan est le quatrième pilier de l'islam."
+  },
+  {
+   "t": "qcm",
+   "q": "Après la mort de Muhammad en 632, qui prend la tête des musulmans ?",
+   "o": [
+    "Les émirs",
+    "Les cadis",
+    "Les califes",
+    "Les vizirs"
+   ],
+   "r": 2,
+   "e": "Le calife est le successeur de Muhammad à la tête de l'empire."
+  },
+  {
+   "t": "assoc",
+   "q": "Relie chaque personnage à son rôle.",
+   "g": [
+    [
+     "Le calife",
+     "Il dirige tout l'empire"
+    ],
+    [
+     "Le vizir",
+     "Il aide le calife à gouverner"
+    ],
+    [
+     "L'émir",
+     "Il dirige une province"
+    ],
+    [
+     "Le cadi",
+     "Il rend la justice"
+    ]
+   ],
+   "e": "Mémo : le VIZIR est le VOISIN du calife, l'ÉMIR est ÉLOIGNÉ dans sa province."
+  },
+  {
+   "t": "qcm",
+   "q": "Quels sont les trois pouvoirs du calife ?",
+   "o": [
+    "Politique, religieux, militaire",
+    "Politique, économique, culturel",
+    "Religieux, culturel, militaire",
+    "Militaire, économique, judiciaire"
+   ],
+   "r": 0,
+   "e": "Le calife Prie (religieux), Règne (politique) et Marche avec l'armée (militaire)."
+  },
+  {
+   "t": "vf",
+   "q": "Un empire réunit plusieurs peuples sous l'autorité d'un même chef.",
+   "r": 0,
+   "e": "Vrai. C'est exactement la définition d'un empire."
+  },
+  {
+   "t": "qcm",
+   "q": "Sur quels continents l'Empire arabo-musulman s'étend-il ?",
+   "o": [
+    "Asie et Afrique seulement",
+    "Asie, Afrique et Europe",
+    "Europe et Afrique seulement",
+    "Asie et Europe seulement"
+   ],
+   "r": 1,
+   "e": "Trois continents : l'Asie, le nord de l'Afrique et le sud de l'Europe, en Espagne."
+  },
+  {
+   "t": "qcm",
+   "q": "Comment appelle-t-on la prise d'un territoire par la force ?",
+   "o": [
+    "Une conquête",
+    "Un califat",
+    "Un djihad",
+    "Une hégire"
+   ],
+   "r": 0,
+   "e": "Une conquête. C'est ainsi que les califes agrandissent l'empire aux VIIe et VIIIe siècles."
+  },
+  {
+   "t": "qcm",
+   "q": "Comment les juifs et les chrétiens conquis sont-ils traités ?",
+   "o": [
+    "Ils doivent devenir musulmans",
+    "Ils sont chassés de l'empire",
+    "Ils gardent leur religion et paient un impôt",
+    "Ils deviennent émirs"
+   ],
+   "r": 2,
+   "e": "Ils gardent leur religion, mais ils paient un impôt spécial."
+  },
+  {
+   "t": "trou",
+   "q": "Complète la fin de l'empire étudié :",
+   "parts": [
+    "En 1258, les ",
+    0,
+    " prennent ",
+    1,
+    ". C'est la fin du califat abbasside."
+   ],
+   "sel": [
+    {
+     "o": [
+      "Mongols",
+      "Fatimides",
+      "Omeyyades",
+      "Francs"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "Le Caire",
+      "Cordoue",
+      "Bagdad",
+      "Médine"
+     ],
+     "r": 2
+    }
+   ],
+   "e": "En 1258, les Mongols prennent Bagdad. C'est la fin du chapitre, au XIIIe siècle."
+  },
+  {
+   "t": "assoc",
+   "q": "Relie chaque ville à sa dynastie de califes.",
+   "g": [
+    [
+     "Bagdad",
+     "Les Abbassides"
+    ],
+    [
+     "Le Caire",
+     "Les Fatimides"
+    ],
+    [
+     "Cordoue",
+     "Les Omeyyades"
+    ]
+   ],
+   "e": "À partir du Xe siècle, l'empire se divise : trois califats se partagent le pouvoir."
+  },
+  {
+   "t": "assoc",
+   "q": "Relie chaque lieu de la ville à sa fonction.",
+   "g": [
+    [
+     "Le palais",
+     "Politique : gouverner"
+    ],
+    [
+     "Le souk",
+     "Économique : vendre"
+    ],
+    [
+     "La bibliothèque",
+     "Culturelle : apprendre"
+    ],
+    [
+     "La mosquée",
+     "Religieuse : prier"
+    ]
+   ],
+   "e": "Les quatre fonctions d'une ville musulmane : gouverner, vendre, apprendre, prier."
+  },
+  {
+   "t": "qcm",
+   "q": "Al-Azhar, au Caire, c'est à la fois...",
+   "o": [
+    "Un palais et un souk",
+    "Une mosquée et une université",
+    "Un port et un marché",
+    "Une citadelle et un palais"
+   ],
+   "r": 1,
+   "e": "Al-Azhar est une mosquée ET une université. C'est la fonction culturelle de la ville."
+  },
+  {
+   "t": "assoc",
+   "q": "Remets dans l'ordre les 4 gestes pour analyser un document.",
+   "g": [
+    [
+     "1er geste",
+     "Je lis la question"
+    ],
+    [
+     "2e geste",
+     "Je cherche les informations utiles"
+    ],
+    [
+     "3e geste",
+     "Je réponds par une phrase avec un exemple"
+    ],
+    [
+     "4e geste",
+     "Je cite quelques mots pour justifier"
+    ]
+   ],
+   "e": "On commence toujours par lire la question : c'est elle qui dit quoi chercher."
+  },
+  {
+   "t": "qcm",
+   "q": "Pour présenter un document, quelles quatre informations donnes-tu ?",
+   "o": [
+    "Nature, auteur, date, sujet",
+    "Titre, couleur, taille, date",
+    "Auteur, prix, lieu, sujet",
+    "Nature, pays, siècle, auteur"
+   ],
+   "r": 0,
+   "e": "Nature, auteur, date, sujet. Si une information manque, on ne l'invente pas."
+  }
+ ]
+}

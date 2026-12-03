@@ -1,0 +1,597 @@
+{
+ "titre": "Le vocabulaire du théâtre",
+ "sous": "Séquence 2 · séance 3, et les formes du comique",
+ "reflexeSous": "Reconnaître le mot juste en une question.",
+ "reflexe": [
+  [
+   "Un personnage parle, seul en scène",
+   "un <b>monologue</b>"
+  ],
+  [
+   "Il parle au public, les autres n'entendent pas",
+   "un <b>aparté</b>"
+  ],
+  [
+   "Une réplique très longue, sans être coupée",
+   "une <b>tirade</b>"
+  ],
+  [
+   "C'est écrit en italique et ce n'est pas dit",
+   "une <b>didascalie</b>"
+  ],
+  [
+   "On prend quelqu'un pour quelqu'un d'autre",
+   "un <b>quiproquo</b>"
+  ],
+  [
+   "Un retournement brutal de la situation",
+   "un <b>coup de théâtre</b>"
+  ]
+ ],
+ "essentiel": "Le théâtre s'écrit pour être <mark>joué</mark>. Des <mark>répliques</mark> à dire, des <mark>didascalies</mark> à suivre.",
+ "lexique": [
+  [
+   "Une pièce",
+   "L'œuvre de théâtre entière."
+  ],
+  [
+   "Un acte",
+   "Une grande partie de la pièce."
+  ],
+  [
+   "Une scène",
+   "Une partie d'un acte."
+  ],
+  [
+   "La scène (le lieu)",
+   "Le plateau où jouent les comédiens."
+  ],
+  [
+   "Une réplique",
+   "Ce que dit un personnage."
+  ],
+  [
+   "Une tirade",
+   "Une très longue réplique."
+  ],
+  [
+   "Un monologue",
+   "Un personnage seul se parle à lui-même."
+  ],
+  [
+   "Un aparté",
+   "Le personnage parle au public seulement."
+  ],
+  [
+   "Une didascalie",
+   "Une indication de jeu, jamais dite."
+  ],
+  [
+   "L'intrigue",
+   "L'histoire racontée par la pièce."
+  ],
+  [
+   "La scène d'exposition",
+   "La ou les premières scènes. Elles posent l'histoire."
+  ],
+  [
+   "Le dénouement",
+   "La fin. Les problèmes se règlent."
+  ],
+  [
+   "Un coup de théâtre",
+   "Un retournement brutal et inattendu."
+  ],
+  [
+   "Un quiproquo",
+   "On prend une personne pour une autre."
+  ],
+  [
+   "Une comédie",
+   "Une pièce qui fait rire. Fin heureuse."
+  ],
+  [
+   "Une tragédie",
+   "Une pièce grave. Fin malheureuse."
+  ],
+  [
+   "Un dramaturge",
+   "L'auteur qui écrit la pièce."
+  ],
+  [
+   "Le metteur en scène",
+   "Celui qui dirige les comédiens."
+  ],
+  [
+   "Une troupe",
+   "Le groupe des comédiens."
+  ],
+  [
+   "Les coulisses",
+   "L'espace caché derrière la scène."
+  ],
+  [
+   "Un accessoire",
+   "Un objet manipulé par le comédien."
+  ],
+  [
+   "Le décor",
+   "Ce qui représente le lieu sur scène."
+  ],
+  [
+   "Le spectateur",
+   "Celui qui regarde la pièce."
+  ],
+  [
+   "La double énonciation",
+   "Le personnage parle à l'autre et au public."
+  ]
+ ],
+ "reperesTitre": "Les repères clés",
+ "reperes": [
+  [
+   "De la pièce à la réplique",
+   [
+    [
+     "La pièce",
+     "l'œuvre entière"
+    ],
+    [
+     "L'acte",
+     "une grande partie"
+    ],
+    [
+     "La scène",
+     "une partie de l'acte"
+    ],
+    [
+     "La réplique",
+     "ce que dit un personnage"
+    ]
+   ],
+   "La scène change dès qu'un personnage entre ou sort."
+  ],
+  [
+   "Qui parle, et à qui",
+   [
+    [
+     "Une réplique",
+     "à un autre personnage"
+    ],
+    [
+     "Une tirade",
+     "longue, sans être coupée"
+    ],
+    [
+     "Un monologue",
+     "seul, à lui-même"
+    ],
+    [
+     "Un aparté",
+     "au public seulement"
+    ],
+    [
+     "Une didascalie",
+     "à personne : c'est écrit"
+    ]
+   ]
+  ],
+  [
+   "Les cinq formes du comique",
+   [
+    [
+     "de répétition",
+     "une phrase revient sans cesse"
+    ],
+    [
+     "de caractère",
+     "un défaut poussé à l'extrême"
+    ],
+    [
+     "de situation",
+     "quiproquo, personnage caché, hasard"
+    ],
+    [
+     "de mots",
+     "jeux de mots, jurons, exagérations"
+    ],
+    [
+     "de geste",
+     "coups, chutes, grimaces"
+    ]
+   ],
+   "Souvent, le public en sait plus que le personnage."
+  ],
+  [
+   "Les deux grands genres",
+   [
+    [
+     "La comédie",
+     "on rit, la fin est heureuse"
+    ],
+    [
+     "La tragédie",
+     "on pleure, la fin est malheureuse"
+    ]
+   ]
+  ]
+ ],
+ "extras": [
+  {
+   "ico": "✍️",
+   "titre": "Trouver la forme du comique",
+   "sous": "la méthode, en trois questions",
+   "ton": "vert",
+   "items": [
+    "<b>1.</b> Est-ce que quelque chose <b>revient</b> ? Alors répétition.",
+    "<b>2.</b> Est-ce le <b>corps</b> qui fait rire ? Alors geste.",
+    "<b>3.</b> Est-ce un <b>défaut</b> du personnage ? Alors caractère.",
+    "Sinon, regarde les <b>mots</b> eux-mêmes, puis la <b>situation</b>.",
+    "Une même réplique peut cumuler deux formes. C'est normal."
+   ]
+  }
+ ],
+ "cours": [
+  {
+   "titre": "Comment une pièce est construite",
+   "items": [
+    "Une pièce se découpe le plus souvent en <b>actes</b>.",
+    "Chaque acte se découpe en <b>scènes</b>.",
+    "On change de scène quand un personnage entre ou sort.",
+    "La <b>scène d'exposition</b> ouvre la pièce.",
+    "Elle présente les personnages, le lieu et le problème.",
+    "Le <b>dénouement</b> ferme la pièce.",
+    "Entre les deux, un <b>coup de théâtre</b> peut tout renverser."
+   ]
+  },
+  {
+   "titre": "Comment les personnages parlent",
+   "items": [
+    "La <b>réplique</b> est la prise de parole ordinaire.",
+    "La <b>tirade</b> est une réplique très longue.",
+    "Le <b>monologue</b> se dit seul en scène.",
+    "L'<b>aparté</b> se dit au public. Les autres n'entendent pas.",
+    "La <b>didascalie</b> n'est pas dite.",
+    "Elle indique les gestes, le ton, les entrées, les sorties.",
+    "On la reconnaît : elle est souvent en <b>italique</b>.",
+    "Le personnage parle à l'autre <b>et</b> au public : c'est la <b>double énonciation</b>."
+   ]
+  },
+  {
+   "titre": "Les cinq formes du comique",
+   "items": [
+    "Le comique de <b>répétition</b> : une phrase revient sans cesse.",
+    "Le comique de <b>caractère</b> : un défaut poussé à l'extrême.",
+    "Le comique de <b>situation</b> : quiproquo, personnage caché, hasard.",
+    "Souvent, le public en sait plus que le personnage.",
+    "Le comique de <b>mots</b> : jeux de mots, jurons, exagérations.",
+    "Le comique de <b>geste</b> : coups, chutes, grimaces."
+   ]
+  },
+  {
+   "titre": "Du texte à la scène",
+   "items": [
+    "Le <b>dramaturge</b> écrit la pièce.",
+    "Le <b>metteur en scène</b> dirige les comédiens.",
+    "La <b>troupe</b> réunit les comédiens.",
+    "Le <b>décor</b> montre le lieu.",
+    "Les <b>accessoires</b> sont les objets manipulés.",
+    "Les <b>coulisses</b> restent cachées au public.",
+    "Le <b>spectateur</b> regarde, rit, et parfois en sait plus."
+   ]
+  }
+ ],
+ "memos": [
+  [
+   "Comme Molière Grimace Sans Retenue",
+   "<b>C</b>aractère, <b>M</b>ots, <b>G</b>este, <b>S</b>ituation, <b>R</b>épétition.<br>Les cinq formes du comique."
+  ],
+  [
+   "Didascalie : écrit, pas dit",
+   "Elle donne le geste et le ton.<br>Le comédien ne la prononce jamais."
+  ],
+  [
+   "Mono veut dire seul",
+   "Le monologue se dit seul en scène.<br>L'aparté a du monde autour."
+  ],
+  [
+   "A-part, pour le public",
+   "L'aparté est dit à part.<br>Les autres personnages n'entendent pas."
+  ],
+  [
+   "Le grand contient le petit",
+   "La pièce contient les actes.<br>L'acte contient les scènes."
+  ],
+  [
+   "Comédie ou tragédie",
+   "Comédie : on rit, fin heureuse.<br>Tragédie : on pleure, fin malheureuse."
+  ]
+ ],
+ "pieges": [
+  "Ne confonds pas acte et scène. L'acte est le plus grand.",
+  "La didascalie ne se prononce jamais à voix haute.",
+  "Le monologue est seul. L'aparté a du monde autour.",
+  "Une tirade reste une réplique. Elle est seulement très longue.",
+  "Le quiproquo est un comique de situation, pas de mots.",
+  "Le dramaturge écrit. Le metteur en scène dirige.",
+  "Le comique de caractère vise un défaut, pas un geste.",
+  "La scène d'exposition est la première, pas la plus belle.",
+  "Le mot scène a deux sens : une partie d'acte, ou le plateau."
+ ],
+ "qcm": [
+  {
+   "t": "qcm",
+   "q": "Une pièce de théâtre se découpe d'abord en...",
+   "o": [
+    "actes",
+    "répliques",
+    "tirades",
+    "didascalies"
+   ],
+   "r": 0,
+   "e": "La pièce se découpe en actes. Chaque acte se découpe ensuite en scènes."
+  },
+  {
+   "t": "qcm",
+   "q": "Quand change-t-on de scène ?",
+   "o": [
+    "Quand un personnage entre ou sort",
+    "Quand le décor change",
+    "Toutes les dix répliques",
+    "Quand le public applaudit"
+   ],
+   "r": 0,
+   "e": "L'entrée ou la sortie d'un personnage marque une nouvelle scène."
+  },
+  {
+   "t": "qcm",
+   "q": "Comment s'appelle une indication de jeu que le comédien ne dit pas ?",
+   "o": [
+    "Une didascalie",
+    "Une réplique",
+    "Un aparté",
+    "Une tirade"
+   ],
+   "r": 0,
+   "e": "La didascalie indique les gestes, le ton ou les déplacements. Elle est écrite, jamais dite."
+  },
+  {
+   "t": "vf",
+   "q": "Un monologue se dit quand le personnage est seul en scène.",
+   "r": 0,
+   "e": "Vrai. Mono veut dire seul. Le personnage se parle à lui-même."
+  },
+  {
+   "t": "vf",
+   "q": "Dans un aparté, tous les autres personnages entendent ce qui est dit.",
+   "r": 1,
+   "e": "Faux. L'aparté est destiné au public seul. Les autres personnages n'entendent pas."
+  },
+  {
+   "t": "qcm",
+   "q": "Une tirade, c'est...",
+   "o": [
+    "une réplique très longue",
+    "une indication de mise en scène",
+    "un objet du décor",
+    "la fin de la pièce"
+   ],
+   "r": 0,
+   "e": "La tirade reste une réplique. Elle est simplement très longue et non interrompue."
+  },
+  {
+   "t": "qcm",
+   "q": "La scène d'exposition sert à...",
+   "o": [
+    "présenter les personnages et le problème",
+    "faire rire le public",
+    "terminer la pièce",
+    "changer le décor"
+   ],
+   "r": 0,
+   "e": "L'exposition ouvre la pièce. Elle présente les personnages, le lieu et l'intrigue."
+  },
+  {
+   "t": "qcm",
+   "q": "Le dénouement se trouve...",
+   "o": [
+    "à la fin de la pièce",
+    "au début",
+    "au milieu de l'acte I",
+    "dans les coulisses"
+   ],
+   "r": 0,
+   "e": "Le dénouement est la fin. Les problèmes posés au début se règlent."
+  },
+  {
+   "t": "trou",
+   "q": "Complète avec le bon mot :",
+   "parts": [
+    "Un retournement brutal de situation s'appelle un ",
+    0,
+    ". Prendre une personne pour une autre, c'est un ",
+    1,
+    "."
+   ],
+   "sel": [
+    {
+     "o": [
+      "coup de théâtre",
+      "dénouement",
+      "aparté"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "monologue",
+      "quiproquo",
+      "décor"
+     ],
+     "r": 1
+    }
+   ],
+   "e": "Le coup de théâtre renverse la situation. Le quiproquo est une confusion de personne."
+  },
+  {
+   "t": "assoc",
+   "q": "Associe chaque mot à sa définition.",
+   "g": [
+    [
+     "Une didascalie",
+     "Une indication de jeu"
+    ],
+    [
+     "Un monologue",
+     "Un personnage seul qui parle"
+    ],
+    [
+     "Une tirade",
+     "Une réplique très longue"
+    ],
+    [
+     "Un aparté",
+     "Une parole pour le public"
+    ]
+   ],
+   "e": "Ces quatre mots décrivent des façons différentes de prendre la parole au théâtre."
+  },
+  {
+   "t": "qcm",
+   "q": "Une phrase qui revient sans cesse relève du comique de...",
+   "o": [
+    "répétition",
+    "caractère",
+    "geste",
+    "situation"
+   ],
+   "r": 0,
+   "e": "C'est le comique de répétition. Le retour de la phrase finit par faire rire."
+  },
+  {
+   "t": "qcm",
+   "q": "Un personnage si avare qu'il oublie son fils relève du comique de...",
+   "o": [
+    "caractère",
+    "mots",
+    "geste",
+    "répétition"
+   ],
+   "r": 0,
+   "e": "Le comique de caractère repose sur un défaut poussé à l'extrême."
+  },
+  {
+   "t": "qcm",
+   "q": "Un personnage est caché. L'autre parle de lui sans le savoir. C'est du comique de...",
+   "o": [
+    "situation",
+    "mots",
+    "caractère",
+    "geste"
+   ],
+   "r": 0,
+   "e": "Le public voit ce que le personnage ignore. C'est la situation qui fait rire."
+  },
+  {
+   "t": "qcm",
+   "q": "Des coups de bâton et des grimaces relèvent du comique de...",
+   "o": [
+    "geste",
+    "mots",
+    "situation",
+    "caractère"
+   ],
+   "r": 0,
+   "e": "Le comique de geste passe par le corps : coups, chutes, grimaces."
+  },
+  {
+   "t": "trou",
+   "q": "Complète les deux formes du comique :",
+   "parts": [
+    "Des jurons et des exclamations exagérées : comique de ",
+    0,
+    ". Un quiproquo : comique de ",
+    1,
+    "."
+   ],
+   "sel": [
+    {
+     "o": [
+      "mots",
+      "geste",
+      "caractère"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "répétition",
+      "situation",
+      "mots"
+     ],
+     "r": 1
+    }
+   ],
+   "e": "Les jurons jouent sur les mots. Le quiproquo est une confusion : c'est la situation qui fait rire."
+  },
+  {
+   "t": "vf",
+   "q": "Une comédie se termine généralement de façon heureuse.",
+   "r": 0,
+   "e": "Vrai. La comédie fait rire et se termine bien. La tragédie se termine mal."
+  },
+  {
+   "t": "qcm",
+   "q": "Qui dirige les comédiens pendant les répétitions ?",
+   "o": [
+    "Le metteur en scène",
+    "Le dramaturge",
+    "Le spectateur",
+    "L'accessoiriste"
+   ],
+   "r": 0,
+   "e": "Le dramaturge écrit le texte. Le metteur en scène dirige le jeu des comédiens."
+  },
+  {
+   "t": "assoc",
+   "q": "Associe chaque mot au bon domaine.",
+   "g": [
+    [
+     "Les coulisses",
+     "L'espace caché"
+    ],
+    [
+     "Le décor",
+     "Le lieu représenté"
+    ],
+    [
+     "Un accessoire",
+     "Un objet manipulé"
+    ],
+    [
+     "La troupe",
+     "Le groupe des comédiens"
+    ]
+   ],
+   "e": "Ces quatre mots servent à décrire la représentation, pas le texte."
+  },
+  {
+   "t": "vf",
+   "q": "Le dramaturge et le metteur en scène sont forcément la même personne.",
+   "r": 1,
+   "e": "Faux. Le dramaturge écrit la pièce. Le metteur en scène la monte, souvent bien plus tard."
+  },
+  {
+   "t": "qcm",
+   "q": "Dans une pièce, l'intrigue désigne...",
+   "o": [
+    "l'histoire racontée",
+    "le décor",
+    "la liste des personnages",
+    "la dernière scène"
+   ],
+   "r": 0,
+   "e": "L'intrigue est l'histoire : ce qui se noue, se complique, puis se dénoue."
+  }
+ ]
+}

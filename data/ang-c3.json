@@ -1,0 +1,679 @@
+{
+ "titre": "Londres, le Royaume-Uni et New York",
+ "sous": "Anglais • 5e • Civilisation et vocabulaire de la ville",
+ "reflexeSous": "La question posée, et la réponse attendue.",
+ "reflexe": [
+  ["On me demande la <b>capitale du Royaume-Uni</b>", "<b>London is the capital of the UK.</b>"],
+  ["On me demande ce qu'est <b>Big Ben</b>", "la <b>cloche</b>, pas la tour : the Elizabeth Tower"],
+  ["On me demande les <b>nations du Royaume-Uni</b>", "<b>quatre</b> : England, Scotland, Wales, Northern Ireland"],
+  ["On me parle des <b>taxis</b>", "<b>black cabs</b> à Londres, <b>yellow taxis</b> à New York"],
+  ["On me demande la <b>statue de la Liberté</b>", "un cadeau de la <b>France</b>, inauguré en <b>1886</b>"],
+  ["Je dis ce qu'il y a dans la ville", "<b>there is</b> + singulier, <b>there are</b> + pluriel"]
+ ],
+ "essentiel": "Je sais présenter <mark>Londres</mark> et <mark>New York</mark>. Je dis ce qu'il y a dans une ville avec <mark>there is</mark> et <mark>there are</mark>.",
+ "vocab": [
+  [
+   "London",
+   "Londres",
+   [
+    [
+     "London",
+     "Londres"
+    ],
+    [
+     "Big Ben",
+     "une célèbre cloche"
+    ],
+    [
+     "Buckingham Palace",
+     "le palais de Buckingham"
+    ],
+    [
+     "a royal residence",
+     "une résidence royale"
+    ],
+    [
+     "a red bus",
+     "un bus rouge"
+    ],
+    [
+     "a double-decker bus",
+     "un bus à impériale"
+    ],
+    [
+     "a black cab",
+     "un taxi noir londonien"
+    ],
+    [
+     "a taxi / a cab",
+     "un taxi"
+    ],
+    [
+     "a palace",
+     "un palais"
+    ],
+    [
+     "a statue",
+     "une statue"
+    ]
+   ]
+  ],
+  [
+   "The United Kingdom",
+   "Le Royaume-Uni",
+   [
+    [
+     "the UK",
+     "le Royaume-Uni"
+    ],
+    [
+     "British",
+     "britannique"
+    ],
+    [
+     "the Union Jack",
+     "le drapeau britannique"
+    ],
+    [
+     "England",
+     "l'Angleterre"
+    ],
+    [
+     "Scotland",
+     "l'Écosse"
+    ],
+    [
+     "Wales",
+     "le pays de Galles"
+    ],
+    [
+     "Northern Ireland",
+     "l'Irlande du Nord"
+    ],
+    [
+     "a tourist",
+     "un touriste"
+    ],
+    [
+     "the King / the Queen",
+     "le roi / la reine"
+    ]
+   ]
+  ],
+  [
+   "New York",
+   "New York",
+   [
+    [
+     "New York City",
+     "la ville de New York"
+    ],
+    [
+     "the USA",
+     "les États-Unis"
+    ],
+    [
+     "American",
+     "américain"
+    ],
+    [
+     "a yellow taxi",
+     "un taxi jaune"
+    ],
+    [
+     "the Statue of Liberty",
+     "la statue de la Liberté"
+    ],
+    [
+     "the American flag",
+     "le drapeau américain"
+    ],
+    [
+     "a skyscraper",
+     "un gratte-ciel"
+    ],
+    [
+     "famous",
+     "célèbre"
+    ]
+   ]
+  ],
+  [
+   "In the city",
+   "Dans la ville",
+   [
+    [
+     "a church",
+     "une église"
+    ],
+    [
+     "a clock",
+     "une horloge"
+    ],
+    [
+     "a bell",
+     "une cloche"
+    ],
+    [
+     "a flag",
+     "un drapeau"
+    ],
+    [
+     "a mansion",
+     "une grande demeure"
+    ],
+    [
+     "a flat / an apartment",
+     "un appartement"
+    ],
+    [
+     "a desk",
+     "un bureau"
+    ],
+    [
+     "a company",
+     "une entreprise"
+    ],
+    [
+     "a road",
+     "une route"
+    ],
+    [
+     "a bumpy road",
+     "une route bosselée"
+    ],
+    [
+     "a mountain",
+     "une montagne"
+    ]
+   ]
+  ],
+  [
+   "Travelling",
+   "Voyager",
+   [
+    [
+     "a suitcase",
+     "une valise"
+    ],
+    [
+     "luggage",
+     "des bagages"
+    ],
+    [
+     "a floatie",
+     "une bouée"
+    ],
+    [
+     "to catch",
+     "attraper, prendre"
+    ],
+    [
+     "available",
+     "disponible"
+    ],
+    [
+     "a schedule / a timetable",
+     "un emploi du temps"
+    ]
+   ]
+  ]
+ ],
+ "reperesTitre": "Les repères à retenir",
+ "reperes": [
+  [
+   "Le Royaume-Uni",
+   "Quatre nations : <b>England, Scotland, Wales, Northern Ireland</b>."
+  ],
+  [
+   "La capitale",
+   "<b>London is the capital of the United Kingdom.</b>"
+  ],
+  [
+   "Le drapeau",
+   "Le drapeau britannique s'appelle <b>the Union Jack</b>."
+  ],
+  [
+   "Big Ben",
+   "Big Ben est le nom de la <b>grande cloche</b>, pas de la tour."
+  ],
+  [
+   "La tour",
+   "La tour s'appelle <b>the Elizabeth Tower</b> depuis <b>2012</b>."
+  ],
+  [
+   "Buckingham Palace",
+   "C'est la <b>résidence royale</b> à Londres."
+  ],
+  [
+   "Les transports de Londres",
+   "<b>Red double-decker buses</b> et <b>black cabs</b>."
+  ],
+  [
+   "New York",
+   "<b>New York is in the USA.</b> Les taxis y sont <b>jaunes</b>."
+  ],
+  [
+   "La statue de la Liberté",
+   "Un cadeau de la <b>France</b>, inauguré en <b>1886</b>."
+  ],
+  [
+   "There is / There are",
+   "<b>There is</b> + singulier. <b>There are</b> + pluriel."
+  ]
+ ],
+ "cours": [
+  {
+   "titre": "Londres",
+   "items": [
+    "<b>London is the capital of the United Kingdom.</b>",
+    "C'est la plus grande ville du pays.",
+    "<b>Big Ben</b> est le nom de la grande cloche.",
+    "Beaucoup de gens appellent la tour Big Ben.",
+    "En réalité, la tour s'appelle <b>the Elizabeth Tower</b>.",
+    "Elle porte ce nom depuis <b>2012</b>.",
+    "<b>Buckingham Palace</b> est la résidence royale.",
+    "Les bus de Londres sont <b>rouges</b> et à deux étages.",
+    "On les appelle <b>double-decker buses</b>.",
+    "Les taxis de Londres sont noirs : <b>black cabs</b>."
+   ]
+  },
+  {
+   "titre": "Le Royaume-Uni",
+   "items": [
+    "Le Royaume-Uni se dit <b>the United Kingdom</b>.",
+    "On l'abrège en <b>the UK</b>.",
+    "Il réunit <b>quatre</b> nations.",
+    "<b>England</b>, l'Angleterre.",
+    "<b>Scotland</b>, l'Écosse.",
+    "<b>Wales</b>, le pays de Galles.",
+    "<b>Northern Ireland</b>, l'Irlande du Nord.",
+    "L'adjectif est <b>British</b>, britannique.",
+    "Le drapeau s'appelle <b>the Union Jack</b>.",
+    "Le chef de l'État est un roi ou une reine."
+   ]
+  },
+  {
+   "titre": "New York",
+   "items": [
+    "<b>New York City is in the USA.</b>",
+    "Ce n'est pas la capitale des États-Unis.",
+    "Les taxis de New York sont <b>jaunes</b>.",
+    "<b>Yellow taxis are famous.</b>",
+    "La <b>Statue of Liberty</b> domine le port.",
+    "C'est un cadeau de la <b>France</b>.",
+    "Elle a été inaugurée en <b>1886</b>.",
+    "Les gratte-ciel se disent <b>skyscrapers</b>.",
+    "Le drapeau américain se dit <b>the American flag</b>.",
+    "Londres a des taxis noirs, New York des taxis jaunes."
+   ]
+  },
+  {
+   "titre": "There is et There are",
+   "items": [
+    "Pour dire ce qu'il y a, j'utilise <b>there</b>.",
+    "<b>There is</b> + une seule chose.",
+    "<b>There is a clock in the tower.</b>",
+    "<b>There are</b> + plusieurs choses.",
+    "<b>There are red buses in London.</b>",
+    "Je regarde le nom qui suit, pas le reste.",
+    "La négation : <b>There isn't a TV.</b>",
+    "Au pluriel : <b>There aren't three books.</b>",
+    "La question : <b>Is there a park?</b>",
+    "Au pluriel : <b>Are there two windows?</b>"
+   ]
+  }
+ ],
+ "extras": [
+  {
+   "ico": "🔍",
+   "titre": "Présenter une ville en 5 phrases",
+   "sous": "la trame à réutiliser pour Londres ou New York",
+   "ton": "vert",
+   "items": [
+    "<b>1.</b> London is the capital of the UK.",
+    "<b>2.</b> There are red double-decker buses.",
+    "<b>3.</b> There is a famous bell called Big Ben.",
+    "<b>4.</b> Tourists visit Buckingham Palace.",
+    "<b>5.</b> I would like to visit London."
+   ]
+  }
+ ],
+ "memos": [
+  [
+   "Big Ben sonne, il ne mesure pas l'heure",
+   "Big Ben est la <b>cloche</b>.<br>La tour, c'est <b>the Elizabeth Tower</b>."
+  ],
+  [
+   "Londres en noir, New York en jaune",
+   "<b>Black cabs</b> à Londres.<br><b>Yellow taxis</b> à New York."
+  ],
+  [
+   "Le UK, c'est 4",
+   "<b>E</b>ngland, <b>S</b>cotland, <b>W</b>ales, <b>N</b>orthern Ireland.<br>Quatre nations, un seul royaume."
+  ],
+  [
+   "IS pour un, ARE pour plusieurs",
+   "<b>There is</b> a cat.<br><b>There are</b> three cats."
+  ],
+  [
+   "Je regarde le nom qui suit",
+   "Le verbe s'accorde avec ce qui vient <b>après</b>.<br>a cat &rarr; is. three cats &rarr; are."
+  ],
+  [
+   "Liberty vient de France",
+   "Un cadeau français, inauguré en <b>1886</b>.<br>Elle veille sur le port de New York."
+  ]
+ ],
+ "pieges": [
+  "<b>✗ There is two windows.</b> &rarr; <b>✓ There are two windows.</b> Deux fenêtres, donc are.",
+  "<b>✗ There are a cat.</b> &rarr; <b>✓ There is a cat.</b> Un seul chat, donc is.",
+  "<b>✗ There have a park.</b> &rarr; <b>✓ There is a park.</b> On n'utilise jamais have ici.",
+  "<b>✗ It has three books on the table.</b> &rarr; <b>✓ There are three books on the table.</b>",
+  "<b>✗ There aren't a TV.</b> &rarr; <b>✓ There isn't a TV.</b> Un seul objet, donc isn't.",
+  "<b>✗ Big Ben is a tower.</b> &rarr; <b>✓ Big Ben is a bell.</b> La tour s'appelle the Elizabeth Tower.",
+  "<b>✗ London is the capital of England only.</b> &rarr; <b>✓ London is the capital of the UK.</b>",
+  "<b>✗ New York is the capital of the USA.</b> &rarr; <b>✓ Washington D.C. is the capital.</b>",
+  "<b>✗ I live at London.</b> &rarr; <b>✓ I live in London.</b> On habite <b>in</b> une ville."
+ ],
+ "qcm": [
+  {
+   "t": "qcm",
+   "q": "Big Ben est le nom de quoi exactement ?",
+   "o": [
+    "la grande cloche",
+    "la tour",
+    "l'horloge",
+    "le palais"
+   ],
+   "r": 0,
+   "e": "Big Ben est le nom de la grande cloche. La tour s'appelle the Elizabeth Tower."
+  },
+  {
+   "t": "vf",
+   "q": "Le drapeau du Royaume-Uni s'appelle the Union Jack.",
+   "r": 0,
+   "e": "Vrai. Le drapeau britannique s'appelle the Union Jack."
+  },
+  {
+   "t": "qcm",
+   "q": "Quelles nations forment le Royaume-Uni ?",
+   "o": [
+    "England, Scotland, Wales et Northern Ireland",
+    "England, Ireland, Wales et Scotland",
+    "England, Scotland et Wales",
+    "England et Scotland"
+   ],
+   "r": 0,
+   "e": "Le Royaume-Uni compte quatre nations. C'est l'Irlande du Nord qui en fait partie."
+  },
+  {
+   "t": "qcm",
+   "q": "Comment dit-on « britannique » ?",
+   "o": [
+    "British",
+    "Britannic",
+    "Britishman",
+    "Britain"
+   ],
+   "r": 0,
+   "e": "L'adjectif est British. Britain est le nom du territoire."
+  },
+  {
+   "t": "qcm",
+   "q": "De quelle couleur sont les taxis de New York ?",
+   "o": [
+    "jaunes",
+    "noirs",
+    "rouges",
+    "bleus"
+   ],
+   "r": 0,
+   "e": "Les taxis de New York sont jaunes. Ceux de Londres sont noirs."
+  },
+  {
+   "t": "trou",
+   "q": "Complète la présentation de Londres :",
+   "parts": [
+    "In London there ",
+    0,
+    " red buses. There ",
+    1,
+    " a famous bell."
+   ],
+   "sel": [
+    {
+     "o": [
+      "are",
+      "is",
+      "be"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "is",
+      "are",
+      "be"
+     ],
+     "r": 0
+    }
+   ],
+   "e": "Buses est au pluriel, donc there are. A bell est au singulier, donc there is."
+  },
+  {
+   "t": "qcm",
+   "q": "Que veut dire « a double-decker bus » ?",
+   "o": [
+    "un bus à impériale",
+    "un bus scolaire",
+    "un bus de nuit",
+    "un bus de tourisme"
+   ],
+   "r": 0,
+   "e": "Un double-decker bus a deux étages. C'est le bus rouge typique de Londres."
+  },
+  {
+   "t": "vf",
+   "q": "Buckingham Palace est une résidence royale.",
+   "r": 0,
+   "e": "Vrai. C'est la résidence royale à Londres."
+  },
+  {
+   "t": "qcm",
+   "q": "Qui a offert la statue de la Liberté aux États-Unis ?",
+   "o": [
+    "la France",
+    "le Royaume-Uni",
+    "l'Italie",
+    "l'Espagne"
+   ],
+   "r": 0,
+   "e": "C'est un cadeau de la France. Elle a été inaugurée en 1886."
+  },
+  {
+   "t": "trou",
+   "q": "Complète la phrase sur New York :",
+   "parts": [
+    "The Statue of Liberty is ",
+    0,
+    " New York. It was a gift from ",
+    1,
+    "."
+   ],
+   "sel": [
+    {
+     "o": [
+      "in",
+      "at",
+      "on"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "France",
+      "England",
+      "Spain"
+     ],
+     "r": 0
+    }
+   ],
+   "e": "On dit in New York. Et la statue est un cadeau de la France."
+  },
+  {
+   "t": "qcm",
+   "q": "Que veut dire « a black cab » ?",
+   "o": [
+    "un taxi noir de Londres",
+    "un bus noir",
+    "une voiture de police",
+    "un camion"
+   ],
+   "r": 0,
+   "e": "A cab est un taxi. Les taxis de Londres sont noirs."
+  },
+  {
+   "t": "assoc",
+   "q": "Relie chaque mot à sa traduction.",
+   "g": [
+    [
+     "a church",
+     "une église"
+    ],
+    [
+     "a flag",
+     "un drapeau"
+    ],
+    [
+     "a suitcase",
+     "une valise"
+    ],
+    [
+     "a mansion",
+     "une grande demeure"
+    ]
+   ],
+   "e": "Quatre mots utiles pour décrire un lieu ou un voyage."
+  },
+  {
+   "t": "qcm",
+   "q": "Comment dit-on « Il y a trois chambres » ?",
+   "o": [
+    "There are three bedrooms.",
+    "There is three bedrooms.",
+    "It has three bedrooms.",
+    "There have three bedrooms."
+   ],
+   "r": 0,
+   "e": "Three bedrooms est au pluriel. On utilise there are."
+  },
+  {
+   "t": "vf",
+   "q": "On écrit « There is two windows ».",
+   "r": 1,
+   "e": "Faux. Two windows est au pluriel, donc There are two windows."
+  },
+  {
+   "t": "qcm",
+   "q": "Quelle est la forme négative de « There is a TV » ?",
+   "o": [
+    "There isn't a TV.",
+    "There doesn't a TV.",
+    "There not is a TV.",
+    "There aren't a TV."
+   ],
+   "r": 0,
+   "e": "There is devient There isn't. Au pluriel, ce serait There aren't."
+  },
+  {
+   "t": "qcm",
+   "q": "Que veut dire « luggage » ?",
+   "o": [
+    "des bagages",
+    "un bagagiste",
+    "un coffre",
+    "un chariot"
+   ],
+   "r": 0,
+   "e": "Luggage veut dire les bagages. Une valise seule se dit a suitcase."
+  },
+  {
+   "t": "trou",
+   "q": "Complète les deux repères :",
+   "parts": [
+    "London is the capital of the ",
+    0,
+    ". Its flag is the ",
+    1,
+    "."
+   ],
+   "sel": [
+    {
+     "o": [
+      "UK",
+      "USA",
+      "EU"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "Union Jack",
+      "American flag",
+      "Red Cross"
+     ],
+     "r": 0
+    }
+   ],
+   "e": "Londres est la capitale du Royaume-Uni. Son drapeau est the Union Jack."
+  },
+  {
+   "t": "qcm",
+   "q": "Depuis 2012, comment s'appelle officiellement la tour de Big Ben ?",
+   "o": [
+    "the Elizabeth Tower",
+    "the Clock Tower",
+    "the Victoria Tower",
+    "the London Tower"
+   ],
+   "r": 0,
+   "e": "Elle a été rebaptisée Elizabeth Tower en 2012, pour les 60 ans de règne de la reine."
+  },
+  {
+   "t": "assoc",
+   "q": "Relie chaque symbole à son lieu.",
+   "g": [
+    [
+     "the Union Jack",
+     "the UK"
+    ],
+    [
+     "the American flag",
+     "the USA"
+    ],
+    [
+     "black cabs",
+     "London"
+    ],
+    [
+     "yellow taxis",
+     "New York"
+    ]
+   ],
+   "e": "Chaque pays a son drapeau. Les taxis noirs sont londoniens, les jaunes new-yorkais."
+  },
+  {
+   "t": "qcm",
+   "q": "Que veut dire « available » ?",
+   "o": [
+    "disponible",
+    "agréable",
+    "valable",
+    "capable"
+   ],
+   "r": 0,
+   "e": "Available veut dire disponible."
+  }
+ ]
+}

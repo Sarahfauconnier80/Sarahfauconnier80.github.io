@@ -1,0 +1,692 @@
+{
+ "titre": "Les classes de mots invariables",
+ "sous": "Français • 5e • Séance 3 • évaluation du 3 décembre",
+ "essentiel": "Cinq classes de mots ne changent <mark>jamais</mark> : l'adverbe, la préposition, les deux conjonctions et l'interjection.",
+ "lexique": [
+  [
+   "Mot invariable",
+   "Un mot qui ne change jamais d'orthographe."
+  ],
+  [
+   "Adverbe",
+   "Un mot qui modifie le sens d'un autre mot."
+  ],
+  [
+   "Préposition",
+   "Un petit mot qui relie deux mots entre eux."
+  ],
+  [
+   "Conjonction de coordination",
+   "Elle relie deux éléments de même nature."
+  ],
+  [
+   "Conjonction de subordination",
+   "Elle introduit une proposition subordonnée."
+  ],
+  [
+   "Interjection",
+   "Un mot qui exprime un sentiment avec vivacité."
+  ],
+  [
+   "Proposition principale",
+   "La proposition qui peut exister toute seule."
+  ],
+  [
+   "Proposition subordonnée",
+   "Elle dépend de la principale. Elle ne peut pas rester seule."
+  ],
+  [
+   "Complément circonstanciel",
+   "Il donne le lieu, le temps ou la manière."
+  ],
+  [
+   "COI",
+   "Un complément relié au verbe par une préposition."
+  ],
+  [
+   "Complément du nom",
+   "Il complète un nom. Une préposition l'introduit."
+  ],
+  [
+   "Locution",
+   "Un groupe de mots qui fonctionne comme un seul mot."
+  ],
+  [
+   "Nuancer",
+   "Donner une intensité plus forte ou plus faible."
+  ]
+ ],
+ "reperesTitre": "Les repères clés",
+ "reperes": [
+  [
+   "Les sept conjonctions de coordination",
+   [
+    [
+     "mais",
+     "l'opposition"
+    ],
+    [
+     "ou",
+     "le choix"
+    ],
+    [
+     "et",
+     "l'addition"
+    ],
+    [
+     "donc",
+     "la conséquence"
+    ],
+    [
+     "or",
+     "la transition"
+    ],
+    [
+     "ni",
+     "la négation"
+    ],
+    [
+     "car",
+     "la cause"
+    ]
+   ],
+   "Pour les retenir : <b>Mais où est donc Ornicar ?</b>"
+  ],
+  [
+   "Les conjonctions de subordination",
+   [
+    [
+     "que, qu'",
+     "un simple lien"
+    ],
+    [
+     "quand, lorsque",
+     "le temps"
+    ],
+    [
+     "après que, pendant que, avant que",
+     "le temps"
+    ],
+    [
+     "parce que, comme, puisque",
+     "la cause"
+    ],
+    [
+     "pour que, afin que",
+     "le but"
+    ]
+   ],
+   "Elles sont presque toutes bâties avec <b>que</b>."
+  ],
+  [
+   "Les quatre circonstances de l'adverbe",
+   [
+    [
+     "le temps",
+     "après, aussitôt, hier, aujourd'hui"
+    ],
+    [
+     "le lieu",
+     "ailleurs, dedans, ici, partout"
+    ],
+    [
+     "la manière",
+     "bien, mal, vite, facilement"
+    ],
+    [
+     "la quantité",
+     "peu, assez, beaucoup, très"
+    ]
+   ]
+  ],
+  [
+   "Les adverbes qui relient",
+   [
+    [
+     "d'abord",
+     "on commence"
+    ],
+    [
+     "puis, ensuite",
+     "on continue"
+    ],
+    [
+     "alors",
+     "on enchaîne"
+    ],
+    [
+     "enfin",
+     "on termine"
+    ]
+   ],
+   "Ils marquent la progression d'un récit."
+  ],
+  [
+   "Les prépositions les plus courantes",
+   [
+    [
+     "à, de, en",
+     "les plus fréquentes"
+    ],
+    [
+     "avec, sans",
+     "l'accompagnement"
+    ],
+    [
+     "dans, sur, sous, chez",
+     "le lieu"
+    ],
+    [
+     "par, pour, vers",
+     "le but, le passage"
+    ]
+   ]
+  ],
+  [
+   "Les prépositions en plusieurs mots",
+   [
+    [
+     "à cause de",
+     "la cause"
+    ],
+    [
+     "grâce à",
+     "la cause, en bien"
+    ],
+    [
+     "au-dessus de, au-dessous de",
+     "le lieu"
+    ],
+    [
+     "à côté de, près de, loin de",
+     "le lieu"
+    ],
+    [
+     "afin de",
+     "le but"
+    ]
+   ],
+   "On les appelle des locutions prépositionnelles."
+  ],
+  [
+   "Fabriquer un adverbe en -ment",
+   [
+    [
+     "faible",
+     "faiblement"
+    ],
+    [
+     "final",
+     "finalement"
+    ],
+    [
+     "traditionnel",
+     "traditionnellement"
+    ],
+    [
+     "plein",
+     "pleinement"
+    ],
+    [
+     "mystérieux",
+     "mystérieusement"
+    ],
+    [
+     "jaloux",
+     "jalousement"
+    ],
+    [
+     "craintif",
+     "craintivement"
+    ],
+    [
+     "particulier",
+     "particulièrement"
+    ],
+    [
+     "long",
+     "longuement"
+    ],
+    [
+     "vrai",
+     "vraiment &nbsp;(exception)"
+    ]
+   ],
+   "Je mets l'adjectif au féminin, puis j'ajoute <b>-ment</b>."
+  ]
+ ],
+ "cours": [
+  {
+   "titre": "Les adverbes",
+   "items": [
+    "L'adverbe modifie le sens d'un autre mot.",
+    "Il modifie un <b>verbe</b> : il parle <b>vite</b>.",
+    "Il modifie un <b>adjectif</b> : elle est <b>très</b> sportive.",
+    "Il modifie un autre <b>adverbe</b> : il parle <b>très</b> vite.",
+    "Il exprime une circonstance : le temps, le lieu, la manière, la quantité.",
+    "Certains adverbes relient des phrases : d'abord, alors, puis, ensuite, enfin.",
+    "Ceux-là marquent la progression d'un récit.",
+    "Exemple : elle arrive <b>puis</b> sonne. <b>Ensuite</b>, elle attend.",
+    "Beaucoup d'adverbes se forment avec <b>-ment</b>.",
+    "Je prends l'adjectif au féminin, puis j'ajoute -ment.",
+    "Grande &rarr; grande<b>ment</b>. Craintive &rarr; craintive<b>ment</b>.",
+    "Un adverbe ne s'accorde jamais. Il ne prend jamais de s."
+   ]
+  },
+  {
+   "titre": "Les prépositions",
+   "items": [
+    "La préposition relie deux mots entre eux.",
+    "Elle relie un <b>nom à son complément</b> : un bateau <b>à</b> moteur.",
+    "Elle relie un <b>verbe à son COI</b> : elle rêve <b>de</b> voyager.",
+    "Elle relie un <b>adjectif</b> à ce qui le complète : elle est prête <b>à</b> partir.",
+    "Elle introduit les compléments circonstanciels.",
+    "Les plus courantes : à, avec, dans, de, en, par, pour, sur.",
+    "Une préposition peut compter plusieurs mots.",
+    "Exemples : à cause de, au-dessous de, grâce à.",
+    "Après une préposition, on trouve un nom, un pronom ou un infinitif.",
+    "C'est le meilleur moyen de la reconnaître."
+   ]
+  },
+  {
+   "titre": "Les deux conjonctions",
+   "items": [
+    "Il y a <b>sept</b> conjonctions de coordination.",
+    "Les voici : mais, ou, et, donc, or, ni, car.",
+    "Elles relient des mots ou des groupes de <b>même nature</b>.",
+    "Deux noms : Alexandre <b>et</b> ses amis.",
+    "Deux adjectifs : sérieux <b>et</b> appliqués.",
+    "Deux infinitifs : nager <b>et</b> plonger.",
+    "Deux propositions : elle escalade les rochers <b>car</b> elle aime l'aventure.",
+    "La conjonction de <b>subordination</b> est différente.",
+    "Elle introduit une proposition subordonnée.",
+    "Elle la relie à la proposition principale.",
+    "Les plus fréquentes : que, quand, lorsque, parce que, pour que, afin que.",
+    "Après elle, on trouve toujours un sujet et un verbe."
+   ]
+  },
+  {
+   "titre": "Les interjections, et comment les reconnaître",
+   "items": [
+    "L'interjection exprime un sentiment avec vivacité.",
+    "Grammaticalement, elle n'a aucun rôle dans la phrase.",
+    "Elle est le plus souvent suivie d'un point d'exclamation.",
+    "Parfois d'un point d'interrogation.",
+    "Le mot qui suit ne prend pas forcément la majuscule.",
+    "Exemples : Aïe ! Hé ! Ouf ! Pssst !",
+    "<b>Pour reconnaître chaque classe, quatre réflexes.</b>",
+    "Le mot est suivi d'un nom ou d'un infinitif : c'est une <b>préposition</b>.",
+    "Le mot est suivi d'un sujet et d'un verbe : c'est une <b>conjonction de subordination</b>.",
+    "Le mot relie deux éléments de même nature : c'est une <b>conjonction de coordination</b>.",
+    "Le mot peut se supprimer sans casser la phrase : c'est souvent un <b>adverbe</b>.",
+    "Le mot est seul, avec un point d'exclamation : c'est une <b>interjection</b>."
+   ]
+  }
+ ],
+ "memos": [
+  [
+   "Mais où est donc Ornicar ?",
+   "<b>Mais, ou, et, donc, or, ni, car.</b><br>Les sept conjonctions de coordination, dans la phrase."
+  ],
+  [
+   "L'adverbe se supprime",
+   "Il parle <i>vite</i> &rarr; il parle.<br>La phrase tient encore debout. C'est un adverbe."
+  ],
+  [
+   "La préposition se pose devant",
+   "Devant un nom : à moteur.<br>Devant un infinitif : de voyager."
+  ],
+  [
+   "Sub veut dire sous",
+   "La <b>sub</b>ordonnée est <b>sous</b> la principale.<br>Elle ne peut pas vivre toute seule."
+  ],
+  [
+   "-ment vient du féminin",
+   "grand &rarr; grande &rarr; grande<b>ment</b>.<br>craintif &rarr; craintive &rarr; craintive<b>ment</b>."
+  ],
+  [
+   "L'interjection crie",
+   "Elle est seule, et elle finit par un point d'exclamation.<br>Aïe ! Ouf ! Hé !"
+  ],
+  [
+   "Coordination : même nature",
+   "Un nom avec un nom, un adjectif avec un adjectif.<br>Jamais un nom avec un verbe."
+  ]
+ ],
+ "pieges": [
+  "Écrire <b>beaucoups</b>. Un adverbe est invariable : beaucoup, sans s.",
+  "Confondre <b>ou</b> et <b>où</b>. ou = le choix. où = le lieu.",
+  "Confondre <b>et</b> et <b>est</b>. et relie. est vient du verbe être.",
+  "Oublier que <b>car</b> est une conjonction de coordination, pas de subordination.",
+  "Croire que <b>parce que</b> est un seul mot. C'est une locution de deux mots.",
+  "Accorder un adverbe avec le mot qu'il modifie. Un adverbe ne s'accorde jamais.",
+  "Confondre <b>quand</b> (le temps) et <b>quant à</b> (en ce qui concerne).",
+  "Écrire <b>vraiement</b>. L'adverbe de vrai est vraiment, sans e.",
+  "Oublier qu'un adverbe peut modifier un autre adverbe : il parle très vite.",
+  "Dire que « or » est un nom. Ici, c'est la conjonction de la transition."
+ ],
+ "qcm": [
+  {
+   "t": "qcm",
+   "q": "Que fait un adverbe ?",
+   "o": [
+    "Il modifie le sens d'un autre mot",
+    "Il remplace un nom",
+    "Il relie deux propositions",
+    "Il exprime un sentiment"
+   ],
+   "r": 0,
+   "e": "L'adverbe modifie un verbe, un adjectif ou un autre adverbe."
+  },
+  {
+   "t": "qcm",
+   "q": "Dans « il parle très vite », que modifie l'adverbe « très » ?",
+   "o": [
+    "L'adverbe vite",
+    "Le verbe parle",
+    "Le sujet il",
+    "Rien du tout"
+   ],
+   "r": 0,
+   "e": "Très modifie vite, qui est lui-même un adverbe. Un adverbe peut en modifier un autre."
+  },
+  {
+   "t": "trou",
+   "q": "Complète la liste des sept conjonctions de coordination :",
+   "parts": [
+    "Mais, ou, et, ",
+    0,
+    ", or, ni, ",
+    1,
+    "."
+   ],
+   "sel": [
+    {
+     "o": [
+      "donc",
+      "que",
+      "quand"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "car",
+      "comme",
+      "puisque"
+     ],
+     "r": 0
+    }
+   ],
+   "e": "Mais où est donc Ornicar ? Les sept sont : mais, ou, et, donc, or, ni, car."
+  },
+  {
+   "t": "vf",
+   "q": "« Parce que » est une conjonction de coordination.",
+   "r": 1,
+   "e": "Faux. C'est une conjonction de subordination. Elle exprime la cause."
+  },
+  {
+   "t": "qcm",
+   "q": "Quel adverbe correspond à l'adjectif « craintif » ?",
+   "o": [
+    "craintivement",
+    "craintifement",
+    "craintiment",
+    "craintieusement"
+   ],
+   "r": 0,
+   "e": "Je mets l'adjectif au féminin : craintive. Puis j'ajoute -ment : craintivement."
+  },
+  {
+   "t": "qcm",
+   "q": "Quel adverbe correspond à l'adjectif « vrai » ?",
+   "o": [
+    "vraiment",
+    "vraiement",
+    "vraitement",
+    "vraiiment"
+   ],
+   "r": 0,
+   "e": "Vraiment, sans le e du féminin. C'est une exception à connaître."
+  },
+  {
+   "t": "assoc",
+   "q": "Associe chaque adverbe à la circonstance qu'il exprime.",
+   "g": [
+    [
+     "hier",
+     "le temps"
+    ],
+    [
+     "ailleurs",
+     "le lieu"
+    ],
+    [
+     "doucement",
+     "la manière"
+    ],
+    [
+     "beaucoup",
+     "la quantité"
+    ]
+   ],
+   "e": "Les quatre circonstances de l'adverbe : temps, lieu, manière, quantité."
+  },
+  {
+   "t": "qcm",
+   "q": "Dans « un bateau à moteur », quelle est la nature de « à » ?",
+   "o": [
+    "Une préposition",
+    "Un adverbe",
+    "Une conjonction",
+    "Une interjection"
+   ],
+   "r": 0,
+   "e": "À relie le nom bateau à son complément du nom moteur. C'est une préposition."
+  },
+  {
+   "t": "vf",
+   "q": "Après une préposition, on trouve un nom ou un verbe à l'infinitif.",
+   "r": 0,
+   "e": "Vrai. C'est le meilleur moyen de reconnaître une préposition."
+  },
+  {
+   "t": "trou",
+   "q": "Complète avec la bonne préposition :",
+   "parts": [
+    "une boîte ",
+    0,
+    " musique et un vent ",
+    1,
+    "automne."
+   ],
+   "sel": [
+    {
+     "o": [
+      "à",
+      "en",
+      "sans"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "d'",
+      "à l'",
+      "en"
+     ],
+     "r": 0
+    }
+   ],
+   "e": "Une boîte à musique. Un vent d'automne. La préposition de devient d' devant une voyelle."
+  },
+  {
+   "t": "qcm",
+   "q": "Dans « elle escalade les rochers car elle aime l'aventure », que relie « car » ?",
+   "o": [
+    "Deux propositions",
+    "Deux noms",
+    "Deux adjectifs",
+    "Deux adverbes"
+   ],
+   "r": 0,
+   "e": "Car relie deux propositions. C'est une conjonction de coordination."
+  },
+  {
+   "t": "qcm",
+   "q": "Que fait une conjonction de subordination ?",
+   "o": [
+    "Elle introduit une proposition subordonnée",
+    "Elle relie deux mots de même nature",
+    "Elle modifie un verbe",
+    "Elle exprime une émotion"
+   ],
+   "r": 0,
+   "e": "Elle introduit la subordonnée et la relie à la principale."
+  },
+  {
+   "t": "assoc",
+   "q": "Associe chaque conjonction de subordination à ce qu'elle exprime.",
+   "g": [
+    [
+     "pendant que",
+     "le temps"
+    ],
+    [
+     "parce que",
+     "la cause"
+    ],
+    [
+     "afin que",
+     "le but"
+    ],
+    [
+     "que",
+     "un simple lien"
+    ]
+   ],
+   "e": "Temps, cause, but, ou simple lien. Ce sont les quatre usages du cours."
+  },
+  {
+   "t": "trou",
+   "q": "Complète la phrase :",
+   "parts": [
+    "Des villages ont été évacués ",
+    0,
+    " le volcan est entré en éruption."
+   ],
+   "sel": [
+    {
+     "o": [
+      "parce que",
+      "afin que",
+      "pendant que"
+     ],
+     "r": 0
+    }
+   ],
+   "e": "Parce que exprime la cause. C'est l'éruption qui explique l'évacuation."
+  },
+  {
+   "t": "qcm",
+   "q": "Qu'est-ce qu'une interjection ?",
+   "o": [
+    "Un mot qui exprime un sentiment avec vivacité",
+    "Un mot qui relie deux propositions",
+    "Un mot qui modifie un adjectif",
+    "Un mot qui remplace un nom"
+   ],
+   "r": 0,
+   "e": "Elle exprime un sentiment. Grammaticalement, elle n'a aucun rôle."
+  },
+  {
+   "t": "qcm",
+   "q": "Dans « Aïe, tu me fais mal ! », quelle est l'interjection ?",
+   "o": [
+    "Aïe",
+    "tu",
+    "mal",
+    "me"
+   ],
+   "r": 0,
+   "e": "Aïe exprime la douleur. C'est l'interjection."
+  },
+  {
+   "t": "vf",
+   "q": "Après une interjection, le mot suivant prend obligatoirement une majuscule.",
+   "r": 1,
+   "e": "Faux. Le cours le dit : il ne prend pas obligatoirement la majuscule."
+  },
+  {
+   "t": "qcm",
+   "q": "Quelle série ne contient que des mots invariables ?",
+   "o": [
+    "vite, dans, mais, ouf",
+    "vite, chien, mais, grand",
+    "grande, dans, mais, ouf",
+    "vite, dans, petite, ouf"
+   ],
+   "r": 0,
+   "e": "Un adverbe, une préposition, une conjonction et une interjection. Aucun ne s'accorde."
+  },
+  {
+   "t": "assoc",
+   "q": "Associe chaque mot à sa classe grammaticale.",
+   "g": [
+    [
+     "doucement",
+     "adverbe"
+    ],
+    [
+     "sans",
+     "préposition"
+    ],
+    [
+     "donc",
+     "conjonction de coordination"
+    ],
+    [
+     "ouf",
+     "interjection"
+    ]
+   ],
+   "e": "Quatre mots invariables, quatre classes différentes."
+  },
+  {
+   "t": "qcm",
+   "q": "Dans « Ces élèves sont sérieux et appliqués », que relie « et » ?",
+   "o": [
+    "Deux adjectifs",
+    "Deux noms",
+    "Deux verbes",
+    "Deux propositions"
+   ],
+   "r": 0,
+   "e": "Sérieux et appliqués sont deux adjectifs. La coordination relie des éléments de même nature."
+  }
+ ],
+ "reflexeSous": "La question à te poser devant un mot invariable.",
+ "reflexe": [
+  [
+   "Le mot est suivi d'un <b>nom</b>, d'un <b>pronom</b> ou d'un <b>infinitif</b>",
+   "une <b>préposition</b> &nbsp;(à moteur, avec moi, de voyager)"
+  ],
+  [
+   "Le mot est suivi d'un <b>sujet et d'un verbe</b>",
+   "une <b>conjonction de subordination</b> &nbsp;(que tu viennes)"
+  ],
+  [
+   "Le mot relie deux éléments de <b>même nature</b>",
+   "une <b>conjonction de coordination</b> &nbsp;(mais, ou, et, donc, or, ni, car)"
+  ],
+  [
+   "Je peux <b>supprimer</b> le mot, la phrase tient encore",
+   "un <b>adverbe</b> &nbsp;(il parle vite)"
+  ],
+  [
+   "Le mot est <b>seul</b>, détaché, souvent avec un point d'exclamation",
+   "une <b>interjection</b> &nbsp;(Aïe !)"
+  ]
+ ]
+}

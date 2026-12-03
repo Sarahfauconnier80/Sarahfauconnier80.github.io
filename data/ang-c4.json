@@ -1,0 +1,750 @@
+{
+ "titre": "La grammaire de 5e",
+ "sous": "Anglais • 5e • BE, HAVE, THERE IS / ARE et le présent simple",
+ "reflexeSous": "La question à te poser avant d'écrire une phrase.",
+ "reflexe": [
+  ["C'est un <b>âge</b> ou un <b>caractère</b>", "<b>BE</b> : I am 12, he is funny"],
+  ["C'est le <b>corps</b> ou un objet <b>possédé</b>", "<b>HAVE</b> : she has blue eyes"],
+  ["C'est ce qu'il y a dans un <b>lieu</b>", "<b>THERE IS</b> ou <b>THERE ARE</b> : there is a cat"],
+  ["Je mets <b>BE</b> à la forme négative", "<b>isn't</b>, sans do : she isn't English"],
+  ["Je mets un <b>autre verbe</b> à la forme négative", "<b>don't</b> ou <b>doesn't</b> : she doesn't play"],
+  ["Je réponds <b>Yes</b> ou <b>No</b>", "je reprends l'auxiliaire : Yes, I <b>do</b>."]
+ ],
+ "essentiel": "Quatre outils suffisent : <mark>BE</mark>, <mark>HAVE</mark>, <mark>THERE IS / ARE</mark> et le <mark>présent simple</mark>.",
+ "vocab": [
+  [
+   "BE · to be",
+   "Le verbe être",
+   [
+    [
+     "I am (I'm)",
+     "je suis"
+    ],
+    [
+     "you are (you're)",
+     "tu es"
+    ],
+    [
+     "he / she / it is",
+     "il / elle est"
+    ],
+    [
+     "we are (we're)",
+     "nous sommes"
+    ],
+    [
+     "they are (they're)",
+     "ils sont"
+    ],
+    [
+     "I am not (I'm not)",
+     "je ne suis pas"
+    ],
+    [
+     "he isn't",
+     "il n'est pas"
+    ],
+    [
+     "they aren't",
+     "ils ne sont pas"
+    ],
+    [
+     "Is she shy?",
+     "Est-elle timide ?"
+    ],
+    [
+     "Yes, she is. / No, she isn't.",
+     "Oui. / Non."
+    ]
+   ]
+  ],
+  [
+   "HAVE · to have",
+   "Le verbe avoir",
+   [
+    [
+     "I have",
+     "j'ai"
+    ],
+    [
+     "you have",
+     "tu as"
+    ],
+    [
+     "he / she / it has",
+     "il / elle a"
+    ],
+    [
+     "we have",
+     "nous avons"
+    ],
+    [
+     "they have",
+     "ils ont"
+    ],
+    [
+     "I don't have",
+     "je n'ai pas"
+    ],
+    [
+     "she doesn't have",
+     "elle n'a pas"
+    ],
+    [
+     "Do you have a pet?",
+     "As-tu un animal ?"
+    ],
+    [
+     "Does she have a pet?",
+     "A-t-elle un animal ?"
+    ],
+    [
+     "Yes, I do. / No, I don't.",
+     "Oui. / Non."
+    ]
+   ]
+  ],
+  [
+   "There is / There are",
+   "Il y a",
+   [
+    [
+     "There is a cat.",
+     "Il y a un chat."
+    ],
+    [
+     "There are three cats.",
+     "Il y a trois chats."
+    ],
+    [
+     "There isn't a TV.",
+     "Il n'y a pas de télévision."
+    ],
+    [
+     "There aren't two windows.",
+     "Il n'y a pas deux fenêtres."
+    ],
+    [
+     "Is there a park?",
+     "Y a-t-il un parc ?"
+    ],
+    [
+     "Are there two dogs?",
+     "Y a-t-il deux chiens ?"
+    ]
+   ]
+  ],
+  [
+   "The present simple",
+   "Le présent simple",
+   [
+    [
+     "I play",
+     "je joue"
+    ],
+    [
+     "she plays",
+     "elle joue"
+    ],
+    [
+     "he watches",
+     "il regarde"
+    ],
+    [
+     "she studies",
+     "elle étudie"
+    ],
+    [
+     "I don't play",
+     "je ne joue pas"
+    ],
+    [
+     "she doesn't play",
+     "elle ne joue pas"
+    ],
+    [
+     "Do you play?",
+     "Joues-tu ?"
+    ],
+    [
+     "Does she play?",
+     "Joue-t-elle ?"
+    ]
+   ]
+  ],
+  [
+   "Linking words",
+   "Les petits mots de liaison",
+   [
+    [
+     "and",
+     "et"
+    ],
+    [
+     "but",
+     "mais"
+    ],
+    [
+     "because",
+     "parce que"
+    ],
+    [
+     "whereas",
+     "alors que"
+    ],
+    [
+     "both",
+     "les deux"
+    ],
+    [
+     "moreover",
+     "de plus"
+    ],
+    [
+     "unfortunately",
+     "malheureusement"
+    ],
+    [
+     "actually",
+     "en fait"
+    ],
+    [
+     "finally",
+     "enfin"
+    ],
+    [
+     "too",
+     "aussi"
+    ]
+   ]
+  ]
+ ],
+ "reperesTitre": "Les quatre tableaux à connaître",
+ "reperes": [
+  [
+   "BE au présent",
+   "<b>I am</b>, you are, <b>he / she / it is</b>, we are, they are."
+  ],
+  [
+   "BE à la forme négative",
+   "I'm not, you aren't, <b>he isn't</b>, we aren't, they aren't."
+  ],
+  [
+   "HAVE au présent",
+   "<b>I / you / we / they have</b>, <b>he / she / it has</b>."
+  ],
+  [
+   "HAVE à la forme négative",
+   "I <b>don't have</b>, he <b>doesn't have</b>."
+  ],
+  [
+   "There is / There are",
+   "<b>There is</b> + singulier. <b>There are</b> + pluriel."
+  ],
+  [
+   "Présent simple",
+   "I play, <b>he plays</b>. Le -s n'arrive qu'à la 3e personne."
+  ],
+  [
+   "Le -s qui devient -es",
+   "après ch, sh, x, s, o : watch<b>es</b>, go<b>es</b>."
+  ],
+  [
+   "Le -y qui devient -ies",
+   "consonne + y : stud<b>ies</b>, cr<b>ies</b>."
+  ],
+  [
+   "Les questions",
+   "<b>Do</b> + I / you / we / they. <b>Does</b> + he / she / it."
+  ],
+  [
+   "Les réponses courtes",
+   "Yes, I <b>do</b>. No, she <b>doesn't</b>. Yes, she <b>is</b>."
+  ]
+ ],
+ "cours": [
+  {
+   "titre": "BE, le verbe être",
+   "items": [
+    "BE a trois formes au présent : <b>am, is, are</b>.",
+    "<b>I am</b>, you are, he is, we are, they are.",
+    "BE sert pour l'âge : <b>I am 12 years old.</b>",
+    "BE sert pour le caractère : <b>He is funny.</b>",
+    "BE sert pour la nationalité : <b>She is English.</b>",
+    "La négation ajoute <b>n't</b> au verbe.",
+    "<b>She isn't English.</b> Pas besoin de do.",
+    "On peut contracter : <b>I'm</b>, <b>you're</b>, <b>he's</b>.",
+    "La question inverse les deux mots : <b>Is she English?</b>",
+    "Réponse courte : <b>Yes, she is.</b> ou <b>No, she isn't.</b>"
+   ]
+  },
+  {
+   "titre": "HAVE, le verbe avoir",
+   "items": [
+    "HAVE a deux formes seulement.",
+    "<b>Have</b> partout, et <b>has</b> à la 3e personne du singulier.",
+    "<b>I have</b> two sisters.",
+    "<b>She has</b> blue eyes.",
+    "<b>My brother has</b> a new computer.",
+    "HAVE sert pour le physique et pour ce qu'on possède.",
+    "La négation passe par <b>don't</b> ou <b>doesn't</b>.",
+    "<b>They don't have a big house.</b>",
+    "<b>She doesn't have freckles.</b>",
+    "Après doesn't, le verbe revient à <b>have</b>."
+   ]
+  },
+  {
+   "titre": "There is et There are",
+   "items": [
+    "<b>There is</b> et <b>there are</b> veulent dire il y a.",
+    "<b>There is</b> + une seule chose.",
+    "<b>There is a cat in the garden.</b>",
+    "<b>There are</b> + plusieurs choses.",
+    "<b>There are three bedrooms in my house.</b>",
+    "Je regarde le nom qui suit, pas le reste de la phrase.",
+    "La négation : <b>There isn't a TV.</b>",
+    "Au pluriel : <b>There aren't three books.</b>",
+    "La question : <b>Is there a dog?</b>",
+    "Au pluriel : <b>Are there two windows?</b>"
+   ]
+  },
+  {
+   "titre": "Le présent simple et les questions",
+   "items": [
+    "Le présent simple dit ce qui est habituel.",
+    "<b>I play</b> tennis every Monday.",
+    "À la 3e personne, le verbe prend un <b>-s</b>.",
+    "<b>She plays</b> tennis.",
+    "Après ch, sh, x, s et o, on ajoute <b>-es</b>.",
+    "<b>He watches</b> TV. <b>He goes</b> to school.",
+    "Après une consonne + y, on écrit <b>-ies</b>.",
+    "<b>She studies</b> English.",
+    "La négation : <b>I don't play.</b> <b>She doesn't play.</b>",
+    "La question : <b>Do you play?</b> <b>Does she play?</b>",
+    "Après don't, doesn't, do et does, le verbe perd son -s."
+   ]
+  }
+ ],
+ "extras": [
+  {
+   "ico": "🔍",
+   "titre": "Choisir le bon verbe en 3 secondes",
+   "sous": "la question à se poser avant d'écrire",
+   "ton": "vert",
+   "items": [
+    "<b>1.</b> C'est un âge ? &rarr; BE. I am 12.",
+    "<b>2.</b> C'est un caractère ? &rarr; BE. He is kind.",
+    "<b>3.</b> C'est une partie du corps ? &rarr; HAVE. She has blue eyes.",
+    "<b>4.</b> C'est un objet qu'on possède ? &rarr; HAVE. I have a dog.",
+    "<b>5.</b> C'est ce qu'il y a dans un lieu ? &rarr; THERE IS ou THERE ARE."
+   ]
+  }
+ ],
+ "memos": [
+  [
+   "BE + âge, toujours",
+   "<b>I am 12 years old.</b><br>Jamais I have 12 years old."
+  ],
+  [
+   "Caractère = BE, physique = HAVE",
+   "<b>He is funny.</b> Ce qu'il est.<br><b>He has blue eyes.</b> Ce qu'il a."
+  ],
+  [
+   "HAS, seulement pour il, elle, ça",
+   "<b>he / she / it has</b>.<br>Tous les autres prennent have."
+  ],
+  [
+   "Le -s saute après DOESN'T",
+   "<b>She plays.</b><br>Mais <b>she doesn't play.</b>"
+  ],
+  [
+   "IS pour un, ARE pour plusieurs",
+   "<b>There is</b> a cat.<br><b>There are</b> three cats."
+  ],
+  [
+   "La réponse courte copie la question",
+   "Do you...? &rarr; <b>Yes, I do.</b><br>Is she...? &rarr; <b>Yes, she is.</b>"
+  ]
+ ],
+ "pieges": [
+  "<b>✗ I have 12 years old.</b> &rarr; <b>✓ I am 12 years old.</b> L'âge va avec BE.",
+  "<b>✗ He has very funny.</b> &rarr; <b>✓ He is very funny.</b> Le caractère va avec BE.",
+  "<b>✗ My brother have a computer.</b> &rarr; <b>✓ My brother has a computer.</b>",
+  "<b>✗ She doesn't has freckles.</b> &rarr; <b>✓ She doesn't have freckles.</b>",
+  "<b>✗ They haven't a big house.</b> &rarr; <b>✓ They don't have a big house.</b>",
+  "<b>✗ She don't play.</b> &rarr; <b>✓ She doesn't play.</b> Elle, c'est doesn't.",
+  "<b>✗ Does she likes pizza?</b> &rarr; <b>✓ Does she like pizza?</b> Après does, pas de -s.",
+  "<b>✗ There is two windows.</b> &rarr; <b>✓ There are two windows.</b>",
+  "<b>✗ Yes, I like.</b> &rarr; <b>✓ Yes, I do.</b> La réponse courte reprend l'auxiliaire."
+ ],
+ "qcm": [
+  {
+   "t": "trou",
+   "q": "Complète avec BE ou HAVE :",
+   "parts": [
+    "I ",
+    0,
+    " 12 years old. She ",
+    1,
+    " long brown hair."
+   ],
+   "sel": [
+    {
+     "o": [
+      "am",
+      "have",
+      "is"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "has",
+      "is",
+      "have"
+     ],
+     "r": 0
+    }
+   ],
+   "e": "L'âge va avec BE : I am. Les cheveux vont avec HAVE : she has."
+  },
+  {
+   "t": "qcm",
+   "q": "My brother ... a new computer.",
+   "o": [
+    "has",
+    "are",
+    "is",
+    "have"
+   ],
+   "r": 0,
+   "e": "Brother est à la 3e personne du singulier. Have devient has."
+  },
+  {
+   "t": "qcm",
+   "q": "He ... very funny.",
+   "o": [
+    "is",
+    "has",
+    "have",
+    "does"
+   ],
+   "r": 0,
+   "e": "Funny est un adjectif de caractère. On utilise BE : he is."
+  },
+  {
+   "t": "vf",
+   "q": "On écrit « My sister has 13 years old ».",
+   "r": 1,
+   "e": "Faux. On écrit My sister is 13 years old. L'âge va avec BE."
+  },
+  {
+   "t": "trou",
+   "q": "Complète avec la bonne forme de BE.",
+   "parts": [
+    "I ",
+    0,
+    " · he ",
+    1,
+    " · we ",
+    2,
+    " · they ",
+    3
+   ],
+   "sel": [
+    {
+     "o": [
+      "am",
+      "is",
+      "are"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "am",
+      "is",
+      "are"
+     ],
+     "r": 1
+    },
+    {
+     "o": [
+      "am",
+      "is",
+      "are"
+     ],
+     "r": 2
+    },
+    {
+     "o": [
+      "am",
+      "is",
+      "are"
+     ],
+     "r": 2
+    }
+   ],
+   "e": "BE a trois formes au présent : am, is et are."
+  },
+  {
+   "t": "trou",
+   "q": "Complète avec la bonne forme de HAVE.",
+   "parts": [
+    "I ",
+    0,
+    " · she ",
+    1,
+    " · you ",
+    2,
+    " · they ",
+    3
+   ],
+   "sel": [
+    {
+     "o": [
+      "have",
+      "has",
+      "had"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "have",
+      "has",
+      "had"
+     ],
+     "r": 1
+    },
+    {
+     "o": [
+      "have",
+      "has",
+      "had"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "have",
+      "has",
+      "had"
+     ],
+     "r": 0
+    }
+   ],
+   "e": "HAVE n'a que deux formes au présent. Has sert à la 3e personne du singulier."
+  },
+  {
+   "t": "qcm",
+   "q": "Quelle est la forme négative de « She is English » ?",
+   "o": [
+    "She isn't English.",
+    "She doesn't English.",
+    "She not English.",
+    "She don't English."
+   ],
+   "r": 0,
+   "e": "Avec BE, la négation s'écrit isn't. On n'ajoute pas de do."
+  },
+  {
+   "t": "qcm",
+   "q": "Quelle est la forme négative de « They have a big house » ?",
+   "o": [
+    "They don't have a big house.",
+    "They doesn't have a big house.",
+    "They don't has a big house.",
+    "They aren't have a big house."
+   ],
+   "r": 0,
+   "e": "They prend don't. Et le verbe reste have, sans -s."
+  },
+  {
+   "t": "trou",
+   "q": "Complète les deux négations :",
+   "parts": [
+    "He ",
+    0,
+    " 14 years old. She ",
+    1,
+    " have freckles."
+   ],
+   "sel": [
+    {
+     "o": [
+      "isn't",
+      "doesn't",
+      "hasn't"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "doesn't",
+      "isn't",
+      "don't"
+     ],
+     "r": 0
+    }
+   ],
+   "e": "Avec BE, la négation est isn't. Avec have, elle passe par doesn't."
+  },
+  {
+   "t": "qcm",
+   "q": "There ... five students in the classroom.",
+   "o": [
+    "are",
+    "is",
+    "have",
+    "be"
+   ],
+   "r": 0,
+   "e": "Five students est au pluriel. On utilise there are."
+  },
+  {
+   "t": "qcm",
+   "q": "There ... a computer on the desk.",
+   "o": [
+    "is",
+    "are",
+    "have",
+    "be"
+   ],
+   "r": 0,
+   "e": "A computer est au singulier. On utilise there is."
+  },
+  {
+   "t": "vf",
+   "q": "There is sert pour le singulier, there are pour le pluriel.",
+   "r": 0,
+   "e": "Vrai. Je regarde le nom qui suit pour choisir."
+  },
+  {
+   "t": "qcm",
+   "q": "Quelle est la forme négative de « There are three books » ?",
+   "o": [
+    "There aren't three books.",
+    "There isn't three books.",
+    "There don't three books.",
+    "There not are three books."
+   ],
+   "r": 0,
+   "e": "Au pluriel, there are devient there aren't."
+  },
+  {
+   "t": "qcm",
+   "q": "Au présent simple : « She ... football ».",
+   "o": [
+    "plays",
+    "play",
+    "playes",
+    "is play"
+   ],
+   "r": 0,
+   "e": "À la 3e personne du singulier, le verbe prend un -s : she plays."
+  },
+  {
+   "t": "trou",
+   "q": "Complète au présent simple :",
+   "parts": [
+    "I ",
+    0,
+    " pizza. She ",
+    1,
+    " pizza too."
+   ],
+   "sel": [
+    {
+     "o": [
+      "like",
+      "likes",
+      "liking"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "likes",
+      "like",
+      "liking"
+     ],
+     "r": 0
+    }
+   ],
+   "e": "Avec I, pas de -s. Avec she, le verbe prend un -s."
+  },
+  {
+   "t": "qcm",
+   "q": "Quelle question est correcte ?",
+   "o": [
+    "Does she like pizza?",
+    "Does she likes pizza?",
+    "Do she like pizza?",
+    "Is she like pizza?"
+   ],
+   "r": 0,
+   "e": "Avec she, on utilise does. Et après does, le verbe perd son -s."
+  },
+  {
+   "t": "qcm",
+   "q": "Comment répond-on à « Do you like tea? »",
+   "o": [
+    "Yes, I do.",
+    "Yes, I like.",
+    "Yes, I am.",
+    "Yes, I does."
+   ],
+   "r": 0,
+   "e": "La réponse courte reprend l'auxiliaire de la question : do."
+  },
+  {
+   "t": "vf",
+   "q": "Après « doesn't », le verbe garde son -s.",
+   "r": 1,
+   "e": "Faux. On écrit She doesn't play, sans -s."
+  },
+  {
+   "t": "qcm",
+   "q": "Quelle est la 3e personne du verbe « to watch » ?",
+   "o": [
+    "watches",
+    "watchs",
+    "watch",
+    "watchies"
+   ],
+   "r": 0,
+   "e": "Après ch, on ajoute -es : he watches. Même règle après sh, x, s et o."
+  },
+  {
+   "t": "trou",
+   "q": "Complète la question et sa réponse :",
+   "parts": [
+    "",
+    0,
+    " she have brown eyes? Yes, she ",
+    1,
+    "."
+   ],
+   "sel": [
+    {
+     "o": [
+      "Does",
+      "Do",
+      "Is"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "does",
+      "is",
+      "has"
+     ],
+     "r": 0
+    }
+   ],
+   "e": "Avec she, la question commence par Does. La réponse courte reprend does."
+  }
+ ]
+}

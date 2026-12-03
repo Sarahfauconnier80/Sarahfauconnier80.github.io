@@ -1,0 +1,520 @@
+{
+ "titre": "Lire et analyser un graphique",
+ "sous": "La méthode, pas les connaissances",
+ "reflexeSous": "Le verbe de la consigne te dit quoi écrire.",
+ "reflexe": [
+  ["On me demande de <b>présenter</b> un graphique", "je donne titre, axes, unités, légende, source"],
+  ["On me demande de <b>décrire</b> l'évolution", "je découpe en périodes : monte, descend, stagne"],
+  ["J'écris un chiffre", "je colle son année juste à côté"],
+  ["L'axe du bas porte des années", "c'est le temps, l'axe horizontal"],
+  ["Je lis <b>en milliers</b> sur l'axe", "je multiplie chaque valeur par mille"],
+  ["Ma description est finie", "je relis la question et j'y réponds"]
+ ],
+ "essentiel": "Un graphique raconte une évolution. Tu la lis, puis tu la racontes avec des chiffres.",
+ "lexique": [
+  [
+   "Graphique",
+   "Un dessin qui montre des chiffres."
+  ],
+  [
+   "Axe horizontal",
+   "La ligne du bas. Souvent le temps."
+  ],
+  [
+   "Axe vertical",
+   "La ligne de gauche. Souvent la quantité."
+  ],
+  [
+   "Unité",
+   "Ce en quoi on compte : euros, tonnes, pourcentages."
+  ],
+  [
+   "Courbe",
+   "Le trait qui relie les valeurs, point par point."
+  ],
+  [
+   "Légende",
+   "Elle dit ce que représente chaque courbe."
+  ],
+  [
+   "Évolution",
+   "Le changement entre le début et la fin."
+  ],
+  [
+   "Tendance",
+   "Le mouvement général de la courbe."
+  ],
+  [
+   "Pic",
+   "Le point le plus haut."
+  ],
+  [
+   "Creux",
+   "Le point le plus bas."
+  ],
+  [
+   "Source",
+   "D'où viennent les chiffres."
+  ],
+  [
+   "Période",
+   "Un morceau de temps entre deux dates."
+  ],
+  [
+   "Stagnation",
+   "La courbe ne bouge presque pas."
+  ]
+ ],
+ "reperesTitre": "Les 4 étapes, dans l'ordre",
+ "reperes": [
+  [
+   "La méthode en 4 temps",
+   [
+    [
+     "1. Je présente",
+     "titre, axes, unités, légende, source"
+    ],
+    [
+     "2. Je lis",
+     "je relève des chiffres précis"
+    ],
+    [
+     "3. Je décris",
+     "ça monte, ça descend, ça stagne"
+    ],
+    [
+     "4. Je conclus",
+     "je réponds à la question posée"
+    ]
+   ],
+   "Ne saute jamais l'étape 1. Elle rapporte des points."
+  ],
+  [
+   "Trois types de graphiques",
+   [
+    [
+     "Courbe",
+     "une évolution dans le temps"
+    ],
+    [
+     "Barres",
+     "on compare des quantités"
+    ],
+    [
+     "Camembert",
+     "on compare des parts d'un tout"
+    ]
+   ],
+   "La méthode reste la même : présenter, lire, décrire, conclure."
+  ],
+  [
+   "Les mots pour décrire",
+   [
+    [
+     "Ça monte",
+     "augmente, croît, progresse"
+    ],
+    [
+     "Ça descend",
+     "diminue, baisse, recule, chute"
+    ],
+    [
+     "Ça ne bouge pas",
+     "stagne, reste stable"
+    ],
+    [
+     "Très vite",
+     "fortement, brutalement"
+    ],
+    [
+     "Doucement",
+     "légèrement, lentement"
+    ]
+   ]
+  ],
+  [
+   "Lire un point",
+   [
+    [
+     "Je pars du point",
+     "sur la courbe"
+    ],
+    [
+     "Je descends",
+     "je lis l'année en bas"
+    ],
+    [
+     "Je vais à gauche",
+     "je lis la valeur"
+    ]
+   ]
+  ]
+ ],
+ "cours": [
+  {
+   "titre": "Je présente le graphique",
+   "items": [
+    "Je lis le titre. Il dit de quoi on parle.",
+    "Je regarde l'axe du bas. C'est souvent le temps.",
+    "Je regarde l'axe de gauche. C'est la quantité.",
+    "Je note l'unité. Des millions ? Des pour cent ?",
+    "Je lis la légende. Elle dit qui est qui.",
+    "Je dis qui a fait le graphique, et quand.",
+    "Une phrase suffit : « Ce graphique montre... entre... et... »"
+   ]
+  },
+  {
+   "titre": "Je lis des chiffres précis",
+   "items": [
+    "Je relève la valeur de départ.",
+    "Je relève la valeur d'arrivée.",
+    "Je relève le point le plus haut et le plus bas.",
+    "Je donne toujours l'année avec le chiffre.",
+    "Exemple : « En 1950, on compte 2,5 milliards d'habitants. »",
+    "Un chiffre sans année ne vaut rien."
+   ]
+  },
+  {
+   "titre": "Je décris l'évolution",
+   "items": [
+    "Je découpe la courbe en périodes.",
+    "Une période = un mouvement : monte, descend, stagne.",
+    "Je dis de combien. « Elle double. » « Elle perd un tiers. »",
+    "J'utilise les bons verbes : augmente, diminue, stagne.",
+    "Je repère les ruptures : l'endroit où ça change d'un coup.",
+    "S'il y a deux courbes, je les compare. Je dis où elles se croisent.",
+    "Je ne dis jamais « ça fait comme ça »."
+   ]
+  },
+  {
+   "titre": "Je conclus",
+   "items": [
+    "Je relis la question posée.",
+    "Je réponds avec ce que j'ai vu dans le graphique.",
+    "Je cite un chiffre pour prouver.",
+    "Je peux expliquer avec ce que je sais du cours.",
+    "Une ou deux phrases, pas plus.",
+    "Exemple : « La population augmente fortement, surtout après 1950. »"
+   ]
+  }
+ ],
+ "memos": [
+  [
+   "PLDC",
+   "Présente, Lis, Décris, Conclus. Dans cet ordre."
+  ],
+  [
+   "Le chiffre voyage avec sa date",
+   "Jamais un chiffre tout seul."
+  ],
+  [
+   "Horizontal = le temps",
+   "Hori-ZONTAL comme l'ho-RI-zon : c'est couché."
+  ],
+  [
+   "Monte, descend, stagne",
+   "Trois mots. Toute courbe tient dedans."
+  ]
+ ],
+ "pieges": [
+  "Oublier l'unité. 20 quoi ? Des euros ? Des millions ?",
+  "Confondre les deux axes. Le temps est en bas.",
+  "Dire « ça augmente » sans donner un seul chiffre.",
+  "Décrire point par point au lieu de décrire des périodes.",
+  "Oublier la légende quand il y a plusieurs courbes.",
+  "Donner la source sans sa date. Des chiffres de 1990 sont vieux.",
+  "Inventer une explication qui n'est pas dans le graphique.",
+  "Oublier de répondre à la question posée."
+ ],
+ "qcm": [
+  {
+   "t": "qcm",
+   "q": "Quelle est la toute première étape ?",
+   "o": [
+    "Présenter le graphique",
+    "Donner son avis",
+    "Lire les chiffres",
+    "Conclure"
+   ],
+   "r": 0,
+   "e": "On présente d'abord : titre, axes, unités, légende, source."
+  },
+  {
+   "t": "qcm",
+   "q": "Sur quel axe trouve-t-on le plus souvent le temps ?",
+   "o": [
+    "L'axe horizontal, en bas",
+    "L'axe vertical, à gauche",
+    "Dans le titre",
+    "Dans la source"
+   ],
+   "r": 0,
+   "e": "Le temps est presque toujours sur l'axe horizontal, celui du bas."
+  },
+  {
+   "t": "vf",
+   "q": "Un chiffre peut être donné sans préciser l'année.",
+   "r": 1,
+   "e": "Faux. Un chiffre va toujours avec sa date, sinon il ne veut rien dire."
+  },
+  {
+   "t": "qcm",
+   "q": "Que veut dire « la courbe stagne » ?",
+   "o": [
+    "Elle ne bouge presque pas",
+    "Elle monte très vite",
+    "Elle descend",
+    "Elle s'arrête"
+   ],
+   "r": 0,
+   "e": "Stagner, c'est rester au même niveau."
+  },
+  {
+   "t": "qcm",
+   "q": "Où lis-tu ce que mesure le graphique ?",
+   "o": [
+    "Sur l'axe vertical et son unité",
+    "Dans la source",
+    "En bas à droite",
+    "Sur la courbe"
+   ],
+   "r": 0,
+   "e": "L'axe vertical porte la quantité et son unité."
+  },
+  {
+   "t": "trou",
+   "q": "Complète la méthode.",
+   "parts": [
+    "1. Je ",
+    0,
+    " · 2. Je ",
+    1,
+    " · 3. Je ",
+    2,
+    " · 4. Je ",
+    3
+   ],
+   "sel": [
+    {
+     "o": [
+      "présente",
+      "dessine",
+      "recopie"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "lis",
+      "copie",
+      "efface"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "décris",
+      "invente",
+      "dessine"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "conclus",
+      "recommence",
+      "oublie"
+     ],
+     "r": 0
+    }
+   ],
+   "e": "Présente, Lis, Décris, Conclus. Le moyen de retenir : PLDC."
+  },
+  {
+   "t": "qcm",
+   "q": "Quel verbe décrit une baisse ?",
+   "o": [
+    "Diminuer",
+    "Progresser",
+    "Croître",
+    "Stagner"
+   ],
+   "r": 0,
+   "e": "Diminuer, baisser, reculer, chuter : tous disent que ça descend."
+  },
+  {
+   "t": "vf",
+   "q": "La source sert à savoir d'où viennent les chiffres.",
+   "r": 0,
+   "e": "Vrai. Elle dit qui a fourni les données, et souvent quand."
+  },
+  {
+   "t": "qcm",
+   "q": "Le point le plus haut de la courbe s'appelle :",
+   "o": [
+    "Un pic",
+    "Un creux",
+    "Une source",
+    "Une unité"
+   ],
+   "r": 0,
+   "e": "Le pic est le maximum. Le creux est le minimum."
+  },
+  {
+   "t": "qcm",
+   "q": "« Entre 1950 et 2000, la population mondiale passe de 2,5 à 6 milliards. » Cette phrase :",
+   "o": [
+    "Décrit une évolution chiffrée",
+    "Présente le graphique",
+    "Donne la source",
+    "Pose une hypothèse"
+   ],
+   "r": 0,
+   "e": "Elle décrit l'évolution sur une période, avec des chiffres. C'est l'étape 3."
+  },
+  {
+   "t": "vf",
+   "q": "Il faut décrire chaque point de la courbe un par un.",
+   "r": 1,
+   "e": "Faux. On découpe en périodes. Un mouvement par période."
+  },
+  {
+   "t": "qcm",
+   "q": "Une rupture dans la courbe, c'est :",
+   "o": [
+    "Un moment où l'évolution change d'un coup",
+    "Un trou dans le papier",
+    "La fin du graphique",
+    "Une erreur du dessinateur"
+   ],
+   "r": 0,
+   "e": "La rupture marque un changement net de direction ou de rythme."
+  },
+  {
+   "t": "assoc",
+   "q": "Associe le verbe au mouvement.",
+   "g": [
+    [
+     "Augmenter",
+     "Ça monte"
+    ],
+    [
+     "Chuter",
+     "Ça descend vite"
+    ],
+    [
+     "Stagner",
+     "Ça ne bouge pas"
+    ]
+   ],
+   "e": "Trois mouvements, trois familles de verbes."
+  },
+  {
+   "t": "qcm",
+   "q": "Quelle phrase est la mieux écrite ?",
+   "o": [
+    "En 1980, la production atteint 50 millions de tonnes.",
+    "Ça fait 50 à peu près.",
+    "La courbe va vers le haut là.",
+    "C'est beaucoup plus qu'avant."
+   ],
+   "r": 0,
+   "e": "Une date, un chiffre, une unité. C'est ce qui rapporte des points."
+  },
+  {
+   "t": "vf",
+   "q": "On peut expliquer l'évolution avec ses connaissances du cours.",
+   "r": 0,
+   "e": "Vrai, dans la conclusion. Mais il faut d'abord décrire ce qu'on voit."
+  },
+  {
+   "t": "qcm",
+   "q": "Tu lis « en milliers » le long de l'axe vertical. 40 signifie :",
+   "o": [
+    "40 000",
+    "40",
+    "400",
+    "4 000 000"
+   ],
+   "r": 0,
+   "e": "« En milliers » multiplie par 1 000. Lis toujours cette mention."
+  },
+  {
+   "t": "trou",
+   "q": "Complète la phrase de présentation.",
+   "parts": [
+    "Ce graphique montre l'évolution de la population ",
+    0,
+    " 1900 ",
+    1,
+    " 2020."
+   ],
+   "sel": [
+    {
+     "o": [
+      "entre",
+      "dans",
+      "sur"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "et",
+      "ou",
+      "puis"
+     ],
+     "r": 0
+    }
+   ],
+   "e": "« Entre ... et ... » encadre la période étudiée."
+  },
+  {
+   "t": "qcm",
+   "q": "À quoi sert la légende ?",
+   "o": [
+    "À dire ce que représente chaque courbe",
+    "À donner le titre",
+    "À indiquer la source",
+    "À numéroter les années"
+   ],
+   "r": 0,
+   "e": "Sans la légende, on ne sait pas quelle courbe est quoi."
+  },
+  {
+   "t": "assoc",
+   "q": "Associe l'étape à ce qu'elle contient.",
+   "g": [
+    [
+     "Présenter",
+     "Titre, axes, unités, légende, source"
+    ],
+    [
+     "Lire",
+     "Des chiffres datés"
+    ],
+    [
+     "Décrire",
+     "Les périodes et leurs mouvements"
+    ],
+    [
+     "Conclure",
+     "La réponse à la question"
+    ]
+   ],
+   "e": "Chaque étape a son contenu. Ne les mélange pas."
+  },
+  {
+   "t": "qcm",
+   "q": "La dernière chose à faire avant de rendre :",
+   "o": [
+    "Vérifier qu'on a répondu à la question posée",
+    "Recompter les points",
+    "Effacer le brouillon",
+    "Redessiner la courbe"
+   ],
+   "r": 0,
+   "e": "Beaucoup de copies décrivent bien mais oublient de répondre."
+  }
+ ]
+}

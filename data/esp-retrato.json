@@ -1,0 +1,872 @@
+{
+ "titre": "El retrato moral : décrire le caractère",
+ "sous": "Espagnol LV2 • 5e • Unidad 2, séance 4 • page 30",
+ "essentiel": "Je décris le caractère avec <mark>SER</mark> et <mark>TENER</mark>. Je compare deux personnes avec <mark>tan ... como</mark>.",
+ "vocab": [
+  [
+   "Las cualidades",
+   "Les qualités",
+   [
+    [
+     "simpático / simpática",
+     "sympathique"
+    ],
+    [
+     "amable",
+     "aimable, gentil"
+    ],
+    [
+     "alegre",
+     "joyeux, joyeuse"
+    ],
+    [
+     "divertido / divertida",
+     "amusant, amusante"
+    ],
+    [
+     "gracioso / graciosa",
+     "drôle"
+    ],
+    [
+     "generoso / generosa",
+     "généreux, généreuse"
+    ],
+    [
+     "cariñoso / cariñosa",
+     "affectueux, affectueuse"
+    ],
+    [
+     "valiente",
+     "courageux, courageuse"
+    ],
+    [
+     "inteligente",
+     "intelligent, intelligente"
+    ],
+    [
+     "trabajador / trabajadora",
+     "travailleur, travailleuse"
+    ],
+    [
+     "curioso / curiosa",
+     "curieux, curieuse"
+    ],
+    [
+     "soñador / soñadora",
+     "rêveur, rêveuse"
+    ],
+    [
+     "serio / seria",
+     "sérieux, sérieuse"
+    ]
+   ]
+  ],
+  [
+   "Los defectos",
+   "Les défauts",
+   [
+    [
+     "antipático / antipática",
+     "antipathique"
+    ],
+    [
+     "perezoso / perezosa",
+     "paresseux, paresseuse"
+    ],
+    [
+     "egoísta",
+     "égoïste"
+    ],
+    [
+     "tonto / tonta",
+     "bête"
+    ],
+    [
+     "testarudo / testaruda",
+     "têtu, têtue"
+    ],
+    [
+     "orgulloso / orgullosa",
+     "orgueilleux, orgueilleuse"
+    ],
+    [
+     "hablador / habladora",
+     "bavard, bavarde"
+    ],
+    [
+     "nervioso / nerviosa",
+     "nerveux, nerveuse"
+    ],
+    [
+     "tímido / tímida",
+     "timide"
+    ],
+    [
+     "rebelde",
+     "rebelle"
+    ],
+    [
+     "travieso / traviesa",
+     "espiègle"
+    ]
+   ]
+  ],
+  [
+   "Tener + un nombre",
+   "Tener + un nom",
+   [
+    [
+     "tener buen carácter",
+     "avoir bon caractère"
+    ],
+    [
+     "tener mal carácter",
+     "avoir mauvais caractère"
+    ],
+    [
+     "tener sentido del humor",
+     "avoir le sens de l'humour"
+    ],
+    [
+     "tener paciencia",
+     "être patient"
+    ],
+    [
+     "tener miedo",
+     "avoir peur"
+    ],
+    [
+     "tener ganas de",
+     "avoir envie de"
+    ]
+   ]
+  ],
+  [
+   "Comparar",
+   "Comparer",
+   [
+    [
+     "tan ... como",
+     "aussi ... que"
+    ],
+    [
+     "tanto ... como",
+     "autant ... que"
+    ],
+    [
+     "igual que",
+     "pareil que"
+    ],
+    [
+     "también",
+     "aussi"
+    ],
+    [
+     "tampoco",
+     "non plus"
+    ],
+    [
+     "pero",
+     "mais"
+    ],
+    [
+     "los dos / las dos",
+     "tous les deux / toutes les deux"
+    ]
+   ]
+  ],
+  [
+   "Presentar un documento",
+   "Présenter un document",
+   [
+    [
+     "el documento",
+     "le document"
+    ],
+    [
+     "una viñeta",
+     "une vignette"
+    ],
+    [
+     "una tira cómica",
+     "une bande dessinée, un strip"
+    ],
+    [
+     "el autor / la autora",
+     "l'auteur, l'autrice"
+    ],
+    [
+     "el personaje",
+     "le personnage"
+    ],
+    [
+     "el dibujo",
+     "le dessin"
+    ],
+    [
+     "se titula",
+     "cela s'intitule"
+    ],
+    [
+     "trata de",
+     "cela parle de"
+    ],
+    [
+     "en la imagen hay",
+     "sur l'image il y a"
+    ],
+    [
+     "a la izquierda",
+     "à gauche"
+    ],
+    [
+     "a la derecha",
+     "à droite"
+    ]
+   ]
+  ],
+  [
+   "Mafalda",
+   "Mafalda",
+   [
+    [
+     "una niña",
+     "une petite fille"
+    ],
+    [
+     "argentino / argentina",
+     "argentin, argentine"
+    ],
+    [
+     "el mundo",
+     "le monde"
+    ],
+    [
+     "la paz",
+     "la paix"
+    ],
+    [
+     "la sopa",
+     "la soupe"
+    ],
+    [
+     "odiar",
+     "détester"
+    ],
+    [
+     "preocuparse por",
+     "s'inquiéter pour"
+    ],
+    [
+     "hacer preguntas",
+     "poser des questions"
+    ]
+   ]
+  ]
+ ],
+ "reperesTitre": "Les repères clés",
+ "reperes": [
+  [
+   "SER · être",
+   [
+    [
+     "yo",
+     "<b>soy</b>"
+    ],
+    [
+     "tú",
+     "<b>eres</b>"
+    ],
+    [
+     "él / ella",
+     "<b>es</b>"
+    ],
+    [
+     "nosotros",
+     "<b>somos</b>"
+    ],
+    [
+     "vosotros",
+     "<b>sois</b>"
+    ],
+    [
+     "ellos / ellas",
+     "<b>son</b>"
+    ]
+   ],
+   "Ce que la personne EST : son caractère, son origine."
+  ],
+  [
+   "TENER · avoir",
+   [
+    [
+     "yo",
+     "<b>tengo</b>"
+    ],
+    [
+     "tú",
+     "<b>tienes</b>"
+    ],
+    [
+     "él / ella",
+     "<b>tiene</b>"
+    ],
+    [
+     "nosotros",
+     "<b>tenemos</b>"
+    ],
+    [
+     "vosotros",
+     "<b>tenéis</b>"
+    ],
+    [
+     "ellos / ellas",
+     "<b>tienen</b>"
+    ]
+   ],
+   "Ce que la personne A : un caractère, de l'humour, de la patience."
+  ],
+  [
+   "El comparativo de igualdad",
+   [
+    [
+     "devant un adjectif",
+     "<b>tan</b> + adjectif + <b>como</b>"
+    ],
+    [
+     "devant un adverbe",
+     "<b>tan</b> + adverbe + <b>como</b>"
+    ],
+    [
+     "devant un nom",
+     "<b>tanto/a/os/as</b> + nom + <b>como</b>"
+    ],
+    [
+     "après un verbe",
+     "verbe + <b>tanto como</b>"
+    ]
+   ],
+   "tan ne change jamais. tanto s'accorde avec le nom qui suit."
+  ],
+  [
+   "Les quatre formes de tanto",
+   [
+    [
+     "masculin singulier",
+     "<b>tanto</b> dinero"
+    ],
+    [
+     "féminin singulier",
+     "<b>tanta</b> paciencia"
+    ],
+    [
+     "masculin pluriel",
+     "<b>tantos</b> amigos"
+    ],
+    [
+     "féminin pluriel",
+     "<b>tantas</b> amigas"
+    ]
+   ]
+  ],
+  [
+   "L'accord de l'adjectif",
+   [
+    [
+     "finit par -o",
+     "au féminin : <b>-a</b> &nbsp;(simpático / simpática)"
+    ],
+    [
+     "finit par -e",
+     "ne change pas &nbsp;(alegre, rebelde)"
+    ],
+    [
+     "finit par une consonne",
+     "ne change pas &nbsp;(joven, feliz)"
+    ],
+    [
+     "sauf les nationalités",
+     "au féminin : <b>+ a</b> &nbsp;(español / española)"
+    ],
+    [
+     "finit par -or",
+     "au féminin : <b>+ a</b> &nbsp;(trabajador / trabajadora)"
+    ],
+    [
+     "pluriel après voyelle",
+     "<b>+ s</b> &nbsp;(simpáticos)"
+    ],
+    [
+     "pluriel après consonne",
+     "<b>+ es</b> &nbsp;(trabajadores)"
+    ]
+   ]
+  ],
+  [
+   "Mafalda en cinq repères",
+   [
+    [
+     "El autor",
+     "Quino, un dessinateur argentin"
+    ],
+    [
+     "Primera viñeta",
+     "29 de septiembre de 1964"
+    ],
+    [
+     "Última viñeta",
+     "25 de junio de 1973"
+    ],
+    [
+     "El país",
+     "Argentina"
+    ],
+    [
+     "Lo que odia",
+     "la sopa"
+    ]
+   ],
+   "Quino s'appelait en réalité Joaquín Salvador Lavado."
+  ]
+ ],
+ "cours": [
+  {
+   "titre": "Les adjectifs du portrait moral",
+   "items": [
+    "Le portrait moral décrit le caractère. Pas le physique.",
+    "<b>Es simpática.</b> Elle est sympathique.",
+    "<b>Es trabajador.</b> Il est travailleur.",
+    "L'adjectif s'accorde toujours avec la personne.",
+    "Adjectif en <b>-o</b> : il fait <b>-a</b> au féminin. Simpátic<b>o</b> &rarr; simpátic<b>a</b>.",
+    "Adjectif en <b>-e</b> : il ne change pas. Alegre reste alegre.",
+    "Adjectif en <b>-or</b> : il prend un <b>-a</b>. Trabajad<b>or</b> &rarr; trabajador<b>a</b>.",
+    "Au pluriel : <b>+ s</b> après une voyelle, <b>+ es</b> après une consonne.",
+    "Deux adjectifs se relient par <b>y</b> : es alegre <b>y</b> generosa.",
+    "Pour nuancer : <b>muy</b> (très), <b>bastante</b> (assez), <b>un poco</b> (un peu).",
+    "Attention : <b>un poco</b> s'utilise surtout pour un défaut."
+   ]
+  },
+  {
+   "titre": "SER et TENER pour présenter",
+   "items": [
+    "Deux verbes se partagent le travail.",
+    "<b>SER</b> + adjectif, pour ce que la personne EST.",
+    "Exemple : <b>Mafalda es curiosa y rebelde.</b>",
+    "<b>TENER</b> + nom, pour ce que la personne A.",
+    "Exemple : <b>Tiene buen carácter.</b> Elle a bon caractère.",
+    "Exemple : <b>Tiene sentido del humor.</b> Elle a le sens de l'humour.",
+    "On garde SER pour l'origine : <b>Es de Argentina.</b>",
+    "On garde TENER pour l'âge : <b>Tiene seis años.</b>",
+    "Pour présenter quelqu'un, j'utilise la 3e personne.",
+    "<b>Se llama</b> Mafalda. <b>Vive</b> en Argentina. <b>Es</b> curiosa."
+   ]
+  },
+  {
+   "titre": "Le comparatif d'égalité",
+   "items": [
+    "Comparer à égalité, c'est dire que c'est pareil.",
+    "En français : aussi ... que, autant ... que.",
+    "Avec un <b>adjectif</b> : <b>tan</b> + adjectif + <b>como</b>.",
+    "<b>Mafalda es tan curiosa como Felipe.</b> Aussi curieuse que Felipe.",
+    "Avec un <b>adverbe</b> : <b>tan</b> + adverbe + <b>como</b>.",
+    "<b>Habla tan rápido como su amigo.</b>",
+    "<b>tan</b> ne change jamais. Ni au féminin, ni au pluriel.",
+    "Avec un <b>nom</b> : <b>tanto</b> + nom + <b>como</b>.",
+    "Là, tanto s'accorde : <b>tantos amigos como yo</b>, <b>tantas amigas como yo</b>.",
+    "Avec un <b>verbe</b> seul : verbe + <b>tanto como</b>.",
+    "<b>Trabaja tanto como yo.</b> Il travaille autant que moi.",
+    "Le mot <b>como</b> n'a pas d'accent ici. Il compare, il ne questionne pas."
+   ]
+  },
+  {
+   "titre": "Présenter un document : Mafalda",
+   "items": [
+    "Présenter un document, c'est dire ce que c'est avant d'en parler.",
+    "<b>Es una viñeta.</b> C'est une vignette de bande dessinée.",
+    "<b>El autor es Quino.</b> L'auteur est Quino.",
+    "<b>El personaje principal es Mafalda.</b>",
+    "Je situe ensuite : <b>a la izquierda</b>, <b>a la derecha</b>, <b>en la imagen hay</b>.",
+    "Mafalda est une petite fille argentine.",
+    "Quino l'a dessinée de 1964 à 1973.",
+    "Elle est curieuse, rebelle et un peu pessimiste.",
+    "Elle se préoccupe du monde et de la paix.",
+    "Elle déteste la soupe : <b>odia la sopa</b>.",
+    "Elle pose sans arrêt des questions aux adultes."
+   ]
+  }
+ ],
+ "extras": [
+  {
+   "ico": "🔍",
+   "titre": "Rédiger le portrait de Mafalda",
+   "sous": "la trace écrite, en cinq phrases",
+   "ton": "vert",
+   "items": [
+    "<b>1.</b> Se llama Mafalda. Es un personaje de cómic.",
+    "<b>2.</b> Es de Argentina. El autor es Quino.",
+    "<b>3.</b> Es curiosa, inteligente y muy rebelde.",
+    "<b>4.</b> Tiene sentido del humor, pero es un poco pesimista.",
+    "<b>5.</b> Es tan curiosa como sus amigos, y odia la sopa."
+   ]
+  }
+ ],
+ "memos": [
+  [
+   "SER pour être, TENER pour avoir",
+   "<b>Es</b> simpática : ce qu'elle est.<br><b>Tiene</b> buen carácter : ce qu'elle a."
+  ],
+  [
+   "TAN ne bouge jamais",
+   "tan simpático, tan simpática, tan simpáticos.<br>Devant un adjectif, c'est toujours <b>tan</b>."
+  ],
+  [
+   "TANTO colle au nom",
+   "<b>tantos</b> amigos, <b>tantas</b> amigas.<br>Il prend le genre et le nombre du nom."
+  ],
+  [
+   "Le sandwich",
+   "<b>tan</b> ... <b>como</b>.<br>L'adjectif est la garniture, au milieu."
+  ],
+  [
+   "COMO sans accent compare",
+   "¿<b>Cómo</b> estás? pose une question.<br><b>como</b> tú compare. Pas d'accent."
+  ],
+  [
+   "Adjectif en -e, rien à faire",
+   "alegre, rebelde, inteligente, valiente.<br>Garçon ou fille, c'est pareil."
+  ]
+ ],
+ "pieges": [
+  "<b>✗ Es tanto simpático como yo.</b> &rarr; <b>✓ Es tan simpático como yo.</b> Devant un adjectif, c'est tan.",
+  "<b>✗ Tiene tan amigos como yo.</b> &rarr; <b>✓ Tiene tantos amigos como yo.</b> Devant un nom, c'est tanto.",
+  "<b>✗ Es simpático cómo tú.</b> &rarr; <b>✓ Es simpático como tú.</b> Le como qui compare n'a pas d'accent.",
+  "<b>✗ Mafalda es inteligenta.</b> &rarr; <b>✓ Mafalda es inteligente.</b> Les adjectifs en -e ne changent pas.",
+  "<b>✗ Es trabajadora y simpático.</b> &rarr; <b>✓ Es trabajadora y simpática.</b> Tout s'accorde avec la même personne.",
+  "<b>✗ Tiene simpática.</b> &rarr; <b>✓ Es simpática.</b> Un adjectif va toujours avec SER.",
+  "<b>✗ Es buen carácter.</b> &rarr; <b>✓ Tiene buen carácter.</b> Un nom va toujours avec TENER.",
+  "<b>✗ Son tan simpático como nosotros.</b> &rarr; <b>✓ Son tan simpáticos como nosotros.</b> L'adjectif se met au pluriel.",
+  "<b>✗ Es muy tan simpático como yo.</b> &rarr; <b>✓ Es tan simpático como yo.</b> On ne met jamais muy devant tan.",
+  "<b>✗ Trabaja tan como yo.</b> &rarr; <b>✓ Trabaja tanto como yo.</b> Après un verbe seul, c'est tanto como."
+ ],
+ "qcm": [
+  {
+   "t": "qcm",
+   "q": "Comment dit-on « Elle est sympathique » ?",
+   "o": [
+    "Es simpática",
+    "Tiene simpática",
+    "Es simpático",
+    "Tiene simpático"
+   ],
+   "r": 0,
+   "e": "Un adjectif va avec SER. Et il s'accorde au féminin : simpática."
+  },
+  {
+   "t": "qcm",
+   "q": "Comment dit-on « Il a bon caractère » ?",
+   "o": [
+    "Tiene buen carácter",
+    "Es buen carácter",
+    "Tiene bueno carácter",
+    "Es carácter bueno"
+   ],
+   "r": 0,
+   "e": "Carácter est un nom, donc TENER. Et bueno devient buen devant un nom masculin."
+  },
+  {
+   "t": "vf",
+   "q": "Pour dire qu'une personne est travailleuse, on utilise TENER.",
+   "r": 1,
+   "e": "Faux. Trabajadora est un adjectif, donc SER : es trabajadora."
+  },
+  {
+   "t": "qcm",
+   "q": "Quel est le féminin de « trabajador » ?",
+   "o": [
+    "trabajadora",
+    "trabajadore",
+    "trabajadra",
+    "trabajador"
+   ],
+   "r": 0,
+   "e": "Un adjectif en -or prend un -a au féminin : trabajadora."
+  },
+  {
+   "t": "qcm",
+   "q": "Quel est le féminin de « alegre » ?",
+   "o": [
+    "alegre",
+    "alegra",
+    "alegrea",
+    "alegro"
+   ],
+   "r": 0,
+   "e": "Les adjectifs qui finissent par -e ne changent pas. Alegre reste alegre."
+  },
+  {
+   "t": "trou",
+   "q": "Complète la comparaison :",
+   "parts": [
+    "Mafalda es ",
+    0,
+    " curiosa ",
+    1,
+    " Felipe."
+   ],
+   "sel": [
+    {
+     "o": [
+      "tan",
+      "tanto",
+      "tanta"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "como",
+      "cómo",
+      "que"
+     ],
+     "r": 0
+    }
+   ],
+   "e": "Devant un adjectif, c'est tan. Et como n'a pas d'accent quand il compare."
+  },
+  {
+   "t": "qcm",
+   "q": "Comment dit-on « Elle a autant d'amis que moi » ?",
+   "o": [
+    "Tiene tantos amigos como yo",
+    "Tiene tan amigos como yo",
+    "Tiene tanto amigos como yo",
+    "Es tan amigos como yo"
+   ],
+   "r": 0,
+   "e": "Devant un nom, on utilise tanto, qui s'accorde : amigos est masculin pluriel, donc tantos."
+  },
+  {
+   "t": "vf",
+   "q": "Le mot « tan » s'accorde au féminin et au pluriel.",
+   "r": 1,
+   "e": "Faux. Tan ne change jamais. C'est tanto qui s'accorde, et seulement devant un nom."
+  },
+  {
+   "t": "assoc",
+   "q": "Relie chaque structure à son usage.",
+   "g": [
+    [
+     "tan + adjectif + como",
+     "comparer une qualité"
+    ],
+    [
+     "tanto/a/os/as + nom + como",
+     "comparer une quantité"
+    ],
+    [
+     "verbe + tanto como",
+     "comparer une action"
+    ],
+    [
+     "ser + adjectif",
+     "dire ce que la personne est"
+    ]
+   ],
+   "e": "Adjectif ou adverbe : tan. Nom : tanto accordé. Verbe seul : tanto como."
+  },
+  {
+   "t": "qcm",
+   "q": "Comment dit-on « Elle travaille autant que moi » ?",
+   "o": [
+    "Trabaja tanto como yo",
+    "Trabaja tan como yo",
+    "Trabaja tanta como yo",
+    "Es tan trabaja como yo"
+   ],
+   "r": 0,
+   "e": "Après un verbe seul, la formule est : verbe + tanto como."
+  },
+  {
+   "t": "trou",
+   "q": "Complète avec la bonne forme de tanto :",
+   "parts": [
+    "Tiene ",
+    0,
+    " paciencia como su madre y ",
+    1,
+    " amigos como yo."
+   ],
+   "sel": [
+    {
+     "o": [
+      "tanta",
+      "tanto",
+      "tantas"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "tantos",
+      "tanto",
+      "tantas"
+     ],
+     "r": 0
+    }
+   ],
+   "e": "Paciencia est féminin singulier : tanta. Amigos est masculin pluriel : tantos."
+  },
+  {
+   "t": "qcm",
+   "q": "Qui a créé le personnage de Mafalda ?",
+   "o": [
+    "Quino",
+    "Cervantes",
+    "Goscinny",
+    "Hergé"
+   ],
+   "r": 0,
+   "e": "Quino, de son vrai nom Joaquín Salvador Lavado. C'est un dessinateur argentin."
+  },
+  {
+   "t": "qcm",
+   "q": "De quel pays vient Mafalda ?",
+   "o": [
+    "Argentina",
+    "España",
+    "México",
+    "Chile"
+   ],
+   "r": 0,
+   "e": "Mafalda est argentine. On dit : Mafalda es de Argentina."
+  },
+  {
+   "t": "vf",
+   "q": "Mafalda déteste la soupe.",
+   "r": 0,
+   "e": "Vrai. C'est une de ses caractéristiques les plus connues : odia la sopa."
+  },
+  {
+   "t": "assoc",
+   "q": "Relie chaque adjectif à sa traduction.",
+   "g": [
+    [
+     "perezoso",
+     "paresseux"
+    ],
+    [
+     "hablador",
+     "bavard"
+    ],
+    [
+     "valiente",
+     "courageux"
+    ],
+    [
+     "testarudo",
+     "têtu"
+    ]
+   ],
+   "e": "Quatre adjectifs du portrait moral. Trois défauts, et une qualité : valiente."
+  },
+  {
+   "t": "qcm",
+   "q": "Quel adjectif veut dire « drôle » ?",
+   "o": [
+    "gracioso",
+    "perezoso",
+    "orgulloso",
+    "nervioso"
+   ],
+   "r": 0,
+   "e": "Gracioso veut dire drôle. Perezoso veut dire paresseux."
+  },
+  {
+   "t": "trou",
+   "q": "Complète la présentation du document :",
+   "parts": [
+    "El documento es una ",
+    0,
+    " y el ",
+    1,
+    " es Quino."
+   ],
+   "sel": [
+    {
+     "o": [
+      "viñeta",
+      "sopa",
+      "paz"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "autor",
+      "personaje",
+      "dibujo"
+     ],
+     "r": 0
+    }
+   ],
+   "e": "Une viñeta est une vignette de bande dessinée. L'autor est celui qui l'a créée."
+  },
+  {
+   "t": "qcm",
+   "q": "Comment dit-on « à gauche » en espagnol ?",
+   "o": [
+    "a la izquierda",
+    "a la derecha",
+    "en la imagen",
+    "al fondo"
+   ],
+   "r": 0,
+   "e": "A la izquierda veut dire à gauche. A la derecha veut dire à droite."
+  },
+  {
+   "t": "vf",
+   "q": "Dans « es tan amable como su hermano », le mot como porte un accent.",
+   "r": 1,
+   "e": "Faux. Le como qui compare n'a pas d'accent. Seul ¿cómo? qui pose une question en porte un."
+  },
+  {
+   "t": "qcm",
+   "q": "Comment dit-on « Ils sont aussi sympathiques que nous » ?",
+   "o": [
+    "Son tan simpáticos como nosotros",
+    "Son tan simpático como nosotros",
+    "Son tantos simpáticos como nosotros",
+    "Tienen tan simpáticos como nosotros"
+   ],
+   "r": 0,
+   "e": "Tan ne change pas, mais l'adjectif s'accorde au masculin pluriel : simpáticos."
+  }
+ ],
+ "reflexeSous": "La question à te poser avant d'écrire une phrase.",
+ "reflexe": [
+  [
+   "C'est un <b>adjectif</b> : simpático, alegre, trabajador",
+   "<b>SER</b> : es simpático"
+  ],
+  [
+   "C'est un <b>nom</b> : carácter, paciencia, humor",
+   "<b>TENER</b> : tiene buen carácter"
+  ],
+  [
+   "Je compare avec un <b>adjectif</b> ou un adverbe",
+   "<b>tan</b> ... <b>como</b>, et tan ne change jamais"
+  ],
+  [
+   "Je compare avec un <b>nom</b>",
+   "<b>tanto/a/os/as</b> ... <b>como</b>, accordé au nom"
+  ],
+  [
+   "Je compare avec un <b>verbe</b> seul",
+   "verbe + <b>tanto como</b>"
+  ],
+  [
+   "L'adjectif finit par -e ou par une consonne",
+   "il ne change pas au féminin"
+  ]
+ ]
+}

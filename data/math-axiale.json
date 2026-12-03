@@ -1,0 +1,539 @@
+{
+ "titre": "La symétrie axiale",
+ "sous": "Construire, les propriétés, et la différence avec la symétrie centrale",
+ "reflexeSous": "Choisir la bonne symétrie en une question.",
+ "reflexe": [
+  [
+   "On plie le long d'une droite",
+   "symétrie <b>axiale</b>"
+  ],
+  [
+   "On fait un demi-tour autour d'un point",
+   "symétrie <b>centrale</b>"
+  ],
+  [
+   "La figure est retournée comme dans un miroir",
+   "symétrie <b>axiale</b>"
+  ],
+  [
+   "La figure garde le même sens de lecture",
+   "symétrie <b>centrale</b>"
+  ],
+  [
+   "(d) coupe [AA'] en son milieu, à angle droit",
+   "symétrie <b>axiale</b> d'axe (d)"
+  ],
+  [
+   "O est le milieu de [AA']",
+   "symétrie <b>centrale</b> de centre O"
+  ]
+ ],
+ "essentiel": "La symétrie axiale, c'est un <mark>pliage le long d'une droite</mark>. L'axe est la <mark>médiatrice de [AA']</mark>.",
+ "lexique": [
+  [
+   "Symétrie axiale",
+   "Le pliage d'une figure le long d'une droite."
+  ],
+  [
+   "Axe de symétrie",
+   "La droite du pliage."
+  ],
+  [
+   "Axe de symétrie d'une figure",
+   "La droite de pliage où la figure se superpose à elle-même."
+  ],
+  [
+   "Symétrique",
+   "Le point obtenu après le pliage."
+  ],
+  [
+   "Médiatrice",
+   "La droite perpendiculaire à un segment, en son milieu."
+  ],
+  [
+   "Perpendiculaire",
+   "Qui forme un angle droit."
+  ],
+  [
+   "Milieu",
+   "Le point qui coupe un segment en deux longueurs égales."
+  ],
+  [
+   "Superposable",
+   "Qui se pose exactement sur l'autre."
+  ],
+  [
+   "Conserver",
+   "Garder la même mesure après la transformation."
+  ],
+  [
+   "Le sens",
+   "L'ordre de lecture des points d'une figure."
+  ],
+  [
+   "Symétrie centrale",
+   "Le demi-tour autour d'un point."
+  ]
+ ],
+ "reperesTitre": "Les repères clés",
+ "reperes": [
+  [
+   "La règle de base",
+   "Si A n'est <b>pas</b> sur (d) : (d) est la <b>médiatrice</b> de [AA']. Si A est <b>sur</b> (d) : A' = A."
+  ],
+  [
+   "Ce que les deux symétries conservent",
+   [
+    [
+     "Les longueurs",
+     "oui"
+    ],
+    [
+     "Les mesures d'angles",
+     "oui"
+    ],
+    [
+     "Les aires",
+     "oui"
+    ],
+    [
+     "L'alignement",
+     "oui"
+    ],
+    [
+     "Les milieux",
+     "oui"
+    ],
+    [
+     "Le parallélisme",
+     "oui"
+    ]
+   ],
+   "Elles conservent tout, sauf le sens pour la symétrie axiale."
+  ],
+  [
+   "Axiale ou centrale",
+   [
+    [
+     "Axiale",
+     "un pliage le long d'une droite"
+    ],
+    [
+     "Centrale",
+     "un demi-tour autour d'un point"
+    ],
+    [
+     "Axiale",
+     "le sens est inversé"
+    ],
+    [
+     "Centrale",
+     "le sens est conservé"
+    ]
+   ]
+  ],
+  [
+   "Axes et centre des figures",
+   [
+    [
+     "Carré",
+     "4 axes · 1 centre"
+    ],
+    [
+     "Rectangle non carré",
+     "2 axes · 1 centre"
+    ],
+    [
+     "Losange non carré",
+     "2 axes · 1 centre"
+    ],
+    [
+     "Parallélogramme quelconque",
+     "0 axe · 1 centre"
+    ],
+    [
+     "Triangle équilatéral",
+     "3 axes · 0 centre"
+    ],
+    [
+     "Triangle isocèle non équilatéral",
+     "1 axe · 0 centre"
+    ],
+    [
+     "Cercle",
+     "une infinité d'axes · 1 centre"
+    ]
+   ],
+   "Le parallélogramme quelconque est le piège : un centre, aucun axe."
+  ]
+ ],
+ "extras": [
+  {
+   "ico": "📐",
+   "titre": "Construire un symétrique",
+   "sous": "la méthode, point par point",
+   "ton": "vert",
+   "items": [
+    "<b>1.</b> Depuis A, trace la <b>perpendiculaire</b> à l'axe (d).",
+    "<b>2.</b> Appelle H le point où elle coupe (d).",
+    "<b>3.</b> Reporte la longueur <b>AH</b> de l'autre côté.",
+    "<b>4.</b> Tu obtiens A'. Vérifie : <b>AH = HA'</b>.",
+    "Pour une figure, recommence pour chaque sommet, puis relie."
+   ]
+  }
+ ],
+ "cours": [
+  {
+   "titre": "Le symétrique d'un point",
+   "items": [
+    "On se donne une droite (d), appelée l'<b>axe</b>.",
+    "Le symétrique de A est le point A' obtenu par <b>pliage</b>.",
+    "(d) est la <b>médiatrice</b> du segment [AA'].",
+    "Donc (d) est <b>perpendiculaire</b> à [AA'].",
+    "Et (d) passe par le <b>milieu</b> de [AA'].",
+    "Si A est <b>sur</b> l'axe, alors A' = A. Le point ne bouge pas."
+   ]
+  },
+  {
+   "titre": "Construire le symétrique",
+   "items": [
+    "Trace la perpendiculaire à (d) passant par A.",
+    "Note H le point d'intersection avec (d).",
+    "Reporte la même longueur de l'autre côté : <b>AH = HA'</b>.",
+    "Pour une figure, construis le symétrique de <b>chaque sommet</b>.",
+    "Relie ensuite les points dans le même ordre.",
+    "Au compas : pointe sur deux points de (d), même écartement."
+   ]
+  },
+  {
+   "titre": "Ce que la symétrie conserve",
+   "items": [
+    "Les <b>longueurs</b> ne changent pas.",
+    "Les <b>mesures d'angles</b> ne changent pas.",
+    "Les <b>aires</b> et les <b>périmètres</b> ne changent pas.",
+    "L'<b>alignement</b>, les <b>milieux</b> et le <b>parallélisme</b> sont gardés.",
+    "L'image d'une <b>droite</b> est une droite.",
+    "L'image d'un <b>segment</b> est un segment de même longueur.",
+    "L'image d'un <b>cercle</b> est un cercle de même rayon.",
+    "Mais le <b>sens</b> est inversé : c'est l'effet miroir."
+   ]
+  },
+  {
+   "titre": "Axiale ou centrale : comment choisir",
+   "items": [
+    "La symétrie <b>axiale</b> se fait par rapport à une <b>droite</b>.",
+    "La symétrie <b>centrale</b> se fait par rapport à un <b>point</b>.",
+    "L'axiale <b>retourne</b> la figure, comme un miroir.",
+    "La centrale la fait <b>tourner</b> d'un demi-tour.",
+    "Une figure a un <b>axe de symétrie</b> si le pliage la superpose à elle-même.",
+    "Elle a un <b>centre de symétrie</b> si le demi-tour ne la change pas.",
+    "Le parallélogramme <b>quelconque</b> a un centre et aucun axe."
+   ]
+  }
+ ],
+ "memos": [
+  [
+   "Axe ou centre ?",
+   "<b>A</b>xe = une dro<b>i</b>te. <b>C</b>entre = un point."
+  ],
+  [
+   "La médiatrice en deux mots",
+   "Elle coupe au <b>milieu</b>.<br>Elle coupe à <b>angle droit</b>."
+  ],
+  [
+   "Sur l'axe, on ne bouge pas",
+   "Si A est sur (d), alors A' = A."
+  ],
+  [
+   "Miroir ou demi-tour",
+   "L'axiale <b>retourne</b> la figure.<br>La centrale la fait <b>tourner</b>."
+  ],
+  [
+   "Tout est gardé, sauf le sens",
+   "Longueurs, angles, aires : conservés.<br>Le sens : inversé."
+  ],
+  [
+   "Le piège du parallélogramme",
+   "Quelconque : un centre, zéro axe.<br>Mais le rectangle a deux axes."
+  ]
+ ],
+ "pieges": [
+  "L'axe est une droite, pas un point. Ne dis pas centre.",
+  "La médiatrice doit couper le segment à angle droit.",
+  "Un point de l'axe reste à sa place. Il ne disparaît pas.",
+  "La symétrie axiale inverse le sens. La centrale le garde.",
+  "Le parallélogramme quelconque n'a aucun axe de symétrie.",
+  "Le triangle équilatéral a trois axes mais aucun centre.",
+  "Reporte la longueur, ne la mesure pas au jugé."
+ ],
+ "qcm": [
+  {
+   "t": "qcm",
+   "q": "Le symétrique de A par rapport à la droite (d) est le point A' tel que...",
+   "o": [
+    "(d) soit la médiatrice de [AA']",
+    "(d) passe par A",
+    "(d) soit perpendiculaire à [AA'] sans passer par son milieu",
+    "(d) soit parallèle à [AA']"
+   ],
+   "r": 0,
+   "e": "C'est la définition : l'axe (d) est la médiatrice de [AA']. Il coupe [AA'] en son milieu, à angle droit."
+  },
+  {
+   "t": "vf",
+   "q": "Si le point A se trouve sur l'axe (d), alors son symétrique est lui-même.",
+   "r": 0,
+   "e": "Vrai. Un point situé sur l'axe ne bouge pas lors du pliage : A' = A."
+  },
+  {
+   "t": "qcm",
+   "q": "La médiatrice d'un segment est la droite qui...",
+   "o": [
+    "passe par le milieu et forme un angle droit",
+    "passe par une extrémité",
+    "est parallèle au segment",
+    "coupe le segment n'importe où"
+   ],
+   "r": 0,
+   "e": "Deux conditions à la fois : passer par le milieu, et être perpendiculaire au segment."
+  },
+  {
+   "t": "vf",
+   "q": "La symétrie axiale change la longueur des segments.",
+   "r": 1,
+   "e": "Faux. Les longueurs sont conservées. La figure et son image sont superposables."
+  },
+  {
+   "t": "qcm",
+   "q": "Qu'est-ce qui n'est PAS conservé par la symétrie axiale ?",
+   "o": [
+    "Le sens de lecture de la figure",
+    "Les longueurs",
+    "Les mesures d'angles",
+    "Les aires"
+   ],
+   "r": 0,
+   "e": "Tout est conservé sauf le sens : la symétrie axiale retourne la figure, comme un miroir."
+  },
+  {
+   "t": "trou",
+   "q": "Complète la définition :",
+   "parts": [
+    "La symétrie axiale se fait par rapport à une ",
+    0,
+    ". La symétrie centrale se fait par rapport à un ",
+    1,
+    "."
+   ],
+   "sel": [
+    {
+     "o": [
+      "droite",
+      "point",
+      "figure"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "segment",
+      "droite",
+      "point"
+     ],
+     "r": 2
+    }
+   ],
+   "e": "Axiale : une droite, l'axe. Centrale : un point, le centre."
+  },
+  {
+   "t": "qcm",
+   "q": "Combien d'axes de symétrie a un carré ?",
+   "o": [
+    "4",
+    "2",
+    "1",
+    "Aucun"
+   ],
+   "r": 0,
+   "e": "Le carré a 4 axes : les deux médiatrices des côtés et les deux diagonales."
+  },
+  {
+   "t": "qcm",
+   "q": "Combien d'axes de symétrie a un rectangle qui n'est pas un carré ?",
+   "o": [
+    "2",
+    "4",
+    "1",
+    "Aucun"
+   ],
+   "r": 0,
+   "e": "Les deux médiatrices des côtés. Attention, ses diagonales ne sont pas des axes."
+  },
+  {
+   "t": "vf",
+   "q": "Un parallélogramme quelconque possède un centre de symétrie mais aucun axe de symétrie.",
+   "r": 0,
+   "e": "Vrai. Son centre est le point d'intersection des diagonales. Il n'a aucun axe."
+  },
+  {
+   "t": "qcm",
+   "q": "Combien d'axes de symétrie a un triangle équilatéral ?",
+   "o": [
+    "3",
+    "1",
+    "2",
+    "Aucun"
+   ],
+   "r": 0,
+   "e": "Un axe par sommet. En revanche, il n'a pas de centre de symétrie."
+  },
+  {
+   "t": "assoc",
+   "q": "Associe chaque figure à son nombre d'axes de symétrie.",
+   "g": [
+    [
+     "Le carré",
+     "4 axes"
+    ],
+    [
+     "Le losange non carré",
+     "2 axes"
+    ],
+    [
+     "Le triangle isocèle non équilatéral",
+     "1 axe"
+    ],
+    [
+     "Le parallélogramme quelconque",
+     "0 axe"
+    ]
+   ],
+   "e": "Le losange a ses deux diagonales pour axes. Le parallélogramme quelconque n'en a aucun."
+  },
+  {
+   "t": "qcm",
+   "q": "Pour construire le symétrique de A par rapport à (d), on trace d'abord...",
+   "o": [
+    "la perpendiculaire à (d) passant par A",
+    "la parallèle à (d) passant par A",
+    "le milieu de (d)",
+    "un cercle de centre A"
+   ],
+   "r": 0,
+   "e": "On trace la perpendiculaire, on note H son intersection avec (d), puis on reporte AH de l'autre côté."
+  },
+  {
+   "t": "trou",
+   "q": "Complète la construction :",
+   "parts": [
+    "On appelle H le point où la perpendiculaire coupe l'axe. On doit alors avoir AH ",
+    0,
+    " HA'. Le point H est le ",
+    1,
+    " de [AA']."
+   ],
+   "sel": [
+    {
+     "o": [
+      "=",
+      "<",
+      ">"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "symétrique",
+      "milieu",
+      "sommet"
+     ],
+     "r": 1
+    }
+   ],
+   "e": "H est le milieu de [AA'], donc AH = HA'. C'est ce qui garantit la bonne construction."
+  },
+  {
+   "t": "vf",
+   "q": "La symétrie centrale conserve le sens de lecture de la figure.",
+   "r": 0,
+   "e": "Vrai. Le demi-tour garde le sens. Seule la symétrie axiale l'inverse."
+  },
+  {
+   "t": "qcm",
+   "q": "Une figure est superposable à son image. Cela veut dire que...",
+   "o": [
+    "les deux ont exactement la même forme et la même taille",
+    "les deux sont au même endroit",
+    "l'image est plus grande",
+    "l'image est plus petite"
+   ],
+   "r": 0,
+   "e": "Superposable veut dire qu'en la retournant on la pose exactement sur l'autre."
+  },
+  {
+   "t": "qcm",
+   "q": "Le symétrique d'un segment de 7 cm par une symétrie axiale mesure...",
+   "o": [
+    "7 cm",
+    "3,5 cm",
+    "14 cm",
+    "On ne peut pas savoir"
+   ],
+   "r": 0,
+   "e": "Les longueurs sont conservées. Le segment image mesure aussi 7 cm."
+  },
+  {
+   "t": "assoc",
+   "q": "Associe chaque élément à ce qu'il définit.",
+   "g": [
+    [
+     "La médiatrice de [AA']",
+     "L'axe de symétrie"
+    ],
+    [
+     "Le milieu de [AA']",
+     "Le centre de symétrie"
+    ],
+    [
+     "Le pliage le long d'une droite",
+     "La symétrie axiale"
+    ],
+    [
+     "Le demi-tour autour d'un point",
+     "La symétrie centrale"
+    ]
+   ],
+   "e": "Le mot médiatrice renvoie à l'axe. Le mot milieu renvoie au centre."
+  },
+  {
+   "t": "vf",
+   "q": "Le cercle possède une infinité d'axes de symétrie.",
+   "r": 0,
+   "e": "Vrai. Toute droite passant par son centre est un axe de symétrie."
+  },
+  {
+   "t": "qcm",
+   "q": "L'image d'un angle de 40° par une symétrie axiale est un angle de...",
+   "o": [
+    "40°",
+    "20°",
+    "80°",
+    "140°"
+   ],
+   "r": 0,
+   "e": "Les mesures d'angles sont conservées. L'angle image mesure aussi 40°."
+  },
+  {
+   "t": "qcm",
+   "q": "Trois points sont alignés. Après une symétrie axiale, leurs images sont...",
+   "o": [
+    "alignées",
+    "en triangle",
+    "confondues",
+    "impossibles à placer"
+   ],
+   "r": 0,
+   "e": "L'alignement est conservé par les deux symétries."
+  }
+ ]
+}

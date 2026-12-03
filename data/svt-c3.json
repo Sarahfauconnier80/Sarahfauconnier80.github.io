@@ -1,0 +1,553 @@
+{
+ "titre": "Les besoins du muscle et ses déchets",
+ "sous": "Et comment analyser une expérience",
+ "reflexeSous": "Ce que le document te montre, et ce qu'il prouve.",
+ "reflexe": [
+  ["L'eau de chaux se <b>trouble</b>", "le muscle rejette du <b>dioxyde de carbone</b>"],
+  ["La réserve de glucose <b>baisse</b>", "le muscle consomme du glucose pendant l'effort"],
+  ["Les cellules sont <b>pâles</b>", "il reste peu de glucose"],
+  ["Deux montages, un seul avec le muscle", "celui <b>sans</b> muscle est le témoin"],
+  ["On me demande ce que je vois", "je décris sans expliquer, c'est l'observation"],
+  ["On me demande qui transporte", "c'est le <b>sang</b>, à l'aller comme au retour"]
+ ],
+ "essentiel": "Le muscle consomme du glucose et du dioxygène. Il rejette du dioxyde de carbone.",
+ "lexique": [
+  [
+   "Glucose",
+   "Un sucre. Le carburant des cellules."
+  ],
+  [
+   "Dioxygène",
+   "Un gaz de l'air. Le muscle le consomme. Noté O2."
+  ],
+  [
+   "Nutriment",
+   "Une substance issue de la digestion des aliments."
+  ],
+  [
+   "Glucose de réserve",
+   "Le glucose stocké dans le muscle."
+  ],
+  [
+   "Cellule musculaire",
+   "Une petite unité vivante. Le muscle en contient des milliers."
+  ],
+  [
+   "Dioxyde de carbone",
+   "Un gaz rejeté par le muscle. Noté CO2."
+  ],
+  [
+   "Déchet",
+   "Ce que la cellule produit et doit éliminer."
+  ],
+  [
+   "Eau de chaux",
+   "Un liquide qui détecte le dioxyde de carbone."
+  ],
+  [
+   "Expérience témoin",
+   "L'expérience de référence, qui sert à comparer."
+  ],
+  [
+   "Hypothèse",
+   "Une réponse que l'on propose avant de tester."
+  ],
+  [
+   "Observer",
+   "Noter ce que l'on voit, sans expliquer."
+  ],
+  [
+   "Interpréter",
+   "Expliquer ce que l'observation veut dire."
+  ],
+  [
+   "Conclure",
+   "Répondre à la question de départ."
+  ]
+ ],
+ "reperesTitre": "La méthode et les tests",
+ "reperes": [
+  [
+   "Analyser une expérience, en 4 temps",
+   [
+    [
+     "Ce que l'on veut montrer",
+     "le problème et l'hypothèse"
+    ],
+    [
+     "Ce que l'on fait",
+     "on décrit l'expérience"
+    ],
+    [
+     "Ce que l'on observe",
+     "on note le résultat"
+    ],
+    [
+     "Ce que l'on interprète et conclut",
+     "j'explique, puis je réponds"
+    ]
+   ],
+   "C'est la trame de ton prof. Elle ne change jamais."
+  ],
+  [
+   "Ce qui entre, ce qui sort",
+   [
+    [
+     "Entre dans le muscle",
+     "glucose et dioxygène"
+    ],
+    [
+     "Sort du muscle",
+     "dioxyde de carbone"
+    ],
+    [
+     "Transporteur",
+     "le sang"
+    ]
+   ]
+  ],
+  [
+   "Le test du dioxyde de carbone",
+   [
+    [
+     "Eau de chaux claire",
+     "pas de dioxyde de carbone"
+    ],
+    [
+     "Eau de chaux trouble",
+     "dioxyde de carbone présent"
+    ]
+   ]
+  ],
+  [
+   "L'expérience du glucose",
+   [
+    [
+     "Témoin",
+     "un muscle sans effort"
+    ],
+    [
+     "Expérience",
+     "un muscle à l'effort"
+    ],
+    [
+     "Seule différence",
+     "l'effort"
+    ],
+    [
+     "Résultat",
+     "la réserve passe d'environ 22 à 4 g/kg"
+    ]
+   ]
+  ],
+  [
+   "Le glucose pendant l'effort",
+   [
+    [
+     "Au repos, avant",
+     "réserve pleine"
+    ],
+    [
+     "Pendant l'effort",
+     "la réserve baisse"
+    ],
+    [
+     "Après, au repos",
+     "la réserve remonte"
+    ]
+   ],
+   "Sur la coloration : rose intense = beaucoup de glucose, pâle = peu."
+  ],
+  [
+   "Les mots pour conclure",
+   [
+    [
+     "On sait que",
+     "la connaissance de départ"
+    ],
+    [
+     "On voit que",
+     "l'observation"
+    ],
+    [
+     "Donc je conclus que",
+     "la réponse"
+    ]
+   ]
+  ]
+ ],
+ "cours": [
+  {
+   "titre": "Le muscle a besoin de glucose",
+   "items": [
+    "Hypothèse : le muscle a besoin de glucose pendant l'effort.",
+    "Témoin : un muscle sans effort. On mesure sa réserve de glucose.",
+    "Expérience : le même muscle, mais à l'effort.",
+    "Observation : la réserve de glucose baisse.",
+    "Elle passe d'environ 22 à 4 g par kg de muscle.",
+    "Au repos, après l'effort, elle remonte.",
+    "On le voit aussi dans les cellules : colorées avant, pâles après.",
+    "Conclusion : le muscle consomme du glucose pour fonctionner."
+   ]
+  },
+  {
+   "titre": "Le muscle a aussi besoin de dioxygène",
+   "items": [
+    "Le dioxygène est un gaz de l'air.",
+    "Le sang l'apporte jusqu'au muscle.",
+    "Le muscle en consomme pendant l'effort.",
+    "Plus l'effort est intense, plus il en consomme.",
+    "Le sang apporte aussi le glucose.",
+    "Il emporte le dioxyde de carbone, qui est un déchet."
+   ]
+  },
+  {
+   "titre": "Le muscle rejette du dioxyde de carbone",
+   "items": [
+    "Problème : comment prouver qu'un muscle rejette du dioxyde de carbone ?",
+    "On enferme un morceau de muscle frais dans une enceinte.",
+    "On place de l'eau de chaux dedans.",
+    "L'expérience témoin est la même, mais sans le muscle.",
+    "Témoin : l'eau de chaux reste claire.",
+    "Avec le muscle : l'eau de chaux se trouble.",
+    "Conclusion : le muscle rejette du dioxyde de carbone."
+   ]
+  },
+  {
+   "titre": "La méthode, et l'expérience témoin",
+   "items": [
+    "1. Ce que l'on veut montrer. J'écris le problème et mon hypothèse.",
+    "2. Ce que l'on fait. Je décris le matériel et les gestes.",
+    "3. Ce que l'on observe. Je note le résultat, sans l'expliquer.",
+    "4. Ce que l'on interprète et conclut. J'explique, puis je réponds.",
+    "J'écris toujours le témoin ET l'expérience, à chaque étape.",
+    "Le témoin est l'expérience de référence. Il sert à comparer.",
+    "Il ne doit y avoir qu'une seule différence avec l'expérience.",
+    "Le témoin montre le résultat quand le muscle est absent."
+   ]
+  }
+ ],
+ "memos": [
+  [
+   "MFOC",
+   "Montrer, Faire, Observer, Conclure. Le C : j'explique puis je réponds."
+  ],
+  [
+   "Trouble = CO2",
+   "Si c'est trouble, c'est que le CO2 est là."
+  ],
+  [
+   "Une seule différence",
+   "Deux différences, et l'expérience ne prouve plus rien."
+  ],
+  [
+   "Observer n'est pas expliquer",
+   "Observer : « C'est trouble. » Expliquer : « Il y a du CO2. »"
+  ],
+  [
+   "Le sang fait les courses",
+   "Il livre le glucose et le dioxygène. Il emporte le déchet."
+  ]
+ ],
+ "pieges": [
+  "Écrire la conclusion dans la partie « Ce que l'on observe ».",
+  "Oublier de décrire l'expérience témoin.",
+  "Mettre deux différences entre le témoin et l'expérience.",
+  "Dire « l'eau de chaux change ». Le mot attendu est : elle se trouble.",
+  "Confondre glucose et dioxyde de carbone. L'un entre, l'autre sort.",
+  "Dire que le muscle fabrique le glucose. Il le reçoit de l'alimentation.",
+  "Oublier le dioxygène. Le muscle a besoin des deux.",
+  "Oublier que l'activité sur le glucose est aussi une expérience."
+ ],
+ "qcm": [
+  {
+   "t": "qcm",
+   "q": "Que consomme le muscle pour fonctionner ?",
+   "o": [
+    "Du glucose et du dioxygène",
+    "Du dioxyde de carbone",
+    "De l'eau de chaux",
+    "Des déchets"
+   ],
+   "r": 0,
+   "e": "Le glucose et le dioxygène entrent. Le dioxyde de carbone sort."
+  },
+  {
+   "t": "qcm",
+   "q": "D'où vient le glucose ?",
+   "o": [
+    "De l'alimentation",
+    "Du muscle lui-même",
+    "De l'air respiré",
+    "De l'eau de chaux"
+   ],
+   "r": 0,
+   "e": "Le glucose est un nutriment, issu de la digestion des aliments."
+  },
+  {
+   "t": "vf",
+   "q": "Pendant un effort d'endurance, la réserve de glucose du muscle augmente.",
+   "r": 1,
+   "e": "Faux. Elle baisse pendant l'effort. Elle remonte au repos."
+  },
+  {
+   "t": "qcm",
+   "q": "L'eau de chaux se trouble. Qu'est-ce que cela prouve ?",
+   "o": [
+    "La présence de dioxyde de carbone",
+    "La présence de dioxygène",
+    "La présence de glucose",
+    "Rien du tout"
+   ],
+   "r": 0,
+   "e": "L'eau de chaux est le détecteur du dioxyde de carbone."
+  },
+  {
+   "t": "qcm",
+   "q": "À quoi sert l'expérience témoin ?",
+   "o": [
+    "À comparer",
+    "À gagner du temps",
+    "À doubler le résultat",
+    "À remplacer l'hypothèse"
+   ],
+   "r": 0,
+   "e": "C'est l'expérience de référence. Sans elle, on ne peut rien conclure."
+  },
+  {
+   "t": "trou",
+   "q": "Complète la méthode du prof.",
+   "parts": [
+    "Ce que l'on veut ",
+    0,
+    " · ce que l'on ",
+    1,
+    " · ce que l'on ",
+    2,
+    " · ce que l'on ",
+    3
+   ],
+   "sel": [
+    {
+     "o": [
+      "montrer",
+      "croire",
+      "copier"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "fait",
+      "pense",
+      "oublie"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "observe",
+      "imagine",
+      "devine"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "interprète et conclut",
+      "oublie",
+      "recommence"
+     ],
+     "r": 0
+    }
+   ],
+   "e": "Montrer, Faire, Observer, Interpréter et conclure. Toujours dans cet ordre."
+  },
+  {
+   "t": "vf",
+   "q": "Entre le témoin et l'expérience, il peut y avoir deux différences.",
+   "r": 1,
+   "e": "Faux. Une seule différence. Sinon on ne sait pas laquelle explique le résultat."
+  },
+  {
+   "t": "qcm",
+   "q": "Après l'effort, au repos, la réserve de glucose du muscle :",
+   "o": [
+    "Remonte",
+    "Continue à baisser",
+    "Disparaît",
+    "Ne bouge plus"
+   ],
+   "r": 0,
+   "e": "Le repos permet de reconstituer la réserve."
+  },
+  {
+   "t": "qcm",
+   "q": "« L'eau de chaux se trouble. » Cette phrase est :",
+   "o": [
+    "Une observation",
+    "Une conclusion",
+    "Une hypothèse",
+    "Un problème"
+   ],
+   "r": 0,
+   "e": "On note ce qu'on voit, sans l'expliquer. C'est l'observation."
+  },
+  {
+   "t": "qcm",
+   "q": "« Le muscle rejette du dioxyde de carbone. » Cette phrase est :",
+   "o": [
+    "Une conclusion",
+    "Une observation",
+    "Une description",
+    "Un titre"
+   ],
+   "r": 0,
+   "e": "C'est la réponse au problème posé. Donc la conclusion."
+  },
+  {
+   "t": "vf",
+   "q": "Le dioxyde de carbone est un déchet produit par le muscle.",
+   "r": 0,
+   "e": "Vrai. Le muscle le produit et doit l'éliminer."
+  },
+  {
+   "t": "qcm",
+   "q": "Sur la coloration des cellules, un rose très intense signifie :",
+   "o": [
+    "Beaucoup de glucose",
+    "Peu de glucose",
+    "Beaucoup de CO2",
+    "Un muscle mort"
+   ],
+   "r": 0,
+   "e": "Plus la couleur rose est intense, plus la cellule contient de glucose."
+  },
+  {
+   "t": "assoc",
+   "q": "Associe chaque étape à son contenu.",
+   "g": [
+    [
+     "Ce que l'on veut montrer",
+     "Le problème et l'hypothèse"
+    ],
+    [
+     "Ce que l'on fait",
+     "La description de l'expérience"
+    ],
+    [
+     "Ce que l'on observe",
+     "Le résultat vu"
+    ],
+    [
+     "Ce que l'on interprète et conclut",
+     "L'explication et la réponse"
+    ]
+   ],
+   "e": "Quatre étapes, quatre contenus. Ne les mélange pas."
+  },
+  {
+   "t": "qcm",
+   "q": "Dans l'expérience du glucose, quel est le témoin ?",
+   "o": [
+    "Un muscle sans effort",
+    "Un muscle à l'effort",
+    "De l'eau de chaux",
+    "Une cellule colorée"
+   ],
+   "r": 0,
+   "e": "Le témoin est le muscle sans effort. La seule différence est l'effort."
+  },
+  {
+   "t": "trou",
+   "q": "Complète la phrase de conclusion.",
+   "parts": [
+    "On sait que l'eau de chaux se trouble en présence de ",
+    0,
+    ". On voit qu'elle se trouble. Donc le muscle en ",
+    1,
+    "."
+   ],
+   "sel": [
+    {
+     "o": [
+      "dioxyde de carbone",
+      "glucose",
+      "dioxygène"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "rejette",
+      "consomme",
+      "fabrique"
+     ],
+     "r": 0
+    }
+   ],
+   "e": "On sait que..., on voit que..., donc je conclus que... C'est la trame du prof."
+  },
+  {
+   "t": "qcm",
+   "q": "Dans l'expérience de l'eau de chaux, quelle est la seule différence ?",
+   "o": [
+    "La présence du muscle",
+    "La couleur de l'enceinte",
+    "La durée",
+    "La température"
+   ],
+   "r": 0,
+   "e": "Tout est identique sauf le muscle. C'est donc lui qui trouble l'eau de chaux."
+  },
+  {
+   "t": "vf",
+   "q": "Le muscle fabrique lui-même son glucose.",
+   "r": 1,
+   "e": "Faux. Il le reçoit par l'alimentation et le met en réserve."
+  },
+  {
+   "t": "qcm",
+   "q": "Qu'est-ce qui transporte le glucose et le dioxygène jusqu'au muscle ?",
+   "o": [
+    "Le sang",
+    "L'eau de chaux",
+    "Les os",
+    "L'estomac"
+   ],
+   "r": 0,
+   "e": "Le sang livre le glucose et le dioxygène. Il emporte le dioxyde de carbone."
+  },
+  {
+   "t": "assoc",
+   "q": "Associe le mot à ce qu'il désigne.",
+   "g": [
+    [
+     "Glucose",
+     "Ce que le muscle consomme"
+    ],
+    [
+     "Dioxyde de carbone",
+     "Ce que le muscle rejette"
+    ],
+    [
+     "Eau de chaux",
+     "Ce qui sert à détecter"
+    ]
+   ],
+   "e": "L'un entre, l'autre sort, le troisième sert à le prouver."
+  },
+  {
+   "t": "qcm",
+   "q": "Plus l'effort est intense, plus le muscle :",
+   "o": [
+    "Consomme de dioxygène",
+    "Fabrique du glucose",
+    "Rejette du dioxygène",
+    "Se repose"
+   ],
+   "r": 0,
+   "e": "La consommation de dioxygène et de glucose augmente avec l'intensité."
+  }
+ ]
+}

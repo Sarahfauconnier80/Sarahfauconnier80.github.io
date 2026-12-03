@@ -1,0 +1,582 @@
+{
+ "titre": "La ponctuation",
+ "sous": "Français • 5e • Séance 6 • grammaire",
+ "essentiel": "La ponctuation <mark>forte</mark> ferme une phrase. La ponctuation <mark>faible</mark> organise l'intérieur de la phrase.",
+ "lexique": [
+  [
+   "La ponctuation",
+   "Les signes qui organisent et éclairent une phrase."
+  ],
+  [
+   "Ponctuation forte",
+   "Les signes qui terminent une phrase."
+  ],
+  [
+   "Ponctuation faible",
+   "Les signes qui séparent à l'intérieur de la phrase."
+  ],
+  [
+   "Le point",
+   "Il ferme une phrase qui déclare quelque chose."
+  ],
+  [
+   "Le point d'interrogation",
+   "Il ferme une question posée directement."
+  ],
+  [
+   "Le point d'exclamation",
+   "Il marque une émotion, un ordre, une surprise."
+  ],
+  [
+   "Les points de suspension",
+   "Ils laissent la phrase inachevée."
+  ],
+  [
+   "La virgule",
+   "Elle sépare ou isole, sans fermer la phrase."
+  ],
+  [
+   "Le point-virgule",
+   "Il sépare deux propositions liées par le sens."
+  ],
+  [
+   "Les deux-points",
+   "Ils annoncent une explication ou une parole."
+  ],
+  [
+   "Les guillemets",
+   "Ils encadrent des paroles rapportées ou une citation."
+  ],
+  [
+   "Le tiret",
+   "Il marque le changement de personne dans un dialogue."
+  ],
+  [
+   "Phrase déclarative",
+   "Elle déclare quelque chose. Elle finit par un point."
+  ],
+  [
+   "Phrase interrogative",
+   "Elle pose une question. Elle finit par un point d'interrogation."
+  ],
+  [
+   "Phrase exclamative",
+   "Elle exprime une émotion forte."
+  ],
+  [
+   "Mot mis en apostrophe",
+   "Le mot par lequel on appelle quelqu'un."
+  ]
+ ],
+ "reperesTitre": "Les repères clés",
+ "reperes": [
+  [
+   "La ponctuation forte",
+   [
+    [
+     "<b>.</b> le point",
+     "la phrase déclare"
+    ],
+    [
+     "<b>?</b> le point d'interrogation",
+     "la phrase interroge"
+    ],
+    [
+     "<b>!</b> le point d'exclamation",
+     "la phrase s'exclame"
+    ],
+    [
+     "<b>...</b> les points de suspension",
+     "la phrase reste en suspens"
+    ]
+   ],
+   "Après un signe fort qui termine la phrase, le mot suivant prend une majuscule."
+  ],
+  [
+   "La ponctuation faible",
+   [
+    [
+     "<b>,</b> la virgule",
+     "elle sépare ou isole"
+    ],
+    [
+     "<b>;</b> le point-virgule",
+     "il sépare deux propositions liées"
+    ],
+    [
+     "<b>:</b> les deux-points",
+     "ils annoncent"
+    ]
+   ],
+   "Elle ne ferme pas la phrase. Pas de majuscule après."
+  ],
+  [
+   "Les autres signes",
+   [
+    [
+     "<b>« »</b> les guillemets",
+     "les paroles rapportées"
+    ],
+    [
+     "<b>-</b> le tiret",
+     "le changement de personne"
+    ],
+    [
+     "<b>( )</b> les parenthèses",
+     "une précision en plus"
+    ]
+   ]
+  ],
+  [
+   "Les quatre emplois de la virgule",
+   [
+    [
+     "une énumération",
+     "Il prend un sac, un stylo, un cahier."
+    ],
+    [
+     "un complément déplacé",
+     "Hier, il est parti."
+    ],
+    [
+     "une apposition",
+     "Scapin, le valet, ment."
+    ],
+    [
+     "un mot mis en apostrophe",
+     "Monsieur, écoutez-moi."
+    ]
+   ]
+  ],
+  [
+   "Les espaces en français",
+   [
+    [
+     "avant <b>.</b> et <b>,</b>",
+     "aucune espace"
+    ],
+    [
+     "avant <b>?</b> <b>!</b> <b>;</b> <b>:</b>",
+     "une espace"
+    ],
+    [
+     "après tout signe",
+     "une espace"
+    ],
+    [
+     "à l'intérieur des guillemets",
+     "une espace de chaque côté"
+    ]
+   ],
+   "C'est une règle propre au français. L'anglais ne la suit pas."
+  ],
+  [
+   "Ce qu'annoncent les deux-points",
+   [
+    [
+     "une explication",
+     "Il est en retard : son bus a eu une panne."
+    ],
+    [
+     "une énumération",
+     "Il faut trois choses : du temps, du calme, un stylo."
+    ],
+    [
+     "une parole rapportée",
+     "Il dit : « Je viens. »"
+    ]
+   ]
+  ]
+ ],
+ "cours": [
+  {
+   "titre": "Forte ou faible : deux familles",
+   "items": [
+    "La ponctuation sert à organiser la phrase.",
+    "Sans elle, on ne comprend plus rien.",
+    "Il existe deux familles de signes.",
+    "La ponctuation <b>forte</b> ferme la phrase.",
+    "Ce sont le point, le point d'interrogation, le point d'exclamation.",
+    "Les points de suspension en font partie aussi.",
+    "Après un signe fort, le mot suivant prend une <b>majuscule</b>.",
+    "La ponctuation <b>faible</b> organise l'intérieur de la phrase.",
+    "Ce sont la virgule, le point-virgule, les deux-points.",
+    "Elle ne ferme rien. Il n'y a donc pas de majuscule après."
+   ]
+  },
+  {
+   "titre": "Les signes qui ferment la phrase",
+   "items": [
+    "Le <b>point</b> ferme une phrase qui déclare quelque chose.",
+    "Exemple : Scapin invente une histoire.",
+    "Le <b>point d'interrogation</b> ferme une question posée directement.",
+    "Exemple : Que diable allait-il faire dans cette galère ?",
+    "Attention : une question indirecte ne prend pas de point d'interrogation.",
+    "Exemple : Je me demande s'il viendra.",
+    "Le <b>point d'exclamation</b> marque une émotion forte.",
+    "Il marque aussi un ordre, une surprise, un cri.",
+    "Exemple : Quel malheur !",
+    "Les <b>points de suspension</b> laissent la phrase inachevée.",
+    "Ils s'écrivent toujours à trois. Jamais deux, jamais quatre."
+   ]
+  },
+  {
+   "titre": "Les signes qui organisent la phrase",
+   "items": [
+    "La <b>virgule</b> sépare les éléments d'une énumération.",
+    "Exemple : Il prend un sac, un stylo, un cahier.",
+    "Elle isole un complément déplacé en début de phrase.",
+    "Exemple : Hier, il est parti.",
+    "Elle encadre une apposition : Scapin, le valet, ment.",
+    "Elle suit le mot par lequel on appelle quelqu'un : Monsieur, écoutez-moi.",
+    "Le <b>point-virgule</b> sépare deux propositions liées par le sens.",
+    "Il est plus fort qu'une virgule, plus faible qu'un point.",
+    "Les <b>deux-points</b> annoncent quelque chose.",
+    "Ils annoncent une explication, une énumération ou une parole.",
+    "Après des deux-points, pas de majuscule, sauf si une citation commence."
+   ]
+  },
+  {
+   "titre": "Le dialogue et les espaces",
+   "items": [
+    "Les <b>guillemets</b> encadrent les paroles rapportées.",
+    "En français, ce sont des chevrons : « et ».",
+    "Le <b>tiret</b> marque le changement de personne qui parle.",
+    "Dans un dialogue, chaque réplique commence à la ligne.",
+    "Les <b>parenthèses</b> ajoutent une précision.",
+    "Les espaces suivent une règle précise en français.",
+    "Pas d'espace avant le point ni avant la virgule.",
+    "Une espace avant le point d'interrogation et le point d'exclamation.",
+    "Une espace avant le point-virgule et les deux-points.",
+    "Une espace après chaque signe de ponctuation.",
+    "Une espace à l'intérieur des guillemets, des deux côtés."
+   ]
+  }
+ ],
+ "memos": [
+  [
+   "Forte, elle ferme",
+   "Point, point d'interrogation, point d'exclamation.<br>Après eux : une majuscule."
+  ],
+  [
+   "Faible, elle range",
+   "Virgule, point-virgule, deux-points.<br>Après eux : pas de majuscule."
+  ],
+  [
+   "Les deux-points annoncent",
+   "Après eux arrive une explication, une liste ou une parole.<br>Ils ouvrent une porte."
+  ],
+  [
+   "Le point-virgule est un demi-point",
+   "Plus fort que la virgule. Plus faible que le point.<br>Il sépare sans fermer."
+  ],
+  [
+   "Les signes hauts veulent de l'air",
+   "<b>?</b> <b>!</b> <b>;</b> <b>:</b> ont une espace avant.<br>Le point et la virgule, non."
+  ],
+  [
+   "Trois points, pas quatre",
+   "Les points de suspension vont toujours par trois.<br>On n'ajoute pas de point final après."
+  ]
+ ],
+ "pieges": [
+  "Oublier la majuscule après un point. Un signe fort appelle toujours une majuscule.",
+  "Mettre une espace avant la virgule. Il n'en faut jamais.",
+  "Oublier l'espace avant le point d'interrogation. En français, elle est obligatoire.",
+  "Mettre une majuscule après un point-virgule. Il ne ferme pas la phrase.",
+  "Confondre les deux-points et le point-virgule. L'un annonce, l'autre sépare.",
+  "Mettre un point d'interrogation à une question indirecte. Je me demande s'il viendra.",
+  "Oublier de fermer les guillemets. Ils vont toujours par deux.",
+  "Écrire quatre points de suspension. Il y en a toujours trois.",
+  "Oublier le trait d'union : on écrit allait-il, et donnez-moi.",
+  "Terminer une phrase exclamative par un point. L'émotion demande un point d'exclamation."
+ ],
+ "qcm": [
+  {
+   "t": "qcm",
+   "q": "Lequel de ces signes est une ponctuation forte ?",
+   "o": [
+    "Le point d'interrogation",
+    "La virgule",
+    "Le point-virgule",
+    "Les deux-points"
+   ],
+   "r": 0,
+   "e": "Il ferme la phrase. La virgule, le point-virgule et les deux-points ne la ferment pas."
+  },
+  {
+   "t": "qcm",
+   "q": "Lequel de ces signes est une ponctuation faible ?",
+   "o": [
+    "La virgule",
+    "Le point",
+    "Le point d'exclamation",
+    "Les points de suspension"
+   ],
+   "r": 0,
+   "e": "La virgule organise l'intérieur de la phrase. Elle ne la ferme pas."
+  },
+  {
+   "t": "vf",
+   "q": "Après un point-virgule, le mot suivant prend une majuscule.",
+   "r": 1,
+   "e": "Faux. Le point-virgule est une ponctuation faible. Il ne ferme pas la phrase."
+  },
+  {
+   "t": "vf",
+   "q": "Après un point d'exclamation, le mot suivant prend une majuscule.",
+   "r": 0,
+   "e": "Vrai. C'est une ponctuation forte : elle ferme la phrase."
+  },
+  {
+   "t": "qcm",
+   "q": "Que font les deux-points ?",
+   "o": [
+    "Ils annoncent une explication, une liste ou une parole",
+    "Ils ferment la phrase",
+    "Ils séparent deux mots",
+    "Ils posent une question"
+   ],
+   "r": 0,
+   "e": "Les deux-points annoncent. Ils ouvrent sur ce qui vient après."
+  },
+  {
+   "t": "trou",
+   "q": "Ponctue la réplique de Scapin :",
+   "parts": [
+    "Que diable allait-il faire dans cette galère ",
+    0,
+    " Quel malheur ",
+    1
+   ],
+   "sel": [
+    {
+     "o": [
+      "?",
+      "!",
+      "."
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "!",
+      "?",
+      "."
+     ],
+     "r": 0
+    }
+   ],
+   "e": "La première phrase pose une question : point d'interrogation. La seconde est une exclamation."
+  },
+  {
+   "t": "qcm",
+   "q": "Combien de points comptent les points de suspension ?",
+   "o": [
+    "Trois",
+    "Deux",
+    "Quatre",
+    "Cinq"
+   ],
+   "r": 0,
+   "e": "Toujours trois. On n'ajoute pas de point final derrière."
+  },
+  {
+   "t": "qcm",
+   "q": "Quelle phrase est correctement ponctuée en français ?",
+   "o": [
+    "Tout ira bien !",
+    "Tout ira bien!",
+    "Tout ira bien !.",
+    "Tout ira bien ;"
+   ],
+   "r": 0,
+   "e": "En français, une espace précède le point d'exclamation. Et il ferme seul la phrase."
+  },
+  {
+   "t": "vf",
+   "q": "En français, on met une espace avant la virgule.",
+   "r": 1,
+   "e": "Faux. Pas d'espace avant la virgule ni avant le point. Seulement après."
+  },
+  {
+   "t": "assoc",
+   "q": "Associe chaque signe à son rôle.",
+   "g": [
+    [
+     "Le point",
+     "Fermer une phrase qui déclare"
+    ],
+    [
+     "Le point d'interrogation",
+     "Fermer une question"
+    ],
+    [
+     "La virgule",
+     "Séparer à l'intérieur de la phrase"
+    ],
+    [
+     "Les guillemets",
+     "Encadrer des paroles rapportées"
+    ]
+   ],
+   "e": "Deux signes forts, un signe faible, et un signe de dialogue."
+  },
+  {
+   "t": "qcm",
+   "q": "Quelle phrase ne prend PAS de point d'interrogation ?",
+   "o": [
+    "Je me demande s'il viendra",
+    "Viendra-t-il",
+    "Est-ce qu'il vient",
+    "Quand arrive-t-il"
+   ],
+   "r": 0,
+   "e": "C'est une question indirecte. Elle se termine par un simple point."
+  },
+  {
+   "t": "trou",
+   "q": "Complète avec le bon signe :",
+   "parts": [
+    "Il faut trois choses ",
+    0,
+    " du temps, du calme, un stylo."
+   ],
+   "sel": [
+    {
+     "o": [
+      ":",
+      ";",
+      "?"
+     ],
+     "r": 0
+    }
+   ],
+   "e": "Les deux-points annoncent une énumération."
+  },
+  {
+   "t": "qcm",
+   "q": "Dans « Hier, il est parti », à quoi sert la virgule ?",
+   "o": [
+    "À isoler un complément déplacé",
+    "À séparer une énumération",
+    "À fermer la phrase",
+    "À annoncer une parole"
+   ],
+   "r": 0,
+   "e": "Hier est un complément de temps placé en tête de phrase. La virgule l'isole."
+  },
+  {
+   "t": "qcm",
+   "q": "Dans « Monsieur, écoutez-moi », à quoi sert la virgule ?",
+   "o": [
+    "À isoler le mot par lequel on appelle quelqu'un",
+    "À séparer deux propositions",
+    "À annoncer une explication",
+    "À marquer une pause inutile"
+   ],
+   "r": 0,
+   "e": "Monsieur est mis en apostrophe. La virgule le détache du reste."
+  },
+  {
+   "t": "vf",
+   "q": "Le point-virgule est plus fort que la virgule et plus faible que le point.",
+   "r": 0,
+   "e": "Vrai. Il sépare deux propositions liées, sans fermer la phrase."
+  },
+  {
+   "t": "qcm",
+   "q": "Quels signes encadrent les paroles rapportées en français ?",
+   "o": [
+    "Les guillemets « »",
+    "Les parenthèses",
+    "Les tirets",
+    "Les crochets"
+   ],
+   "r": 0,
+   "e": "En français, ce sont les chevrons : « et »."
+  },
+  {
+   "t": "qcm",
+   "q": "À quoi sert le tiret dans un dialogue ?",
+   "o": [
+    "À marquer le changement de personne qui parle",
+    "À séparer deux mots",
+    "À fermer la phrase",
+    "À ajouter une précision"
+   ],
+   "r": 0,
+   "e": "Chaque tiret signale qu'une autre personne prend la parole."
+  },
+  {
+   "t": "trou",
+   "q": "Ponctue cette réplique :",
+   "parts": [
+    "Eh, vite, donnez-moi cette bourse ",
+    0,
+    " Ne craignez rien, tout ira bien ",
+    1
+   ],
+   "sel": [
+    {
+     "o": [
+      "!",
+      ".",
+      "?"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      ".",
+      "!",
+      "?"
+     ],
+     "r": 0
+    }
+   ],
+   "e": "La première est un ordre pressant : point d'exclamation. La seconde déclare calmement : point."
+  },
+  {
+   "t": "qcm",
+   "q": "Quelle série ne contient que des ponctuations fortes ?",
+   "o": [
+    ". ? !",
+    ". , ;",
+    ": ; ,",
+    "? , !"
+   ],
+   "r": 0,
+   "e": "Point, point d'interrogation, point d'exclamation. Les trois ferment la phrase."
+  },
+  {
+   "t": "vf",
+   "q": "Après des deux-points, le mot prend toujours une majuscule.",
+   "r": 1,
+   "e": "Faux. Pas de majuscule, sauf si une citation entre guillemets commence."
+  }
+ ],
+ "reflexeSous": "La question à te poser devant un signe de ponctuation.",
+ "reflexe": [
+  [
+   "Le signe ferme la phrase, le mot d'après prend une majuscule",
+   "<b>ponctuation forte</b> : . ? ! ..."
+  ],
+  [
+   "Le signe range l'intérieur de la phrase, pas de majuscule après",
+   "<b>ponctuation faible</b> : , ; :"
+  ],
+  [
+   "La phrase pose une question <b>directe</b>",
+   "point d'interrogation. Sinon, un simple point"
+  ],
+  [
+   "Quelque chose est annoncé : explication, liste, parole",
+   "les <b>deux-points</b>"
+  ],
+  [
+   "Le signe est haut : <b>? ! ; :</b>",
+   "une espace avant. Le point et la virgule, non"
+  ]
+ ]
+}

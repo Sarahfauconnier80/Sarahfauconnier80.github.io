@@ -1,0 +1,634 @@
+{
+ "titre": "Arithmétique et divisibilité",
+ "sous": "Maths • 5e • Chapitre 3",
+ "reflexeSous": "Ce que l'énoncé te montre, et le calcul qui suit.",
+ "reflexe": [
+  ["On me demande si un nombre est divisible par <b>3</b>", "j'additionne ses chiffres"],
+  ["Le nombre finit par <b>0</b>", "il est divisible par 2, par 5 <b>et</b> par 10"],
+  ["On me demande de tester le <b>4</b>", "je regarde les <b>deux</b> derniers chiffres"],
+  ["On me demande si un nombre est <b>premier</b>", "je teste 2, 3, 5, 7, 11, avec les critères"],
+  ["On me demande de <b>décomposer</b> un nombre", "je divise par le plus petit premier, jusqu'à 1"],
+  ["On me demande de <b>simplifier</b> une fraction", "je décompose le haut et le bas, je barre les facteurs communs"]
+ ],
+ "essentiel": "Si la division <mark>tombe juste</mark> : le grand nombre est un <mark>multiple</mark>, les petits ses <mark>diviseurs</mark>. Tout nombre se décompose en <mark>nombres premiers</mark>.",
+ "lexique": [
+  [
+   "Nombre entier",
+   "Un nombre sans virgule : 0, 1, 2, 3, 4..."
+  ],
+  [
+   "Quotient",
+   "Le résultat d'une division. Dans 42 : 7 = 6, le quotient est 6."
+  ],
+  [
+   "Reste",
+   "Ce qui n'a pas pu être partagé. Reste 0 : division juste."
+  ],
+  [
+   "Divisible",
+   "Se dit du gros nombre. 42 est divisible par 7, car 42 : 7 tombe juste."
+  ],
+  [
+   "Diviseur",
+   "Un nombre qui en divise un autre sans reste. 7 est un diviseur de 42."
+  ],
+  [
+   "Multiple",
+   "42 est un multiple de 7 : il contient 7 six fois exactement."
+  ],
+  [
+   "Critère de divisibilité",
+   "Une astuce pour savoir si un nombre est divisible, sans poser la division."
+  ],
+  [
+   "Nombre pair",
+   "Un nombre divisible par 2. Il finit par 0, 2, 4, 6 ou 8."
+  ],
+  [
+   "Nombre premier",
+   "Un nombre entier qui a exactement deux diviseurs : 1 et lui-même."
+  ],
+  [
+   "Facteur",
+   "Un nombre que l'on multiplie. Dans 3 × 5, les facteurs sont 3 et 5."
+  ],
+  [
+   "Produit",
+   "Le résultat d'une multiplication."
+  ],
+  [
+   "Décomposition en facteurs premiers",
+   "Écrire un nombre comme une multiplication de nombres premiers uniquement."
+  ],
+  [
+   "Exposant",
+   "Le petit chiffre en haut. 2 × 2 × 2 s'écrit 2³ : l'exposant est 3."
+  ]
+ ],
+ "reperesTitre": "Les critères de divisibilité",
+ "reperes": [
+  [
+   "par 2",
+   "Le chiffre des <b>unités</b> est 0, 2, 4, 6 ou 8. Autrement dit, le nombre est pair."
+  ],
+  [
+   "par 5",
+   "Le chiffre des <b>unités</b> est 0 ou 5."
+  ],
+  [
+   "par 10",
+   "Le chiffre des <b>unités</b> est 0."
+  ],
+  [
+   "par 4",
+   "Les <b>deux derniers chiffres</b> forment un nombre de la table de 4."
+  ],
+  [
+   "par 3",
+   "La <b>somme des chiffres</b> est dans la table de 3."
+  ],
+  [
+   "par 9",
+   "La <b>somme des chiffres</b> est dans la table de 9."
+  ],
+  [
+   "par 6",
+   "Bonus : le nombre est divisible par 2 <b>et</b> par 3 en même temps."
+  ],
+  [
+   "Trois nombres testés",
+   [
+    [
+     "1 245",
+     "divisible par 3 et 5"
+    ],
+    [
+     "— il finit par 5",
+     "donc par 5"
+    ],
+    [
+     "— 1+2+4+5 = 12",
+     "table de 3, pas de 9"
+    ],
+    [
+     "678 920",
+     "divisible par 2, 4, 5 et 10"
+    ],
+    [
+     "— il finit par 0",
+     "donc par 2, 5 et 10"
+    ],
+    [
+     "— finit par 20",
+     "20 = 4×5, donc par 4"
+    ],
+    [
+     "731 532",
+     "divisible par 2, 3, 4 et 6"
+    ],
+    [
+     "— il finit par 2",
+     "donc par 2"
+    ],
+    [
+     "— finit par 32",
+     "32 = 4×8, donc par 4"
+    ],
+    [
+     "— 7+3+1+5+3+2 = 21",
+     "table de 3, pas de 9"
+    ]
+   ],
+   "Je teste chaque critère séparément, puis je conclus."
+  ],
+  [
+   "Décomposer 504, pas à pas",
+   [
+    [
+     "504 ÷ 2",
+     "252"
+    ],
+    [
+     "252 ÷ 2",
+     "126"
+    ],
+    [
+     "126 ÷ 2",
+     "63"
+    ],
+    [
+     "63 ÷ 3",
+     "21"
+    ],
+    [
+     "21 ÷ 3",
+     "7"
+    ],
+    [
+     "7 ÷ 7",
+     "1"
+    ],
+    [
+     "Résultat",
+     "2³ × 3² × 7"
+    ]
+   ],
+   "Je m'arrête quand j'arrive à 1."
+  ]
+ ],
+ "extras": [
+  {
+   "ico": "&#128290;",
+   "titre": "Les nombres premiers à connaître",
+   "sous": "La liste jusqu'à 31",
+   "ton": "orange",
+   "items": [
+    "<b>2 &bull; 3 &bull; 5 &bull; 7 &nbsp;|&nbsp; 11 &bull; 13 &bull; 17 &bull; 19 &nbsp;|&nbsp; 23 &bull; 29 &bull; 31</b>",
+    "Onze nombres en tout : quatre, puis quatre, puis trois.",
+    "Les faux amis : <b>0, 1, 9, 15, 21, 25 et 27</b> ne sont pas premiers.",
+    "<b>2 est le seul nombre premier pair.</b>"
+   ]
+  },
+  {
+   "ico": "&#9986;",
+   "titre": "À quoi ça sert : simplifier une fraction",
+   "sous": "L'application la plus demandée",
+   "ton": "vert",
+   "items": [
+    "Je décompose le nombre du haut et celui du bas, puis je barre les facteurs communs.",
+    "<b>18 / 24 = (2 × 3 × 3) / (2 × 2 × 2 × 3) = 3 / 4</b>",
+    "Quand il ne reste plus aucun facteur commun, la fraction est <b>irréductible</b>."
+   ]
+  },
+  {
+   "ico": "&#128269;",
+   "titre": "La méthode : ce nombre est-il premier ?",
+   "sous": "La règle et deux exemples",
+   "ton": "vert",
+   "items": [
+    "J'essaie de le diviser par 2, puis 3, puis 5, puis 7, puis 11... en me servant des critères.",
+    "Dès que j'en trouve un qui marche, le nombre <b>n'est pas premier</b>.",
+    "Si aucun ne marche, il <b>est premier</b>.",
+    "<b>153 ?</b> 1+5+3 = 9, donc divisible par 3 et par 9 : il n'est pas premier (153 = 9 × 17).",
+    "<b>127 ?</b> Ni 2, ni 3, ni 5, ni 7, ni 11 ne le divisent. Et 13 × 13 = 169 dépasse 127, donc je peux m'arrêter : il est premier.",
+    "<b>La règle d'arrêt :</b> je m'arrête dès que le nombre testé, multiplié par lui-même, dépasse le nombre de départ."
+   ]
+  }
+ ],
+ "cours": [
+  {
+   "titre": "Multiple, diviseur, divisible",
+   "items": [
+    "Une division <b>tombe juste</b> quand le <b>reste est 0</b>.",
+    "Exemple : <b>42 : 7 = 6</b>, donc <b>6 × 7 = 42</b>.",
+    "Ce seul calcul dit <b>trois choses</b>.",
+    "<b>42 est divisible</b> par 7 et par 6.",
+    "<b>7 et 6 sont des diviseurs</b> de 42.",
+    "<b>42 est un multiple</b> de 7 et de 6.",
+    "Avec le reste : <b>42 = 7 × 6 + 0</b>. Le reste vaut 0.",
+    "<b>Le gros nombre est le multiple. Les petits sont les diviseurs. Sauf s'ils sont égaux.</b>",
+    "<b>1 est diviseur de tous les nombres</b>, et <b>tout nombre est diviseur de lui-même</b>.",
+    "Quand le reste n'est pas 0 : <b>47 = 7 × 6 + 5</b>.",
+    "Le reste vaut 5. Donc 47 <b>n'est pas</b> un multiple de 7."
+   ]
+  },
+  {
+   "titre": "Les critères de divisibilité",
+   "items": [
+    "Un critère sert à répondre <b>sans poser la division</b>.",
+    "Deux familles : pour <b>2, 5, 10 et 4</b>, je regarde la <b>fin</b> du nombre. Pour <b>3 et 9</b>, j'<b>additionne</b> les chiffres.",
+    "Trois exemples sont détaillés dans l'encadré des repères.",
+    "Je teste toujours <b>tous</b> les critères, un par un.",
+    "Un nombre divisible par <b>2 et par 3</b> l'est aussi par <b>6</b>."
+   ]
+  },
+  {
+   "titre": "Les nombres premiers",
+   "items": [
+    "Un <b>nombre premier</b> est un nombre entier qui a <b>exactement deux diviseurs</b> : <b>1 et lui-même</b>.",
+    "7 est premier : ses seuls diviseurs sont 1 et 7.",
+    "4 n'est pas premier : il a <b>trois</b> diviseurs, 1, 2 et 4.",
+    "<b>0 et 1 ne sont pas premiers.</b> 1 n'a qu'un seul diviseur, lui-même.",
+    "Pour trouver <b>tous les diviseurs</b>, je cherche les paires.",
+    "64 = 1×64 = 2×32 = 4×16 = 8×8. Cela fait <b>sept</b> diviseurs."
+   ]
+  },
+  {
+   "titre": "Décomposer en produit de facteurs premiers",
+   "items": [
+    "<b>La propriété :</b> tout nombre entier à partir de 2 s'écrit en produit de nombres premiers.",
+    "Et d'une <b>seule façon</b>, à l'ordre près.",
+    "18 = 2 × 9 : <b>non</b>, 9 n'est pas premier. 18 = 3 × 6 : <b>non</b>, 6 n'est pas premier. 18 = <b>2 × 3 × 3</b> : <b>oui</b>.",
+    "<b>Méthode 1, les tables et les critères.</b> J'écris le nombre en produit, puis je recommence avec chaque facteur tant que c'est possible.",
+    "350 = 35 × 10 = (5×7) × (2×5) = <b>2 × 5 × 5 × 7</b>.",
+    "<b>Méthode 2, les divisions successives.</b>",
+    "Je divise par le <b>plus petit nombre premier possible</b>.",
+    "Puis je recommence avec le quotient, jusqu'à <b>1</b>.",
+    "Le produit des diviseurs utilisés donne la réponse.",
+    "504 = <b>2³ × 3² × 7</b>. Le détail est dans les repères."
+   ]
+  }
+ ],
+ "memos": [
+  [
+   "Multiple ou diviseur ?",
+   "<b>M</b>ultiple = <b>M</b>axi. Le multiple est le plus gros des deux."
+  ],
+  [
+   "Deux familles de critères",
+   "<b>2, 5, 10 et 4</b> : « je regarde la <b>fin</b> ». <b>3 et 9</b> : « j'<b>additionne</b> les chiffres »."
+  ],
+  [
+   "Le 9 entraîne le 3",
+   "Divisible par <b>9</b> ? Alors aussi par <b>3</b>. L'inverse est faux."
+  ],
+  [
+   "Les premiers en rythme",
+   "<b>2-3-5-7 / 11-13-17-19 / 23-29-31.</b> Quatre, quatre, trois. Récite-les en tapant le rythme sur la table."
+  ],
+  [
+   "La méthode 2, en une phrase",
+   "« Je divise par le <b>plus petit premier possible</b>, et je recommence <b>jusqu'à 1</b>. »"
+  ]
+ ],
+ "pieges": [
+  "Un nombre qui finit par <b>0</b> est divisible par <b>2, par 5 ET par 10</b>. Oublier le 10 est l'erreur la plus fréquente.",
+  "Pour le critère de <b>4</b>, on regarde les <b>deux</b> derniers chiffres, pas seulement le dernier.",
+  "<b>1 n'est pas premier</b> : il n'a qu'un seul diviseur. Il en faut exactement deux.",
+  "<b>2 est premier</b>, même s'il est pair. C'est le seul.",
+  "Dans une décomposition, <b>tous</b> les facteurs doivent être premiers. 2 × 9 ne compte pas.",
+  "Divisible par 3 ne veut <b>pas</b> dire divisible par 9.",
+  "Le <b>quotient</b> est le résultat. Le <b>reste</b> est ce qui n'a pas été partagé.",
+  "12 est divisible par <b>3</b>, mais pas par <b>9</b>."
+ ],
+ "qcm": [
+  {
+   "t": "qcm",
+   "q": "On sait que 42 : 7 = 6. Que peut-on dire ?",
+   "o": [
+    "42 est un diviseur de 7",
+    "42 est un multiple de 7",
+    "7 est un multiple de 42",
+    "6 est un multiple de 42"
+   ],
+   "r": 1,
+   "e": "Le gros nombre est le multiple. 42 est un multiple de 7 et de 6, et 7 et 6 sont des diviseurs de 42."
+  },
+  {
+   "t": "vf",
+   "q": "7 est un diviseur de 42.",
+   "r": 0,
+   "e": "Vrai. 42 : 7 = 6 tombe juste, donc 7 divise 42 sans reste."
+  },
+  {
+   "t": "trou",
+   "q": "Complète les trois façons de dire la même chose. On sait que 56 : 8 = 7.",
+   "parts": [
+    "56 est ",
+    0,
+    " par 8, 8 est un ",
+    1,
+    " de 56, et 56 est un ",
+    2,
+    " de 8."
+   ],
+   "sel": [
+    {
+     "o": [
+      "divisible",
+      "premier",
+      "pair"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "multiple",
+      "diviseur",
+      "quotient"
+     ],
+     "r": 1
+    },
+    {
+     "o": [
+      "multiple",
+      "diviseur",
+      "reste"
+     ],
+     "r": 0
+    }
+   ],
+   "e": "Le gros nombre, 56, est divisible et c'est le multiple. Le petit nombre, 8, est le diviseur."
+  },
+  {
+   "t": "qcm",
+   "q": "Lequel de ces nombres est divisible par 4 ?",
+   "o": [
+    "1 234",
+    "2 018",
+    "3 516",
+    "5 550"
+   ],
+   "r": 2,
+   "e": "Je regarde les deux derniers chiffres. 16 est dans la table de 4, car 4 × 4 = 16. 34, 18 et 50 n'y sont pas."
+  },
+  {
+   "t": "vf",
+   "q": "Un nombre qui se termine par 0 est divisible par 2, par 5 et par 10.",
+   "r": 0,
+   "e": "Vrai, les trois à la fois. C'est le piège classique : on pense au 2 et au 5, et on oublie le 10."
+  },
+  {
+   "t": "qcm",
+   "q": "La somme des chiffres de 731 532 vaut 21. Qu'en conclure ?",
+   "o": [
+    "Il est divisible par 3 et par 9",
+    "Il est divisible par 3 mais pas par 9",
+    "Il n'est divisible ni par 3 ni par 9",
+    "Il est divisible par 9 mais pas par 3"
+   ],
+   "r": 1,
+   "e": "21 = 3 × 7, donc 21 est dans la table de 3. Mais 21 n'est pas dans la table de 9."
+  },
+  {
+   "t": "assoc",
+   "q": "Relie chaque critère à sa règle.",
+   "g": [
+    [
+     "Divisible par 2",
+     "Le chiffre des unités est 0, 2, 4, 6 ou 8"
+    ],
+    [
+     "Divisible par 5",
+     "Le chiffre des unités est 0 ou 5"
+    ],
+    [
+     "Divisible par 10",
+     "Le chiffre des unités est 0"
+    ],
+    [
+     "Divisible par 4",
+     "Les deux derniers chiffres sont dans la table de 4"
+    ],
+    [
+     "Divisible par 9",
+     "La somme des chiffres est dans la table de 9"
+    ]
+   ],
+   "e": "Deux familles : pour 2, 5, 10 et 4 je regarde la fin du nombre, pour 3 et 9 j'additionne les chiffres."
+  },
+  {
+   "t": "trou",
+   "q": "Complète l'analyse de 678 920.",
+   "parts": [
+    "Il se termine par 0, donc il est divisible par ",
+    0,
+    ". La somme de ses chiffres fait 32, donc il n'est pas divisible par ",
+    1,
+    "."
+   ],
+   "sel": [
+    {
+     "o": [
+      "10",
+      "3",
+      "9",
+      "7"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "2",
+      "3",
+      "5",
+      "10"
+     ],
+     "r": 1
+    }
+   ],
+   "e": "Terminer par 0 donne la divisibilité par 2, par 5 et par 10. Et 32 n'est pas dans la table de 3, donc ni 3 ni 9."
+  },
+  {
+   "t": "qcm",
+   "q": "Combien 64 a-t-il de diviseurs en tout ?",
+   "o": [
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "r": 2,
+   "e": "64 = 1×64 = 2×32 = 4×16 = 8×8. Les diviseurs sont 1, 2, 4, 8, 16, 32 et 64 : il y en a 7."
+  },
+  {
+   "t": "vf",
+   "q": "1 est un nombre premier.",
+   "r": 1,
+   "e": "Faux. 1 n'a qu'un seul diviseur, lui-même. Pour être premier, il en faut exactement deux."
+  },
+  {
+   "t": "qcm",
+   "q": "Un nombre premier a exactement...",
+   "o": [
+    "Un seul diviseur",
+    "Deux diviseurs : 1 et lui-même",
+    "Trois diviseurs",
+    "Autant de diviseurs qu'on veut"
+   ],
+   "r": 1,
+   "e": "Exactement deux diviseurs : 1 et lui-même. C'est la définition à savoir par cœur."
+  },
+  {
+   "t": "qcm",
+   "q": "Lequel de ces nombres n'est pas premier ?",
+   "o": [
+    "13",
+    "17",
+    "21",
+    "29"
+   ],
+   "r": 2,
+   "e": "21 = 3 × 7. Il a quatre diviseurs : 1, 3, 7 et 21. Les trois autres sont bien premiers."
+  },
+  {
+   "t": "trou",
+   "q": "Complète la liste des nombres premiers.",
+   "parts": [
+    "2, 3, 5, 7, ",
+    0,
+    ", ",
+    1,
+    ", 17, 19, 23, 29, 31."
+   ],
+   "sel": [
+    {
+     "o": [
+      "9",
+      "10",
+      "11",
+      "12"
+     ],
+     "r": 2
+    },
+    {
+     "o": [
+      "13",
+      "14",
+      "15",
+      "16"
+     ],
+     "r": 0
+    }
+   ],
+   "e": "9 et 15 ne sont pas premiers : 9 = 3×3 et 15 = 3×5. La liste est 2-3-5-7 / 11-13-17-19 / 23-29-31."
+  },
+  {
+   "t": "vf",
+   "q": "2 est le seul nombre premier pair.",
+   "r": 0,
+   "e": "Vrai. Tous les autres nombres pairs sont divisibles par 2, donc ils ont au moins trois diviseurs."
+  },
+  {
+   "t": "qcm",
+   "q": "Pourquoi 153 n'est-il pas un nombre premier ?",
+   "o": [
+    "Parce qu'il est impair",
+    "Parce que 1+5+3 = 9 : il est divisible par 3 et par 9",
+    "Parce qu'il se termine par 3",
+    "Parce qu'il est plus grand que 100"
+   ],
+   "r": 1,
+   "e": "La somme des chiffres vaut 9. Donc 3 et 9 divisent 153, en plus de 1 et de lui-même. En fait 153 = 9 × 17."
+  },
+  {
+   "t": "qcm",
+   "q": "Quelle écriture est bien une décomposition de 18 en produit de facteurs premiers ?",
+   "o": [
+    "2 × 9",
+    "3 × 6",
+    "2 × 3 × 3",
+    "1 × 18"
+   ],
+   "r": 2,
+   "e": "Tous les facteurs doivent être premiers. 9, 6 et 1 ne le sont pas. Seul 2 × 3 × 3 convient."
+  },
+  {
+   "t": "trou",
+   "q": "Complète la méthode 2, celle des divisions successives.",
+   "parts": [
+    "Je divise toujours par le plus petit nombre ",
+    0,
+    " possible, et je m'arrête quand le quotient vaut ",
+    1,
+    "."
+   ],
+   "sel": [
+    {
+     "o": [
+      "premier",
+      "pair",
+      "entier"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "0",
+      "1",
+      "2"
+     ],
+     "r": 1
+    }
+   ],
+   "e": "On divise par le plus petit nombre premier possible, et on recommence jusqu'à obtenir un quotient égal à 1."
+  },
+  {
+   "t": "qcm",
+   "q": "Quelle est la décomposition de 350 en produit de facteurs premiers ?",
+   "o": [
+    "35 × 10",
+    "2 × 5 × 5 × 7",
+    "5 × 70",
+    "2 × 175"
+   ],
+   "r": 1,
+   "e": "350 = 35 × 10 = (5×7) × (2×5) = 2 × 5 × 5 × 7. Les autres contiennent des nombres qui ne sont pas premiers."
+  },
+  {
+   "t": "assoc",
+   "q": "Relie chaque nombre à sa décomposition.",
+   "g": [
+    [
+     "12",
+     "2 × 2 × 3"
+    ],
+    [
+     "30",
+     "2 × 3 × 5"
+    ],
+    [
+     "45",
+     "3 × 3 × 5"
+    ],
+    [
+     "100",
+     "2 × 2 × 5 × 5"
+    ]
+   ],
+   "e": "Vérifie en multipliant : 2×2×3 = 12, 2×3×5 = 30, 3×3×5 = 45, 2×2×5×5 = 100."
+  },
+  {
+   "t": "qcm",
+   "q": "504 = 2 × 2 × 2 × 3 × 3 × 7. Comment l'écrire avec des exposants ?",
+   "o": [
+    "2³ × 3² × 7",
+    "2² × 3³ × 7",
+    "6 × 6 × 7",
+    "2³ × 3³ × 7"
+   ],
+   "r": 0,
+   "e": "Le 2 apparaît 3 fois, donc 2³. Le 3 apparaît 2 fois, donc 3². Le 7 une seule fois."
+  }
+ ]
+}

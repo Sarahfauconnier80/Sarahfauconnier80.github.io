@@ -1,0 +1,492 @@
+{
+ "titre": "Le Fils de Molière",
+ "sous": "Annie Jay • roman historique",
+ "reflexeSous": "Un geste du récit, un nom à donner.",
+ "reflexe": [
+  ["Un adulte <b>exploite</b> les enfants de sa troupe", "Marguerite Raisin, la cheffe de troupe"],
+  ["Un personnage donne un <b>soufflet</b>", "Armande Béjart, la femme de Molière"],
+  ["La question donne <b>deux noms</b> pour un homme", "Molière = Poquelin, Baron = Boyron"],
+  ["On me demande quand Michel <b>s'enfuit</b>", "après la gifle. Il revient en 1670"],
+  ["On parle du genre qui fait <b>rire</b>", "la comédie, celle de Molière"],
+  ["On me demande ce qui est <b>historique</b>", "Molière, Michel Baron, 1673. Les dialogues sont inventés"]
+ ],
+ "essentiel": "<mark>Michel Baron</mark>, orphelin très doué, devient le <mark>fils de théâtre</mark> de <mark>Molière</mark>.",
+ "lexique": [
+  [
+   "Troupe",
+   "Groupe de comédiens qui jouent ensemble."
+  ],
+  [
+   "Comédien",
+   "Personne dont le métier est de jouer sur scène."
+  ],
+  [
+   "Comédie",
+   "Pièce de théâtre qui fait rire des défauts humains."
+  ],
+  [
+   "Farce",
+   "Courte pièce très drôle, pleine de gags."
+  ],
+  [
+   "Tragédie",
+   "Pièce sérieuse, avec des héros qui finissent mal."
+  ],
+  [
+   "Réplique",
+   "Ce qu'un personnage dit à un autre."
+  ],
+  [
+   "Tirade",
+   "Longue réplique dite d'un seul trait."
+  ],
+  [
+   "Les planches",
+   "Autre nom de la scène du théâtre."
+  ],
+  [
+   "Satire",
+   "Texte qui se moque pour dénoncer un défaut."
+  ],
+  [
+   "Dévot",
+   "Personne très pieuse, très attachée à la religion."
+  ],
+  [
+   "Soufflet",
+   "Une gifle, en langage ancien."
+  ],
+  [
+   "Orphelin",
+   "Enfant qui a perdu ses parents."
+  ],
+  [
+   "Protecteur",
+   "Personne puissante qui soutient un artiste."
+  ],
+  [
+   "Roman historique",
+   "Histoire inventée placée dans une époque réelle."
+  ],
+  [
+   "Faux dévot",
+   "Personne qui fait semblant d'être pieuse."
+  ]
+ ],
+ "reperesTitre": "Les repères à retenir",
+ "reperes": [
+  [
+   "1622-1673",
+   "La vie de <b>Molière</b>, de son vrai nom <b>Jean-Baptiste Poquelin</b>."
+  ],
+  [
+   "1653",
+   "Naissance de <b>Michel Boyron</b>, dit <b>Michel Baron</b>."
+  ],
+  [
+   "Février 1665",
+   "Début du roman, à la foire Saint-Germain. Michel a <b>11 ans</b>."
+  ],
+  [
+   "1666",
+   "Molière tombe <b>gravement malade</b>."
+  ],
+  [
+   "1670",
+   "Michel <b>revient</b> dans la troupe après sa fuite."
+  ],
+  [
+   "17 février 1673",
+   "<b>Mort de Molière</b>, à Paris."
+  ],
+  [
+   "Palais-Royal",
+   "Le <b>théâtre</b> de la troupe, à Paris."
+  ],
+  [
+   "Troupe du Roi",
+   "Le <b>nom officiel</b> de la troupe de Molière."
+  ],
+  [
+   "Louis XIV",
+   "Le <b>roi protecteur</b>. Il adore le théâtre."
+  ]
+ ],
+ "cours": [
+  {
+   "titre": "Une enfance volée",
+   "items": [
+    "Michel Baron a <b>onze ans</b> au début du roman.",
+    "Il est <b>orphelin</b>. Sa mère était comédienne.",
+    "Son oncle et sa tante ne veulent pas de lui.",
+    "Ils le confient à <b>Marguerite Raisin</b>.",
+    "Elle dirige les <b>petits comédiens de Monseigneur le Dauphin</b>.",
+    "Elle fait travailler les enfants très durement.",
+    "Elle <b>garde pour elle</b> l'argent que Michel rapporte.",
+    "Michel a pourtant déjà un très grand talent."
+   ]
+  },
+  {
+   "titre": "Entrer dans la troupe de Molière",
+   "items": [
+    "Un soir, <b>Molière remarque</b> le talent de Michel.",
+    "<b>Louis XIV intervient</b> pour que Molière puisse l'engager.",
+    "Molière accueille Michel <b>comme un fils</b>.",
+    "Il lui apprend le métier : dire un texte, jouer juste.",
+    "Il le couvre d'affection et le protège.",
+    "Michel monte sur scène <b>devant le roi</b>.",
+    "Le public de Paris ne parle plus que de lui.",
+    "La troupe joue au théâtre du <b>Palais-Royal</b>."
+   ]
+  },
+  {
+   "titre": "La gifle, la fuite et le retour",
+   "items": [
+    "<b>Armande Béjart</b> est la femme de Molière.",
+    "Elle est <b>jalouse</b> du succès de Michel.",
+    "Un jour, elle lui donne un <b>soufflet</b>, c'est-à-dire une gifle.",
+    "Michel <b>s'enfuit</b> de la troupe.",
+    "Il part pour ne pas être accusé de briser leur <b>ménage</b>.",
+    "Il joue ailleurs pendant plusieurs années.",
+    "Il <b>revient</b> dans la troupe en <b>1670</b>.",
+    "Il reste ensuite auprès de Molière jusqu'à la fin."
+   ]
+  },
+  {
+   "titre": "La mort de Molière et les thèmes",
+   "items": [
+    "Molière est très malade. Il <b>cache</b> son état.",
+    "Il continue de jouer malgré la fatigue.",
+    "Il meurt en <b>février 1673</b>.",
+    "Michel est vu comme son <b>héritier</b> sur scène.",
+    "<b>Thème 1 :</b> la famille choisie, plus forte que la famille du sang.",
+    "<b>Thème 2 :</b> la jalousie entre comédiens.",
+    "<b>Thème 3 :</b> l'enfance exploitée par les adultes.",
+    "<b>Thème 4 :</b> la transmission d'un métier.",
+    "C'est un <b>roman historique</b> : Michel Baron a vraiment existé."
+   ]
+  }
+ ],
+ "extras": [
+  {
+   "ico": "🔍",
+   "titre": "Réussir l'évaluation de lecture cursive",
+   "sous": "ce que le prof attend",
+   "ton": "vert",
+   "items": [
+    "<b>1. Situer :</b> le lieu, l'époque, les personnages principaux.",
+    "<b>2. Raconter :</b> un résumé court, dans l'ordre, au présent.",
+    "<b>3. Citer :</b> au moins un nom propre exact par réponse.",
+    "<b>4. Justifier :</b> « Je pense que… parce que, dans le livre, … ».",
+    "Pour un avis : dire <b>ce qu'on a aimé</b> et <b>pourquoi</b>, avec un exemple.",
+    "Attention à l'orthographe : <b>Molière</b>, <b>Poquelin</b>, <b>Baron</b>, <b>Béjart</b>."
+   ]
+  }
+ ],
+ "memos": [
+  [
+   "Deux noms, deux hommes",
+   "<b>Molière</b> = Poquelin.<br><b>Baron</b> = Boyron.<br>Chacun a un nom de scène."
+  ],
+  [
+   "RAISIN est aigre",
+   "Marguerite <b>Raisin</b> est dure avec les enfants. Un raisin très acide."
+  ],
+  [
+   "Le trio",
+   "Un <b>enfant</b> doué.<br>Un <b>maître</b> malade.<br>Une <b>épouse</b> jalouse."
+  ],
+  [
+   "Rire ou pleurer",
+   "<b>Molière</b> fait rire : la comédie.<br><b>Racine</b> fait pleurer : la tragédie."
+  ],
+  [
+   "1673",
+   "Molière meurt. Michel reste. Le théâtre continue."
+  ],
+  [
+   "Le soufflet",
+   "Un <b>soufflet</b>, c'est une <b>gifle</b>. Elle déclenche la fuite de Michel."
+  ]
+ ],
+ "pieges": [
+  "Molière <b>n'est pas</b> le vrai père de Michel. Il l'aime comme un fils.",
+  "Molière <b>ne meurt pas sur scène</b>. Il est pris de malaise en jouant, puis meurt chez lui.",
+  "Molière écrit des <b>comédies</b>. C'est <b>Racine</b> qui écrit des tragédies.",
+  "Marguerite Raisin n'est pas une parente. C'est une <b>cheffe de troupe</b>.",
+  "Michel ne quitte pas la troupe pour toujours. Il <b>revient en 1670</b>.",
+  "Le vrai nom de Molière est <b>Jean-Baptiste Poquelin</b>, pas Michel Boyron.",
+  "Tout n'est pas inventé : <b>Michel Baron et Molière ont vraiment existé</b>.",
+  "Le roman suit une légende. Les documents montrent Baron chez Molière en 1670."
+ ],
+ "qcm": [
+  {
+   "t": "qcm",
+   "q": "Comment s'appelle le héros du roman ?",
+   "o": [
+    "Jean-Baptiste Poquelin",
+    "Michel Baron",
+    "Michel Béjart",
+    "Armand Raisin"
+   ],
+   "r": 1,
+   "e": "Son vrai nom est Michel Boyron. Son nom de scène est Baron."
+  },
+  {
+   "t": "qcm",
+   "q": "Quel est le vrai nom de Molière ?",
+   "o": [
+    "Jean Racine",
+    "Michel Boyron",
+    "Jean-Baptiste Poquelin",
+    "Pierre Corneille"
+   ],
+   "r": 2,
+   "e": "Molière est un nom de scène. Son vrai nom est Jean-Baptiste Poquelin."
+  },
+  {
+   "t": "vf",
+   "q": "Michel Baron est orphelin.",
+   "r": 0,
+   "e": "Vrai. Il a perdu ses parents. Sa mère était comédienne."
+  },
+  {
+   "t": "qcm",
+   "q": "Quel âge a Michel au début du roman ?",
+   "o": [
+    "7 ans",
+    "11 ans",
+    "15 ans",
+    "18 ans"
+   ],
+   "r": 1,
+   "e": "Le roman commence en février 1665. Michel a onze ans."
+  },
+  {
+   "t": "qcm",
+   "q": "Qui s'occupe de Michel avant Molière ?",
+   "o": [
+    "Armande Béjart",
+    "Marguerite Raisin",
+    "Son grand-père",
+    "Le roi lui-même"
+   ],
+   "r": 1,
+   "e": "Marguerite Raisin dirige les petits comédiens de Monseigneur le Dauphin."
+  },
+  {
+   "t": "assoc",
+   "q": "Relie chaque personnage à ce qu'il est pour Michel.",
+   "g": [
+    [
+     "Molière",
+     "Le maître et le père de cœur"
+    ],
+    [
+     "Marguerite Raisin",
+     "La cheffe de troupe cruelle"
+    ],
+    [
+     "Armande Béjart",
+     "La femme de Molière, jalouse"
+    ],
+    [
+     "Louis XIV",
+     "Le roi protecteur"
+    ]
+   ],
+   "e": "Quatre adultes autour de Michel. Deux l'aident, deux lui nuisent."
+  },
+  {
+   "t": "vf",
+   "q": "Marguerite Raisin garde pour elle l'argent gagné par Michel.",
+   "r": 0,
+   "e": "Vrai. Elle exploite les enfants de sa troupe. Elle aime trop l'argent."
+  },
+  {
+   "t": "trou",
+   "q": "Complète l'entrée de Michel dans la troupe :",
+   "parts": [
+    "Un soir, Michel est remarqué par ",
+    0,
+    ", qui l'engage dans sa ",
+    1,
+    "."
+   ],
+   "sel": [
+    {
+     "o": [
+      "Molière",
+      "Racine",
+      "le Dauphin"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "troupe",
+      "école",
+      "famille"
+     ],
+     "r": 0
+    }
+   ],
+   "e": "Molière repère tout de suite son talent et le prend avec lui."
+  },
+  {
+   "t": "qcm",
+   "q": "Qui intervient pour que Michel rejoigne Molière ?",
+   "o": [
+    "Mme de Maintenon",
+    "Son oncle",
+    "Louis XIV",
+    "Racine"
+   ],
+   "r": 2,
+   "e": "Le roi aime le théâtre. Il facilite l'engagement de Michel."
+  },
+  {
+   "t": "vf",
+   "q": "Molière traite Michel comme son propre fils.",
+   "r": 0,
+   "e": "Vrai. C'est tout le sens du titre : Le Fils de Molière."
+  },
+  {
+   "t": "qcm",
+   "q": "Comment s'appelle le théâtre de la troupe de Molière ?",
+   "o": [
+    "L'Hôtel de Bourgogne",
+    "Le Palais-Royal",
+    "La Comédie-Française",
+    "Le Théâtre du Marais"
+   ],
+   "r": 1,
+   "e": "La Troupe du Roi joue au théâtre du Palais-Royal, à Paris."
+  },
+  {
+   "t": "qcm",
+   "q": "Qui est Armande Béjart ?",
+   "o": [
+    "La sœur de Michel",
+    "Une élève de Racine",
+    "La femme de Molière",
+    "La fille du roi"
+   ],
+   "r": 2,
+   "e": "Elle est comédienne et l'épouse de Molière."
+  },
+  {
+   "t": "vf",
+   "q": "Armande Béjart est très bienveillante avec Michel.",
+   "r": 1,
+   "e": "Faux. Elle est jalouse de son succès. Leur relation est tendue."
+  },
+  {
+   "t": "qcm",
+   "q": "Quel geste pousse Michel à quitter la troupe ?",
+   "o": [
+    "Un reproche de Molière",
+    "Un soufflet d'Armande",
+    "Un renvoi du roi",
+    "Une dispute avec Racine"
+   ],
+   "r": 1,
+   "e": "Un soufflet est une gifle. Michel préfère partir plutôt que créer un scandale."
+  },
+  {
+   "t": "trou",
+   "q": "Complète la fuite et le retour de Michel :",
+   "parts": [
+    "Il s'enfuit pour ne pas être accusé de briser le ",
+    0,
+    " de Molière. Il revient en ",
+    1,
+    "."
+   ],
+   "sel": [
+    {
+     "o": [
+      "ménage",
+      "contrat",
+      "spectacle"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "1670",
+      "1665",
+      "1673"
+     ],
+     "r": 0
+    }
+   ],
+   "e": "Le ménage, c'est le couple. Michel revient dans la troupe en 1670."
+  },
+  {
+   "t": "vf",
+   "q": "Michel ne revient jamais dans la troupe de Molière.",
+   "r": 1,
+   "e": "Faux. Il revient en 1670 et reste jusqu'à la mort de Molière."
+  },
+  {
+   "t": "qcm",
+   "q": "Que cache Molière dans le roman ?",
+   "o": [
+    "Une fortune",
+    "Sa maladie",
+    "Un fils secret",
+    "Une pièce interdite"
+   ],
+   "r": 1,
+   "e": "Molière est gravement malade. Il continue pourtant de monter sur scène."
+  },
+  {
+   "t": "qcm",
+   "q": "En quelle année Molière meurt-il ?",
+   "o": [
+    "1653",
+    "1665",
+    "1670",
+    "1673"
+   ],
+   "r": 3,
+   "e": "Molière meurt le 17 février 1673, à Paris."
+  },
+  {
+   "t": "assoc",
+   "q": "Relie chaque mot à sa définition.",
+   "g": [
+    [
+     "La comédie",
+     "Le genre de Molière"
+    ],
+    [
+     "La tragédie",
+     "Le genre de Racine"
+    ],
+    [
+     "La satire",
+     "Se moquer pour dénoncer"
+    ],
+    [
+     "La farce",
+     "Faire rire avec des gags"
+    ]
+   ],
+   "e": "Molière fait rire, Racine fait pleurer. Ne jamais les confondre."
+  },
+  {
+   "t": "qcm",
+   "q": "Quel est le genre de ce livre ?",
+   "o": [
+    "Un conte",
+    "Un roman historique",
+    "Une pièce de théâtre",
+    "Une bande dessinée"
+   ],
+   "r": 1,
+   "e": "L'époque et les personnages sont réels. Les dialogues, eux, sont inventés."
+  }
+ ]
+}

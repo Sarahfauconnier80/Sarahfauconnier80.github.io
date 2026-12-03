@@ -1,0 +1,746 @@
+{
+ "titre": "Décrire une personne",
+ "sous": "Anglais • 5e • Physique, caractère et portrait",
+ "reflexeSous": "Avant d'écrire, je regarde le mot qui suit.",
+ "reflexe": [
+  ["C'est un <b>adjectif</b> : shy, funny, kind", "<b>BE</b> : she is shy"],
+  ["C'est une <b>partie du corps</b> : hair, eyes, freckles", "<b>HAVE</b> : she has blue eyes"],
+  ["C'est un objet <b>porté</b> : glasses, a skirt", "<b>WEAR</b> : she wears glasses"],
+  ["Je nie un <b>adjectif</b>", "<b>isn't</b>, sans do : she isn't shy"],
+  ["Je nie le <b>physique</b>", "<b>doesn't have</b> : she doesn't have freckles"],
+  ["Plusieurs adjectifs devant <b>hair</b>", "longueur, forme, couleur : long curly brown hair"]
+ ],
+ "essentiel": "Pour le <mark>physique</mark>, j'utilise <mark>HAVE</mark>. Pour le <mark>caractère</mark>, j'utilise <mark>BE</mark>.",
+ "vocab": [
+  [
+   "Hair and eyes",
+   "Les cheveux et les yeux",
+   [
+    [
+     "blond hair",
+     "des cheveux blonds"
+    ],
+    [
+     "black hair",
+     "des cheveux noirs"
+    ],
+    [
+     "brown hair",
+     "des cheveux bruns"
+    ],
+    [
+     "short hair",
+     "des cheveux courts"
+    ],
+    [
+     "long hair",
+     "des cheveux longs"
+    ],
+    [
+     "straight hair",
+     "des cheveux raides"
+    ],
+    [
+     "curly hair",
+     "des cheveux bouclés"
+    ],
+    [
+     "blue eyes",
+     "des yeux bleus"
+    ],
+    [
+     "brown eyes",
+     "des yeux marron"
+    ],
+    [
+     "bald",
+     "chauve"
+    ]
+   ]
+  ],
+  [
+   "The face and the look",
+   "Le visage et le style",
+   [
+    [
+     "a beard",
+     "une barbe"
+    ],
+    [
+     "glasses",
+     "des lunettes"
+    ],
+    [
+     "to wear glasses",
+     "porter des lunettes"
+    ],
+    [
+     "to have braces",
+     "porter un appareil dentaire"
+    ],
+    [
+     "to have freckles",
+     "avoir des taches de rousseur"
+    ],
+    [
+     "smiling",
+     "souriant"
+    ],
+    [
+     "hooked",
+     "crochu"
+    ],
+    [
+     "a crown",
+     "une couronne"
+    ],
+    [
+     "a skirt",
+     "une jupe"
+    ],
+    [
+     "to get dressed",
+     "s'habiller"
+    ],
+    [
+     "to wear clothes",
+     "porter des vêtements"
+    ]
+   ]
+  ],
+  [
+   "Personality",
+   "Le caractère",
+   [
+    [
+     "shy",
+     "timide"
+    ],
+    [
+     "outgoing",
+     "sociable"
+    ],
+    [
+     "introverted",
+     "introverti"
+    ],
+    [
+     "confident",
+     "sûr de soi"
+    ],
+    [
+     "helpful",
+     "serviable"
+    ],
+    [
+     "kind",
+     "gentil"
+    ],
+    [
+     "mean",
+     "méchant"
+    ],
+    [
+     "clumsy",
+     "maladroit"
+    ],
+    [
+     "silly",
+     "bête"
+    ],
+    [
+     "serious",
+     "sérieux"
+    ],
+    [
+     "funny",
+     "drôle"
+    ],
+    [
+     "nice",
+     "gentil"
+    ]
+   ]
+  ],
+  [
+   "Opposites",
+   "Les contraires",
+   [
+    [
+     "intelligent / smart / clever / bright",
+     "intelligent"
+    ],
+    [
+     "best / worst",
+     "meilleur / pire"
+    ],
+    [
+     "dark / light",
+     "sombre / clair"
+    ],
+    [
+     "ugly / beautiful",
+     "laid / beau"
+    ],
+    [
+     "fancy / stylish / trendy",
+     "élégant / à la mode"
+    ],
+    [
+     "confused",
+     "perdu, désorienté"
+    ],
+    [
+     "with / without",
+     "avec / sans"
+    ]
+   ]
+  ],
+  [
+   "Describing a character",
+   "Décrire un personnage",
+   [
+    [
+     "a physical description",
+     "une description physique"
+    ],
+    [
+     "personality",
+     "la personnalité"
+    ],
+    [
+     "famous",
+     "célèbre"
+    ],
+    [
+     "popular",
+     "populaire"
+    ],
+    [
+     "a teenage superhero",
+     "un super-héros adolescent"
+    ],
+    [
+     "a movie",
+     "un film"
+    ],
+    [
+     "a series",
+     "une série"
+    ],
+    [
+     "a blockbuster",
+     "un film à grand succès"
+    ],
+    [
+     "to relate to",
+     "s'identifier à"
+    ]
+   ]
+  ],
+  [
+   "Vocab box",
+   "Les mots du cahier",
+   [
+    [
+     "awesome",
+     "génial (= amazing, great)"
+    ],
+    [
+     "cosy",
+     "confortable, douillet (= comfortable)"
+    ],
+    [
+     "quite",
+     "assez"
+    ]
+   ]
+  ]
+ ],
+ "reperesTitre": "Les deux verbes du portrait",
+ "reperes": [
+  [
+   "BE + adjectif",
+   "<b>She is shy.</b> Elle est timide."
+  ],
+  [
+   "HAVE + partie du corps",
+   "<b>She has brown hair.</b> Elle a les cheveux bruns."
+  ],
+  [
+   "La négation de BE",
+   "<b>She isn't shy.</b> Elle n'est pas timide."
+  ],
+  [
+   "La négation de HAVE",
+   "<b>She doesn't have freckles.</b>"
+  ],
+  [
+   "La question avec BE",
+   "<b>Is she shy?</b> Est-elle timide ?"
+  ],
+  [
+   "Les yeux",
+   "<b>He has blue eyes.</b> Toujours au pluriel."
+  ],
+  [
+   "Les cheveux",
+   "<b>She has long hair.</b> Jamais de -s à hair."
+  ],
+  [
+   "Porter",
+   "<b>to wear</b> pour les vêtements et les lunettes."
+  ],
+  [
+   "L'ordre des adjectifs",
+   "longueur, puis forme, puis couleur : <b>long curly brown hair</b>."
+  ],
+  [
+   "L'adjectif ne change pas",
+   "<b>a kind boy</b>, <b>two kind boys</b>. Jamais de -s."
+  ]
+ ],
+ "cours": [
+  {
+   "titre": "BE pour le caractère",
+   "items": [
+    "Le caractère se dit avec <b>BE</b>.",
+    "<b>She is shy.</b> Elle est timide.",
+    "<b>He is funny.</b> Il est drôle.",
+    "<b>They are kind.</b> Ils sont gentils.",
+    "La règle est simple : adjectif de caractère, donc BE.",
+    "La négation ajoute <b>n't</b> : <b>She isn't shy.</b>",
+    "La question inverse les deux mots : <b>Is she shy?</b>",
+    "Réponse courte : <b>Yes, she is.</b>",
+    "Ou bien : <b>No, she isn't.</b>"
+   ]
+  },
+  {
+   "titre": "HAVE pour le physique",
+   "items": [
+    "Le physique se dit avec <b>HAVE</b>.",
+    "<b>She has brown hair.</b> Elle a les cheveux bruns.",
+    "<b>He has blue eyes.</b> Il a les yeux bleus.",
+    "<b>I have freckles.</b> J'ai des taches de rousseur.",
+    "À la 3e personne, have devient <b>has</b>.",
+    "La négation : <b>She doesn't have freckles.</b>",
+    "Après doesn't, le verbe revient à <b>have</b>.",
+    "<b>Hair</b> ne prend jamais de -s.",
+    "<b>Eyes</b> prend toujours un -s.",
+    "Pour les lunettes, j'utilise <b>wear</b> : <b>She wears glasses.</b>"
+   ]
+  },
+  {
+   "titre": "Les adjectifs et leur ordre",
+   "items": [
+    "L'adjectif se place <b>avant</b> le nom.",
+    "On dit <b>a kind boy</b>, et non a boy kind.",
+    "L'adjectif ne prend jamais de -s.",
+    "On dit <b>two kind boys</b>. Seul le nom change.",
+    "Plusieurs adjectifs suivent un ordre fixe.",
+    "D'abord la longueur, puis la forme, puis la couleur.",
+    "<b>long curly brown hair</b> : long, bouclé, brun.",
+    "Pour nuancer, j'ajoute <b>very</b> ou <b>quite</b>.",
+    "<b>She is very shy.</b> Elle est très timide."
+   ]
+  },
+  {
+   "titre": "Je décris un personnage",
+   "items": [
+    "Je commence par le physique.",
+    "<b>She has long brown hair and blue eyes.</b>",
+    "Je continue par le caractère.",
+    "<b>She is shy but very clever.</b>",
+    "<b>But</b> relie deux idées opposées.",
+    "<b>And</b> relie deux idées qui vont ensemble.",
+    "Je peux dire ce que le personnage porte.",
+    "<b>He wears glasses.</b> Il porte des lunettes.",
+    "<b>To relate to</b> veut dire s'identifier à quelqu'un.",
+    "<b>I relate to her because she is shy too.</b>"
+   ]
+  }
+ ],
+ "extras": [
+  {
+   "ico": "🔍",
+   "titre": "Écrire un portrait en 5 lignes",
+   "sous": "l'ordre à suivre pour ne rien oublier",
+   "ton": "vert",
+   "items": [
+    "<b>1.</b> Le nom : This is Lowri.",
+    "<b>2.</b> Les cheveux : She has long brown hair.",
+    "<b>3.</b> Les yeux : She has blue eyes.",
+    "<b>4.</b> Le caractère : She is shy but helpful.",
+    "<b>5.</b> Un détail : She wears glasses."
+   ]
+  }
+ ],
+ "memos": [
+  [
+   "BE pour l'être, HAVE pour l'avoir",
+   "Ce qu'elle <i>est</i> : <b>She is shy.</b><br>Ce qu'elle <i>a</i> : <b>She has brown hair.</b>"
+  ],
+  [
+   "HAIR sans S, EYES avec S",
+   "<b>hair</b> est toujours singulier. <b>eyes</b> est toujours pluriel."
+  ],
+  [
+   "L'adjectif passe devant",
+   "<b>a red bus</b>, et non a bus red.<br>En anglais, l'adjectif ouvre la marche."
+  ],
+  [
+   "L'adjectif reste figé",
+   "<b>two kind boys</b>.<br>Le nom prend le -s, pas l'adjectif."
+  ],
+  [
+   "Longueur, courbe, couleur",
+   "<b>long curly brown hair</b>.<br>Toujours dans cet ordre."
+  ],
+  [
+   "WEAR pour tout ce qui se porte",
+   "<b>She wears glasses.</b><br>Lunettes, vêtements, appareil dentaire."
+  ]
+ ],
+ "pieges": [
+  "<b>✗ He has very funny.</b> &rarr; <b>✓ He is very funny.</b> Funny est un caractère, donc BE.",
+  "<b>✗ She is brown hair.</b> &rarr; <b>✓ She has brown hair.</b> Les cheveux, c'est HAVE.",
+  "<b>✗ She is a short haire.</b> &rarr; <b>✓ She has short hair.</b> Hair s'écrit sans e.",
+  "<b>✗ She has browns hairs.</b> &rarr; <b>✓ She has brown hair.</b> Ni l'adjectif ni hair ne prennent de -s.",
+  "<b>✗ My brother have a computer.</b> &rarr; <b>✓ My brother has a computer.</b>",
+  "<b>✗ a girl shy</b> &rarr; <b>✓ a shy girl.</b> L'adjectif passe avant le nom.",
+  "<b>✗ She has blue eye.</b> &rarr; <b>✓ She has blue eyes.</b> Les yeux vont par deux.",
+  "<b>✗ She doesn't has freckles.</b> &rarr; <b>✓ She doesn't have freckles.</b>",
+  "<b>✗ He is glasses.</b> &rarr; <b>✓ He wears glasses.</b> On porte ses lunettes."
+ ],
+ "qcm": [
+  {
+   "t": "qcm",
+   "q": "Comment dit-on « Elle a les cheveux bruns » ?",
+   "o": [
+    "She has brown hair.",
+    "She is brown hair.",
+    "She has browns hairs.",
+    "She have brown hair."
+   ],
+   "r": 0,
+   "e": "Les cheveux vont avec HAVE, et has à la 3e personne. Hair ne prend jamais de -s."
+  },
+  {
+   "t": "vf",
+   "q": "Pour dire « Il est drôle », on utilise HAVE.",
+   "r": 1,
+   "e": "Faux. Le caractère va avec BE : He is funny."
+  },
+  {
+   "t": "trou",
+   "q": "Complète le portrait :",
+   "parts": [
+    "She ",
+    0,
+    " shy and she ",
+    1,
+    " long hair."
+   ],
+   "sel": [
+    {
+     "o": [
+      "is",
+      "has",
+      "have"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "has",
+      "is",
+      "have"
+     ],
+     "r": 0
+    }
+   ],
+   "e": "Shy est un caractère, donc is. Hair est physique, donc has."
+  },
+  {
+   "t": "qcm",
+   "q": "Que veut dire « clumsy » ?",
+   "o": [
+    "maladroit",
+    "timide",
+    "gentil",
+    "sérieux"
+   ],
+   "r": 0,
+   "e": "Clumsy veut dire maladroit. Timide se dit shy."
+  },
+  {
+   "t": "assoc",
+   "q": "Relie chaque adjectif à sa traduction.",
+   "g": [
+    [
+     "shy",
+     "timide"
+    ],
+    [
+     "kind",
+     "gentil"
+    ],
+    [
+     "mean",
+     "méchant"
+    ],
+    [
+     "confident",
+     "sûr de soi"
+    ]
+   ],
+   "e": "Ce sont quatre adjectifs de caractère. Ils s'emploient tous avec BE."
+  },
+  {
+   "t": "qcm",
+   "q": "Quel mot est le contraire de « outgoing » ?",
+   "o": [
+    "introverted",
+    "confident",
+    "helpful",
+    "smiling"
+   ],
+   "r": 0,
+   "e": "Outgoing veut dire sociable. Son contraire est introverted."
+  },
+  {
+   "t": "qcm",
+   "q": "Comment dit-on « Il porte des lunettes » ?",
+   "o": [
+    "He wears glasses.",
+    "He is glasses.",
+    "He has glass.",
+    "He wear glasses."
+   ],
+   "r": 0,
+   "e": "On utilise wear pour les lunettes. À la 3e personne, wear prend un -s."
+  },
+  {
+   "t": "vf",
+   "q": "En anglais, l'adjectif se place après le nom, comme en français.",
+   "r": 1,
+   "e": "Faux. On dit a shy girl, et non a girl shy."
+  },
+  {
+   "t": "trou",
+   "q": "Complète la description :",
+   "parts": [
+    "He ",
+    0,
+    " a beard. He ",
+    1,
+    " very kind."
+   ],
+   "sel": [
+    {
+     "o": [
+      "has",
+      "is",
+      "have"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "is",
+      "has",
+      "have"
+     ],
+     "r": 0
+    }
+   ],
+   "e": "Une barbe est physique, donc has. Kind est un caractère, donc is."
+  },
+  {
+   "t": "qcm",
+   "q": "Quel est le bon ordre des adjectifs ?",
+   "o": [
+    "long curly brown hair",
+    "brown long curly hair",
+    "curly brown long hair",
+    "hair long curly brown"
+   ],
+   "r": 0,
+   "e": "L'ordre est la longueur, puis la forme, puis la couleur."
+  },
+  {
+   "t": "qcm",
+   "q": "Que veut dire « freckles » ?",
+   "o": [
+    "des taches de rousseur",
+    "des rides",
+    "des boucles",
+    "des lunettes"
+   ],
+   "r": 0,
+   "e": "Freckles, ce sont les taches de rousseur. Les lunettes se disent glasses."
+  },
+  {
+   "t": "trou",
+   "q": "Complète avec le bon verbe.",
+   "parts": [
+    "brown eyes → ",
+    0,
+    " · shy → ",
+    1,
+    " · glasses → ",
+    2,
+    " · a beard → ",
+    3
+   ],
+   "sel": [
+    {
+     "o": [
+      "has",
+      "is",
+      "wears"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "has",
+      "is",
+      "wears"
+     ],
+     "r": 1
+    },
+    {
+     "o": [
+      "has",
+      "is",
+      "wears"
+     ],
+     "r": 2
+    },
+    {
+     "o": [
+      "has",
+      "is",
+      "wears"
+     ],
+     "r": 0
+    }
+   ],
+   "e": "Le physique prend has. Le caractère prend is. Ce qui se porte prend wears."
+  },
+  {
+   "t": "vf",
+   "q": "« Hair » prend un -s quand on parle de beaucoup de cheveux.",
+   "r": 1,
+   "e": "Faux. Hair reste toujours au singulier : long hair, short hair."
+  },
+  {
+   "t": "qcm",
+   "q": "Comment met-on « She is shy » à la forme négative ?",
+   "o": [
+    "She isn't shy.",
+    "She doesn't shy.",
+    "She not shy.",
+    "She don't is shy."
+   ],
+   "r": 0,
+   "e": "Avec BE, la négation s'écrit isn't. On n'ajoute pas de do."
+  },
+  {
+   "t": "qcm",
+   "q": "Comment met-on « She has freckles » à la forme négative ?",
+   "o": [
+    "She doesn't have freckles.",
+    "She doesn't has freckles.",
+    "She don't have freckles.",
+    "She not have freckles."
+   ],
+   "r": 0,
+   "e": "La négation utilise doesn't, et le verbe revient à have, sans -s."
+  },
+  {
+   "t": "trou",
+   "q": "Complète la question et sa réponse :",
+   "parts": [
+    "Is she shy? No, she ",
+    0,
+    ". She ",
+    1,
+    " very outgoing."
+   ],
+   "sel": [
+    {
+     "o": [
+      "isn't",
+      "doesn't",
+      "hasn't"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "is",
+      "has",
+      "are"
+     ],
+     "r": 0
+    }
+   ],
+   "e": "La réponse courte reprend le verbe BE. Donc isn't, puis is."
+  },
+  {
+   "t": "qcm",
+   "q": "Comment traduit-on « Mia est timide et elle a les cheveux courts » ?",
+   "o": [
+    "Mia is shy and she has short hair.",
+    "Mia has shy and she is short hair.",
+    "Mia is shy and she has shorts hairs.",
+    "Mia is a shy and she has a short hair."
+   ],
+   "r": 0,
+   "e": "Timide va avec is. Les cheveux vont avec has. Ni short ni hair ne prennent de -s."
+  },
+  {
+   "t": "qcm",
+   "q": "Que veut dire « bald » ?",
+   "o": [
+    "chauve",
+    "barbu",
+    "blond",
+    "bouclé"
+   ],
+   "r": 0,
+   "e": "Bald veut dire chauve. Bouclé se dit curly."
+  },
+  {
+   "t": "vf",
+   "q": "On écrit « two kind boys », sans -s à kind.",
+   "r": 0,
+   "e": "Vrai. En anglais, l'adjectif ne s'accorde jamais."
+  },
+  {
+   "t": "assoc",
+   "q": "Relie chaque adjectif à son contraire.",
+   "g": [
+    [
+     "best",
+     "worst"
+    ],
+    [
+     "ugly",
+     "beautiful"
+    ],
+    [
+     "kind",
+     "mean"
+    ],
+    [
+     "dark",
+     "light"
+    ]
+   ],
+   "e": "Ce sont quatre paires de contraires de la Vocab Box."
+  }
+ ]
+}

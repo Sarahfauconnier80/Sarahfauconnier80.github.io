@@ -1,0 +1,592 @@
+{
+ "titre": "La réaction chimique et le schéma-bilan",
+ "sous": "SVT • 5e • Chapitre 3, fin • fiche objectif",
+ "essentiel": "Dans la <mark>cellule</mark>, le glucose et le dioxygène réagissent. Ils libèrent de l'<mark>énergie</mark> et de la <mark>chaleur</mark>.",
+ "lexique": [
+  [
+   "Énergie",
+   "Ce qui permet à la cellule de fonctionner."
+  ],
+  [
+   "Chaleur",
+   "De l'énergie qui s'échappe du corps."
+  ],
+  [
+   "Réaction chimique",
+   "Des substances se transforment en d'autres substances."
+  ],
+  [
+   "Cellule",
+   "La plus petite unité vivante du corps."
+  ],
+  [
+   "Thermographie",
+   "Une image qui montre la température du corps."
+  ],
+  [
+   "Urée",
+   "Un déchet du corps. Elle part dans l'urine."
+  ],
+  [
+   "Vaisseau sanguin",
+   "Un tuyau dans lequel circule le sang."
+  ],
+  [
+   "Nutriment",
+   "Une substance issue de la digestion des aliments."
+  ],
+  [
+   "Déchet",
+   "Ce que la cellule produit et doit éliminer."
+  ],
+  [
+   "Organe",
+   "Une partie du corps avec un rôle précis."
+  ],
+  [
+   "Schéma-bilan",
+   "Un dessin qui résume tout le chapitre."
+  ],
+  [
+   "Légende",
+   "Le texte qui explique les couleurs d'un schéma."
+  ]
+ ],
+ "reperesTitre": "Les repères clés",
+ "reperes": [
+  [
+   "La réaction chimique",
+   [
+    [
+     "Ce qui entre",
+     "glucose <b>+</b> dioxygène"
+    ],
+    [
+     "Ce qui sort",
+     "dioxyde de carbone <b>+</b> eau <b>+</b> autres déchets"
+    ],
+    [
+     "Ce qui est libéré",
+     "<b>énergie</b> et <b>chaleur</b>"
+    ],
+    [
+     "Où",
+     "dans la <b>cellule</b>"
+    ]
+   ],
+   "Glucose + O2 &rarr; CO2 + H2O + autres déchets, avec énergie et chaleur."
+  ],
+  [
+   "Les trois déchets",
+   [
+    [
+     "Dioxyde de carbone",
+     "éliminé par les poumons"
+    ],
+    [
+     "Eau",
+     "éliminée par l'urine et la sueur"
+    ],
+    [
+     "Urée",
+     "éliminée par l'urine"
+    ]
+   ]
+  ],
+  [
+   "Les symboles à connaître",
+   [
+    [
+     "O2",
+     "le dioxygène"
+    ],
+    [
+     "CO2",
+     "le dioxyde de carbone"
+    ],
+    [
+     "H2O",
+     "l'eau"
+    ]
+   ]
+  ],
+  [
+   "Les couleurs du schéma-bilan",
+   [
+    [
+     "Rouge",
+     "sang riche en O2, pauvre en CO2"
+    ],
+    [
+     "Bleu",
+     "sang riche en CO2, pauvre en O2"
+    ],
+    [
+     "Flèche vers le muscle",
+     "le sang apporte"
+    ],
+    [
+     "Flèche vers le sang",
+     "le muscle rejette"
+    ]
+   ],
+   "Le sang arrive rouge. Il repart bleu."
+  ],
+  [
+   "Les couleurs de la thermographie",
+   [
+    [
+     "Bleu",
+     "le plus froid"
+    ],
+    [
+     "Vert",
+     "tiède"
+    ],
+    [
+     "Jaune",
+     "chaud"
+    ],
+    [
+     "Rouge",
+     "le plus chaud"
+    ]
+   ],
+   "Ici le rouge veut dire chaud. Ce n'est pas le même code que pour le sang."
+  ],
+  [
+   "La fiche objectif : je sais",
+   [
+    [
+     "Le corps a besoin",
+     "de produire de l'énergie"
+    ],
+    [
+     "Pour cela il lui faut",
+     "du dioxygène et du glucose"
+    ],
+    [
+     "Cela vaut",
+     "pour tout le corps, jusqu'à la cellule"
+    ],
+    [
+     "Il dégage ensuite",
+     "du CO2, de l'eau et de l'urée"
+    ]
+   ]
+  ]
+ ],
+ "cours": [
+  {
+   "titre": "Le muscle rejette aussi de la chaleur",
+   "items": [
+    "Problème : le muscle rejette-t-il de la chaleur ?",
+    "Document : la thermographie d'un sportif.",
+    "Une thermographie montre la température du corps en couleurs.",
+    "Le bleu est le plus froid. Le rouge est le plus chaud.",
+    "Le vert et le jaune sont des températures moyennes.",
+    "Observation : les muscles qui travaillent apparaissent en rouge.",
+    "Interprétation : ces muscles sont plus chauds que le reste du corps.",
+    "Conclusion : un muscle en activité dégage de la chaleur."
+   ]
+  },
+  {
+   "titre": "La réaction chimique dans la cellule",
+   "items": [
+    "Tout se passe à l'intérieur de la cellule.",
+    "Deux substances arrivent : le <b>glucose</b> et le <b>dioxygène</b>.",
+    "Elles se transforment. C'est une <b>réaction chimique</b>.",
+    "Il se forme du <b>dioxyde de carbone</b>, de l'<b>eau</b> et d'autres déchets.",
+    "La réaction libère de l'<b>énergie</b>.",
+    "Cette énergie fait fonctionner la cellule.",
+    "Une partie de l'énergie part en <b>chaleur</b>.",
+    "C'est pour cela qu'on a chaud quand on court.",
+    "L'autre déchet important s'appelle l'<b>urée</b>.",
+    "L'urée part dans l'urine. Le CO2 part par les poumons.",
+    "Toutes les cellules du corps font cette réaction. Pas seulement le muscle."
+   ]
+  },
+  {
+   "titre": "Lire et compléter le schéma-bilan",
+   "items": [
+    "Le schéma-bilan résume tout le chapitre en un dessin.",
+    "À gauche, le sang arrive par un vaisseau rouge.",
+    "Rouge veut dire : riche en dioxygène, pauvre en dioxyde de carbone.",
+    "Ce sang apporte le <b>glucose</b> et le <b>dioxygène</b> au muscle.",
+    "À droite, le sang repart par un vaisseau bleu.",
+    "Bleu veut dire : riche en dioxyde de carbone, pauvre en dioxygène.",
+    "Ce sang emporte le <b>dioxyde de carbone</b> et les déchets.",
+    "Au centre, dans le muscle, j'écris la réaction chimique.",
+    "Glucose <b>+</b> O2 donne CO2 <b>+</b> H2O <b>+</b> autres déchets.",
+    "Sous la réaction, je place les deux étoiles : <b>énergie</b> et <b>chaleur</b>.",
+    "Je n'oublie jamais la légende des couleurs."
+   ]
+  },
+  {
+   "titre": "Ce que je dois savoir faire",
+   "items": [
+    "Je sais que le corps doit produire de l'énergie pour fonctionner.",
+    "Je sais qu'il lui faut du dioxygène et du glucose pour cela.",
+    "Je sais que cela vaut pour le corps entier, jusqu'à la cellule.",
+    "Je sais qu'il dégage ensuite du CO2, de l'eau et de l'urée.",
+    "Je sais analyser une expérience en quatre temps.",
+    "Je sais proposer une problématique et une hypothèse.",
+    "Je sais décrire une expérience et son témoin.",
+    "Je sais expliquer à quoi sert une expérience témoin.",
+    "Je sais décrire un résultat sans l'expliquer.",
+    "Je sais interpréter puis conclure.",
+    "Je sais compléter le schéma-bilan au niveau d'une cellule."
+   ]
+  }
+ ],
+ "memos": [
+  [
+   "Deux entrent, trois sortent",
+   "Entrent : glucose et dioxygène.<br>Sortent : dioxyde de carbone, eau, urée."
+  ],
+  [
+   "C.E.U., les trois déchets",
+   "<b>C</b>arbone (le CO2), <b>E</b>au, <b>U</b>rée.<br>Trois déchets, trois sorties."
+  ],
+  [
+   "Rouge arrive, bleu repart",
+   "Le sang arrive chargé de dioxygène : rouge.<br>Il repart chargé de déchets : bleu."
+  ],
+  [
+   "Attention au rouge",
+   "Sur le sang, rouge = riche en dioxygène.<br>Sur la thermographie, rouge = chaud."
+  ],
+  [
+   "L'énergie fait, la chaleur part",
+   "L'énergie fait travailler la cellule.<br>La chaleur, c'est ce qui s'échappe."
+  ],
+  [
+   "Tout se passe dans la cellule",
+   "Pas dans le sang : le sang livre.<br>La réaction a lieu dans la cellule."
+  ]
+ ],
+ "pieges": [
+  "Croire que la réaction a lieu dans le sang. Elle a lieu dans la cellule.",
+  "Oublier l'eau et l'urée. Le dioxyde de carbone n'est pas le seul déchet.",
+  "Confondre énergie et chaleur. La chaleur est de l'énergie qui s'échappe.",
+  "Dire que le muscle fabrique du dioxygène. Il en consomme.",
+  "Écrire la réaction à l'envers. Le glucose et le dioxygène sont au départ.",
+  "Oublier la légende du schéma. Sans légende, le schéma ne vaut rien.",
+  "Croire que seuls les muscles font cette réaction. Toutes les cellules la font.",
+  "Dire que le rouge veut toujours dire chaud. Sur le sang, il veut dire riche en dioxygène.",
+  "Oublier les flèches. Elles montrent le sens : ce qui entre et ce qui sort."
+ ],
+ "qcm": [
+  {
+   "t": "qcm",
+   "q": "Où se déroule la réaction chimique étudiée ?",
+   "o": [
+    "Dans la cellule",
+    "Dans le sang",
+    "Dans les poumons",
+    "Dans l'estomac"
+   ],
+   "r": 0,
+   "e": "La réaction a lieu dans la cellule. Le sang ne fait que livrer et emporter."
+  },
+  {
+   "t": "qcm",
+   "q": "Quelles substances entrent dans la réaction ?",
+   "o": [
+    "Le glucose et le dioxygène",
+    "Le dioxyde de carbone et l'eau",
+    "L'eau et l'urée",
+    "Le glucose seul"
+   ],
+   "r": 0,
+   "e": "Glucose et dioxygène entrent. Dioxyde de carbone, eau et urée sortent."
+  },
+  {
+   "t": "trou",
+   "q": "Complète la réaction chimique :",
+   "parts": [
+    "Glucose + ",
+    0,
+    " donne ",
+    1,
+    " + eau + autres déchets."
+   ],
+   "sel": [
+    {
+     "o": [
+      "dioxygène",
+      "dioxyde de carbone",
+      "urée"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "dioxyde de carbone",
+      "dioxygène",
+      "glucose"
+     ],
+     "r": 0
+    }
+   ],
+   "e": "Le dioxygène entre. Le dioxyde de carbone sort. Ne les confonds pas."
+  },
+  {
+   "t": "vf",
+   "q": "La réaction libère de l'énergie et de la chaleur.",
+   "r": 0,
+   "e": "Vrai. L'énergie fait fonctionner la cellule. La chaleur, c'est ce qui s'échappe."
+  },
+  {
+   "t": "qcm",
+   "q": "Sur une thermographie, que signifie le rouge ?",
+   "o": [
+    "La zone la plus chaude",
+    "La zone la plus froide",
+    "Beaucoup de dioxygène",
+    "Beaucoup de glucose"
+   ],
+   "r": 0,
+   "e": "Sur une thermographie, le rouge marque les zones les plus chaudes."
+  },
+  {
+   "t": "qcm",
+   "q": "Sur le schéma-bilan, un vaisseau rouge transporte :",
+   "o": [
+    "Du sang riche en dioxygène",
+    "Du sang riche en dioxyde de carbone",
+    "Du sang chaud",
+    "De l'urée"
+   ],
+   "r": 0,
+   "e": "Rouge veut dire riche en dioxygène et pauvre en dioxyde de carbone."
+  },
+  {
+   "t": "qcm",
+   "q": "Sur le schéma-bilan, un vaisseau bleu transporte :",
+   "o": [
+    "Du sang riche en dioxyde de carbone",
+    "Du sang riche en dioxygène",
+    "Du sang froid",
+    "Du glucose"
+   ],
+   "r": 0,
+   "e": "Bleu veut dire riche en dioxyde de carbone et pauvre en dioxygène."
+  },
+  {
+   "t": "assoc",
+   "q": "Associe chaque déchet à la voie qui l'élimine.",
+   "g": [
+    [
+     "Dioxyde de carbone",
+     "Les poumons"
+    ],
+    [
+     "Urée",
+     "L'urine"
+    ],
+    [
+     "Eau",
+     "L'urine et la sueur"
+    ]
+   ],
+   "e": "Trois déchets, trois sorties. Le CO2 part par la respiration, l'urée par l'urine."
+  },
+  {
+   "t": "vf",
+   "q": "Seuls les muscles font cette réaction chimique.",
+   "r": 1,
+   "e": "Faux. Toutes les cellules du corps la font. Le muscle est juste l'exemple étudié."
+  },
+  {
+   "t": "qcm",
+   "q": "Que signifie le symbole CO2 ?",
+   "o": [
+    "Le dioxyde de carbone",
+    "Le dioxygène",
+    "L'eau",
+    "L'urée"
+   ],
+   "r": 0,
+   "e": "CO2 est le dioxyde de carbone. O2 seul est le dioxygène."
+  },
+  {
+   "t": "qcm",
+   "q": "Que signifie le symbole H2O ?",
+   "o": [
+    "L'eau",
+    "Le dioxygène",
+    "Le glucose",
+    "La chaleur"
+   ],
+   "r": 0,
+   "e": "H2O est l'eau. C'est un des déchets de la réaction."
+  },
+  {
+   "t": "trou",
+   "q": "Complète la conclusion de l'activité 4 :",
+   "parts": [
+    "Sur la thermographie, les muscles qui travaillent sont en ",
+    0,
+    ". Donc un muscle en activité dégage de la ",
+    1,
+    "."
+   ],
+   "sel": [
+    {
+     "o": [
+      "rouge",
+      "bleu",
+      "vert"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "chaleur",
+      "glucose",
+      "urée"
+     ],
+     "r": 0
+    }
+   ],
+   "e": "Rouge veut dire chaud. On en déduit que le muscle en activité dégage de la chaleur."
+  },
+  {
+   "t": "qcm",
+   "q": "À quoi sert l'énergie libérée par la réaction ?",
+   "o": [
+    "À faire fonctionner la cellule",
+    "À refroidir le corps",
+    "À fabriquer du glucose",
+    "À remplir le sang"
+   ],
+   "r": 0,
+   "e": "L'énergie fait fonctionner la cellule. Une partie s'échappe en chaleur."
+  },
+  {
+   "t": "vf",
+   "q": "L'urée est éliminée par les poumons.",
+   "r": 1,
+   "e": "Faux. L'urée part dans l'urine. C'est le dioxyde de carbone qui part par les poumons."
+  },
+  {
+   "t": "assoc",
+   "q": "Associe chaque couleur de la thermographie à sa température.",
+   "g": [
+    [
+     "Bleu",
+     "Le plus froid"
+    ],
+    [
+     "Vert",
+     "Tiède"
+    ],
+    [
+     "Rouge",
+     "Le plus chaud"
+    ]
+   ],
+   "e": "Du plus froid au plus chaud : bleu, puis vert, puis rouge."
+  },
+  {
+   "t": "qcm",
+   "q": "D'où vient le glucose qui arrive au muscle ?",
+   "o": [
+    "De l'alimentation, par le sang",
+    "De l'air respiré",
+    "Du muscle lui-même",
+    "De l'urine"
+   ],
+   "r": 0,
+   "e": "Le glucose vient de la digestion des aliments. Le sang le transporte."
+  },
+  {
+   "t": "trou",
+   "q": "Complète la fiche objectif :",
+   "parts": [
+    "Pour produire de l'énergie, le corps a besoin de ",
+    0,
+    " et de ",
+    1,
+    "."
+   ],
+   "sel": [
+    {
+     "o": [
+      "dioxygène",
+      "dioxyde de carbone",
+      "chaleur"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "glucose",
+      "urée",
+      "eau"
+     ],
+     "r": 0
+    }
+   ],
+   "e": "Dioxygène et glucose. Ce sont les deux substances qui entrent dans la réaction."
+  },
+  {
+   "t": "qcm",
+   "q": "Qu'est-ce qu'un schéma-bilan ?",
+   "o": [
+    "Un dessin qui résume le chapitre",
+    "Une expérience",
+    "Une hypothèse",
+    "Un tableau de résultats"
+   ],
+   "r": 0,
+   "e": "C'est un dessin qui rassemble tout ce qu'on a appris dans le chapitre."
+  },
+  {
+   "t": "vf",
+   "q": "Sur un schéma, la légende des couleurs est facultative.",
+   "r": 1,
+   "e": "Faux. Sans légende, on ne sait pas ce que les couleurs veulent dire. Elle est obligatoire."
+  },
+  {
+   "t": "qcm",
+   "q": "Quelle phrase résume le mieux le chapitre ?",
+   "o": [
+    "La cellule consomme glucose et dioxygène, et libère énergie, chaleur et déchets",
+    "Le sang fabrique l'énergie du corps",
+    "Le muscle fabrique son propre glucose",
+    "Les poumons produisent du dioxyde de carbone"
+   ],
+   "r": 0,
+   "e": "C'est le bilan du chapitre : deux substances entrent, de l'énergie et des déchets sortent."
+  }
+ ],
+ "reflexeSous": "La question à te poser devant le schéma ou l'expérience.",
+ "reflexe": [
+  [
+   "Une flèche <b>entre</b> dans le muscle",
+   "glucose et dioxygène"
+  ],
+  [
+   "Une flèche <b>sort</b> du muscle",
+   "dioxyde de carbone, eau, urée"
+  ],
+  [
+   "Le vaisseau est <b>rouge</b>",
+   "sang riche en dioxygène"
+  ],
+  [
+   "Le vaisseau est <b>bleu</b>",
+   "sang riche en dioxyde de carbone"
+  ],
+  [
+   "Sur une <b>thermographie</b>, c'est rouge",
+   "c'est la zone la plus chaude"
+  ],
+  [
+   "On demande <b>où</b> a lieu la réaction",
+   "dans la cellule, jamais dans le sang"
+  ]
+ ]
+}

@@ -1,0 +1,491 @@
+{
+ "titre": "La conquête de l'égalité femmes-hommes",
+ "sous": "EMC • 5e • Chapitre 1",
+ "reflexeSous": "Le sujet de la loi te donne sa colonne.",
+ "reflexe": [
+  ["La loi parle d'une <b>élection</b>", "droits politiques : 1944, 2000"],
+  ["La loi parle de <b>famille</b>, de nom ou du corps", "vie privée et familiale : 1970, 1975, 2002"],
+  ["La loi parle de <b>travail</b> ou d'<b>argent</b>", "droits économiques : 1965, 1972, 1983"],
+  ["La question dit <b>IVG</b>", "la loi Veil, portée par Simone Veil, en 1975"],
+  ["On me demande si l'égalité est <b>réelle</b>", "non : il reste des écarts de salaire"],
+  ["On me demande mon <b>avis</b>", "ma réponse, puis parce que, puis un exemple"]
+ ],
+ "essentiel": "L'égalité femmes-hommes est un <mark>principe de la République</mark>. Elle est écrite dans la Constitution. Elle n'a pas été donnée : elle a été <mark>gagnée loi après loi</mark>. Aujourd'hui elle est dans la loi, mais pas encore dans la vraie vie.",
+ "lexique": [
+  [
+   "Égalité en droits",
+   "Avoir les mêmes droits, fille ou garçon."
+  ],
+  [
+   "Égalité réelle",
+   "L'égalité dans la vraie vie. Pas encore atteinte."
+  ],
+  [
+   "Discrimination",
+   "Mal traiter quelqu'un à cause de son sexe. La loi le punit."
+  ],
+  [
+   "Parité",
+   "Autant de femmes que d'hommes."
+  ],
+  [
+   "Stéréotype",
+   "Une idée toute faite. Exemple : « les filles sont douces »."
+  ],
+  [
+   "Sexisme",
+   "Rabaisser quelqu'un à cause de son sexe."
+  ],
+  [
+   "Éligibilité",
+   "Le droit de se présenter à une élection."
+  ],
+  [
+   "Suffragettes",
+   "Des femmes qui se sont battues pour le droit de vote, surtout en Angleterre."
+  ],
+  [
+   "IVG",
+   "L'avortement. Interruption volontaire de grossesse."
+  ],
+  [
+   "Autorité parentale",
+   "Le pouvoir des parents sur leur enfant."
+  ],
+  [
+   "Égalité salariale",
+   "Même salaire pour le même travail."
+  ],
+  [
+   "Constitution",
+   "Le texte le plus important de la République."
+  ]
+ ],
+ "reperesTitre": "Les dates à connaître",
+ "reperes": [
+  [
+   "1944",
+   "<b>Droit de vote et d'éligibilité.</b> Les femmes peuvent voter. Elles peuvent aussi être élues."
+  ],
+  [
+   "1946",
+   "<b>Le Préambule de la Constitution.</b> Il écrit que la loi garantit aux femmes les mêmes droits qu'aux hommes."
+  ],
+  [
+   "1965",
+   "<b>Travail et banque.</b> Une femme mariée peut travailler et ouvrir un compte sans l'accord de son mari."
+  ],
+  [
+   "1970",
+   "<b>Autorité parentale conjointe.</b> Les deux parents sont responsables de l'enfant, à égalité."
+  ],
+  [
+   "1972",
+   "<b>Égalité de rémunération.</b> Le principe « même salaire pour le même travail » entre dans la loi."
+  ],
+  [
+   "1975",
+   "<b>Loi Veil sur l'IVG.</b> Portée par la ministre Simone Veil."
+  ],
+  [
+   "1983",
+   "<b>Égalité professionnelle.</b> La discrimination au travail est interdite."
+  ],
+  [
+   "2000",
+   "<b>Loi sur la parité.</b> Autant de femmes que d'hommes sur les listes électorales."
+  ],
+  [
+   "2002",
+   "<b>Nom de famille.</b> L'enfant peut porter le nom du père, de la mère, ou les deux."
+  ],
+  [
+   "2006",
+   "<b>Égalité salariale.</b> Une nouvelle loi oblige les entreprises à réduire les écarts de salaire."
+  ],
+  [
+   "8 mars",
+   "<b>Journée internationale des droits des femmes.</b> Ce n'est pas une loi."
+  ]
+ ],
+ "cours": [
+  {
+   "titre": "Les trois domaines de l'égalité",
+   "items": [
+    "Le prof demande de classer chaque loi dans <b>trois colonnes</b>.",
+    "<b>Droits politiques</b> = voter et être élu. &rarr; droit de vote (<b>1944</b>), parité (<b>2000</b>).",
+    "<b>Vie privée et familiale</b> = la famille, le nom, le corps. &rarr; autorité parentale (<b>1970</b>), IVG (<b>1975</b>), nom de famille (<b>2002</b>).",
+    "<b>Droits économiques</b> = le travail et l'argent. &rarr; travail et banque (<b>1965</b>), égalité de rémunération (<b>1972</b>), égalité professionnelle (<b>1983</b>).",
+    "<b>L'astuce :</b> la loi parle d'élection ? C'est politique. De famille ? C'est privé. D'argent ? C'est économique."
+   ]
+  },
+  {
+   "titre": "Les inégalités qui restent",
+   "items": [
+    "L'égalité est dans la loi. Mais pas encore dans les faits.",
+    "<b>24 %</b> : les femmes gagnent 24 % de moins que les hommes dans le privé.",
+    "<b>15 %</b> : l'écart qui reste à <b>temps de travail égal</b>.",
+    "<b>4 %</b> : l'écart qui reste à <b>même métier</b> et même entreprise.",
+    "<b>13 sur 120</b> : les grandes entreprises dirigées par une femme.",
+    "Il reste aussi des inégalités dans les métiers et les responsabilités."
+   ]
+  },
+  {
+   "titre": "Agir pour l'égalité",
+   "items": [
+    "Les droits ont été obtenus <b>petit à petit</b>, après de longues luttes.",
+    "Les <b>stéréotypes</b> freinent encore l'égalité.",
+    "<b>Un métier n'a pas de sexe.</b> Un homme peut être sage-femme. Une femme peut être grutière.",
+    "La <b>discrimination est un délit</b>. La loi la punit.",
+    "Beaucoup agissent : l'<b>État</b>, l'<b>École</b>, les <b>associations</b>, l'<b>ONU</b>, et chacun de nous."
+   ]
+  }
+ ],
+ "extras": [
+  {
+   "ico": "✍️",
+   "titre": "Les questions de réflexion",
+   "sous": "il faut toujours justifier",
+   "ton": "vert",
+   "items": [
+    "<b>« Quelle loi est la plus importante ? »</b> Donne ton avis, puis explique. Exemple : « 1944, parce que sans le vote les femmes ne décidaient de rien. »",
+    "<b>« L'égalité a-t-elle été facile à obtenir ? »</b> Non. Il a fallu plus de 60 ans. Les droits sont venus une loi après l'autre, après de longues luttes. Et aujourd'hui, les chiffres montrent que des inégalités restent.",
+    "<b>La méthode en 3 temps :</b> ma réponse, puis « parce que », puis un exemple du cours."
+   ]
+  }
+ ],
+ "memos": [
+  [
+   "Les 3 colonnes",
+   "<b>VOTER</b> = politique.<br><b>FAMILLE</b> = vie privée.<br><b>ARGENT</b> = économique."
+  ],
+  [
+   "1944, la première",
+   "C'est la toute première du chapitre. Toutes les autres viennent après. <b>1944, c'est le départ.</b>"
+  ],
+  [
+   "Simone Veil = IVG",
+   "Une seule ministre à retenir. <b>1975</b>."
+  ],
+  [
+   "Parité = paire",
+   "<b>Parité</b>, pense à « <b>paire</b> ». Deux choses égales."
+  ],
+  [
+   "Les chiffres descendent",
+   "<b>24 % &rarr; 15 % &rarr; 4 %.</b> L'écart baisse, mais il reste."
+  ],
+  [
+   "Rémunération ou salariale ?",
+   "<b>1972</b> = égalité de rému<b>n</b>ération. <b>2006</b> = égalité <b>sal</b>ariale."
+  ]
+ ],
+ "pieges": [
+  "<b>Égalité en droits</b> n'est pas <b>égalité réelle</b>. La loi dit égal. Les chiffres disent non.",
+  "<b>Parité</b> n'est pas égalité. La parité, c'est le nombre.",
+  "<b>1944</b> = voter <b>et</b> être élue. Les deux.",
+  "La <b>discrimination est un délit</b>. Elle est punie.",
+  "<b>1972</b> pose l'égalité des salaires. <b>1983</b> interdit la discrimination au travail. <b>2006</b> oblige à réduire les écarts."
+ ],
+ "qcm": [
+  {
+   "t": "qcm",
+   "q": "En quelle année les femmes obtiennent-elles le droit de vote en France ?",
+   "o": [
+    "1936",
+    "1944",
+    "1958",
+    "1965"
+   ],
+   "r": 1,
+   "e": "1944. C'est le texte le plus ancien du chapitre, et la seule d'avant 1945."
+  },
+  {
+   "t": "vf",
+   "q": "En 1944, les femmes obtiennent seulement le droit de voter.",
+   "r": 1,
+   "e": "Faux. Elles obtiennent le droit de vote ET le droit d'éligibilité, c'est-à-dire le droit de se présenter."
+  },
+  {
+   "t": "qcm",
+   "q": "Que veut dire « éligibilité » ?",
+   "o": [
+    "Le droit de voter",
+    "Le droit d'être élu",
+    "Le droit de travailler",
+    "Le droit de manifester"
+   ],
+   "r": 1,
+   "e": "Être éligible, c'est pouvoir se présenter à une élection et donc être élu."
+  },
+  {
+   "t": "trou",
+   "q": "Complète la loi de 1965 :",
+   "parts": [
+    "En 1965, les femmes mariées peuvent ",
+    0,
+    " et ouvrir un compte en banque sans l'accord de leur ",
+    1,
+    "."
+   ],
+   "sel": [
+    {
+     "o": [
+      "travailler",
+      "voter",
+      "divorcer"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "père",
+      "mari",
+      "patron"
+     ],
+     "r": 1
+    }
+   ],
+   "e": "Avant 1965, une femme mariée avait besoin de l'autorisation de son mari pour travailler ou ouvrir un compte."
+  },
+  {
+   "t": "assoc",
+   "q": "Relie chaque loi à son domaine.",
+   "g": [
+    [
+     "Droit de vote (1944)",
+     "Droits politiques"
+    ],
+    [
+     "Autorité parentale (1970)",
+     "Vie privée et familiale"
+    ],
+    [
+     "Égalité de rémunération (1972)",
+     "Droits économiques"
+    ]
+   ],
+   "e": "VOTER = politique. FAMILLE = vie privée. ARGENT = économique."
+  },
+  {
+   "t": "qcm",
+   "q": "Quelle ministre a porté la loi sur l'IVG ?",
+   "o": [
+    "Simone Veil",
+    "Simone de Beauvoir",
+    "Olympe de Gouges",
+    "Marie Curie"
+   ],
+   "r": 0,
+   "e": "Simone Veil, ministre de la Santé, en 1975. C'est la seule ministre à retenir dans ce chapitre."
+  },
+  {
+   "t": "vf",
+   "q": "La loi sur la parité oblige les partis à présenter autant de femmes que d'hommes sur leurs listes, aux scrutins de liste.",
+   "r": 0,
+   "e": "Vrai. C'est la loi de l'an 2000. Elle fait partie des droits politiques."
+  },
+  {
+   "t": "trou",
+   "q": "Complète la définition :",
+   "parts": [
+    "La ",
+    0,
+    " consiste à traiter une personne moins bien à cause de son sexe. C'est un ",
+    1,
+    ", donc c'est puni par la loi."
+   ],
+   "sel": [
+    {
+     "o": [
+      "parité",
+      "discrimination",
+      "égalité",
+      "inclusion"
+     ],
+     "r": 1
+    },
+    {
+     "o": [
+      "délit",
+      "stéréotype",
+      "droit"
+     ],
+     "r": 0
+    }
+   ],
+   "e": "La discrimination est un délit. Ce n'est pas juste une impolitesse, la loi la punit."
+  },
+  {
+   "t": "qcm",
+   "q": "Que veut dire « parité » ?",
+   "o": [
+    "Avoir les mêmes droits",
+    "Une représentation équilibrée, autant de femmes que d'hommes",
+    "Gagner le même salaire",
+    "Être traité avec respect"
+   ],
+   "r": 1,
+   "e": "La parité, c'est une question de nombre. Pense à « paire » : deux choses égales."
+  },
+  {
+   "t": "qcm",
+   "q": "Qu'est-ce qu'un stéréotype ?",
+   "o": [
+    "Une loi contre les discriminations",
+    "Une idée toute faite sur un groupe de personnes",
+    "Un métier réservé aux hommes",
+    "Un chiffre sur les inégalités"
+   ],
+   "r": 1,
+   "e": "Un stéréotype, c'est une idée toute faite. Par exemple « les filles sont douces, les garçons sont forts »."
+  },
+  {
+   "t": "assoc",
+   "q": "Relie chaque loi à son année.",
+   "g": [
+    [
+     "Autorité parentale conjointe",
+     "1970"
+    ],
+    [
+     "Loi Veil sur l'IVG",
+     "1975"
+    ],
+    [
+     "Loi sur la parité",
+     "2000"
+    ],
+    [
+     "Loi sur le nom de famille",
+     "2002"
+    ]
+   ],
+   "e": "Retiens l'ordre : 1970, 1975, puis les deux lois des années 2000."
+  },
+  {
+   "t": "qcm",
+   "q": "La loi « relative à l'égalité de rémunération » date de quelle année ?",
+   "o": [
+    "1965",
+    "1972",
+    "1983",
+    "2006"
+   ],
+   "r": 1,
+   "e": "1972. Attention : en 2006, une autre loi parle d'égalité SALARIALE. Rémunération = 1972, salariale = 2006."
+  },
+  {
+   "t": "qcm",
+   "q": "En 2021, dans le privé, combien les femmes gagnent-elles de moins que les hommes sur une année ?",
+   "o": [
+    "4 %",
+    "15 %",
+    "24 %",
+    "40 %"
+   ],
+   "r": 2,
+   "e": "24 %. C'est l'écart le plus large, parce qu'il compare tout le monde sans distinction."
+  },
+  {
+   "t": "trou",
+   "q": "Complète les trois écarts de salaire :",
+   "parts": [
+    "Quand on compte tout le monde : ",
+    0,
+    ". Quand on compare le même temps de travail : ",
+    1,
+    ". Quand on compare le même poste : ",
+    2,
+    "."
+   ],
+   "sel": [
+    {
+     "o": [
+      "24 %",
+      "15 %",
+      "4 %"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "24 %",
+      "15 %",
+      "4 %"
+     ],
+     "r": 1
+    },
+    {
+     "o": [
+      "24 %",
+      "15 %",
+      "4 %"
+     ],
+     "r": 2
+    }
+   ],
+   "e": "24 % puis 15 % puis 4 %. Plus on compare des situations identiques, plus l'écart diminue, mais il ne disparaît jamais."
+  },
+  {
+   "t": "qcm",
+   "q": "Combien de grandes entreprises françaises sont dirigées par une femme, d'après le document ?",
+   "o": [
+    "13 sur 120",
+    "60 sur 120",
+    "24 sur 120",
+    "4 sur 120"
+   ],
+   "r": 0,
+   "e": "13 sur 120. C'est très peu, et cela montre l'inégalité dans les responsabilités."
+  },
+  {
+   "t": "vf",
+   "q": "Aujourd'hui en France, l'égalité femmes-hommes est totalement réalisée dans les faits.",
+   "r": 1,
+   "e": "Faux. L'égalité est inscrite dans la loi, mais les chiffres montrent que des inégalités demeurent : salaires, métiers, responsabilités, politique."
+  },
+  {
+   "t": "qcm",
+   "q": "Où l'égalité femmes-hommes est-elle inscrite comme principe fondamental ?",
+   "o": [
+    "Dans le règlement du collège",
+    "Dans la Constitution",
+    "Dans la loi sur la parité",
+    "Dans le Code de la route"
+   ],
+   "r": 1,
+   "e": "Dans la Constitution. C'est le texte le plus important de la République."
+  },
+  {
+   "t": "qcm",
+   "q": "Quelle date correspond à la Journée internationale des droits des femmes ?",
+   "o": [
+    "Le 8 mars",
+    "Le 1er mai",
+    "Le 14 juillet",
+    "Le 21 avril"
+   ],
+   "r": 0,
+   "e": "Le 8 mars, chaque année."
+  },
+  {
+   "t": "vf",
+   "q": "Un homme peut être sage-femme et une femme peut être grutière.",
+   "r": 0,
+   "e": "Vrai. Le choix d'un métier ne dépend pas du sexe. Penser le contraire, c'est un stéréotype."
+  },
+  {
+   "t": "qcm",
+   "q": "« L'égalité femmes-hommes a-t-elle été facile à obtenir ? » Quelle réponse est juste ?",
+   "o": [
+    "Oui, tout a été voté en une seule fois",
+    "Non, il a fallu des luttes et beaucoup de lois, pendant plus de 60 ans",
+    "Oui, l'égalité existe depuis 1789",
+    "Non, aucune loi n'a encore été votée"
+   ],
+   "r": 1,
+   "e": "Non. De 1944 à 2006, les droits ont été arrachés loi après loi. Et des inégalités restent."
+  }
+ ]
+}

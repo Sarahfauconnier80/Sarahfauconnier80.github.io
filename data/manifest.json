@@ -1,0 +1,311 @@
+{
+ "matieres": [
+  {
+   "code": "HIST",
+   "nom": "Histoire",
+   "ico": "🏛️",
+   "couleur": "#C8721A"
+  },
+  {
+   "code": "GEO",
+   "nom": "Géographie",
+   "ico": "🌍",
+   "couleur": "#1F7A6B"
+  },
+  {
+   "code": "EMC",
+   "nom": "EMC",
+   "ico": "⚖️",
+   "couleur": "#7A4BA8"
+  },
+  {
+   "code": "SVT",
+   "nom": "SVT",
+   "ico": "🌿",
+   "couleur": "#2E7D52"
+  },
+  {
+   "code": "PC",
+   "nom": "Physique-chimie",
+   "ico": "⚗️",
+   "couleur": "#2F6FB5"
+  },
+  {
+   "code": "ANG",
+   "nom": "Anglais",
+   "ico": "🇬🇧",
+   "couleur": "#7A4BA8"
+  },
+  {
+   "code": "ESP",
+   "nom": "Espagnol",
+   "ico": "🇪🇸",
+   "couleur": "#C0392B"
+  },
+  {
+   "code": "MATH",
+   "nom": "Maths",
+   "ico": "📐",
+   "couleur": "#0F7B8A"
+  },
+  {
+   "code": "FR",
+   "nom": "Français",
+   "ico": "✍️",
+   "couleur": "#8A6D1F"
+  },
+  {
+   "code": "MUS",
+   "nom": "Éducation musicale",
+   "ico": "🎵",
+   "couleur": "#A8457B"
+  }
+ ],
+ "fiches": [
+  {
+   "id": "ang-vocabbox",
+   "matiere": "ANG",
+   "chapitre": "Vocab box",
+   "titre": "Ma vocab box · décembre",
+   "sous": "Les mots du mois, et ceux à ne pas oublier",
+   "ajout": "2026-12-03",
+   "court": "Vocab box",
+   "eval": "2026-12-04",
+   "type": "devoir",
+   "consigne": "Révise ton anglais pour {quand}"
+  },
+  {
+   "id": "geo-c1",
+   "matiere": "GEO",
+   "chapitre": "C1",
+   "titre": "La croissance démographique et ses effets",
+   "sous": "Étude de cas : la Chine · bilan corrigé en classe",
+   "ajout": "2026-11-30",
+   "court": "Croissance démographique",
+   "eval": "2026-12-03"
+  },
+  {
+   "id": "esp-s3-mexico",
+   "matiere": "ESP",
+   "chapitre": "S3",
+   "titre": "México : presentar un país",
+   "sous": "Séquence 3 · carte mentale, ser et estar, les trois groupes",
+   "ajout": "2026-11-30",
+   "court": "México",
+   "eval": "2026-12-04",
+   "type": "devoir",
+   "consigne": "Apprends tes conjugaisons et les phrases pour {quand}"
+  },
+  {
+   "id": "svt-c3-bilan",
+   "matiere": "SVT",
+   "chapitre": "C3 bilan",
+   "titre": "La réaction chimique et le schéma-bilan",
+   "sous": "Fiche objectif · évaluation du 30/11",
+   "ajout": "2026-11-28",
+   "eval": "2026-11-30"
+  },
+  {
+   "id": "fr-invariables",
+   "matiere": "FR",
+   "chapitre": "G2",
+   "titre": "Les classes de mots invariables",
+   "sous": "Évaluation du 03/12",
+   "ajout": "2026-11-28",
+   "eval": "2026-12-03"
+  },
+  {
+   "id": "fr-scapin",
+   "matiere": "FR",
+   "chapitre": "Scapin",
+   "titre": "Les Fourberies de Scapin, acte II scène 7",
+   "sous": "La ruse, le comique, la mise en scène",
+   "ajout": "2026-11-28",
+   "eval": "2026-12-07",
+   "type": "eval",
+   "consigne": "Prépare ton évaluation sur Scapin, {quand}"
+  },
+  {
+   "id": "mus-habanera",
+   "matiere": "MUS",
+   "chapitre": "Chant 1",
+   "titre": "La Habanera de Carmen",
+   "sous": "Chant par cœur · évaluation du 02/12",
+   "ajout": "2026-11-28",
+   "eval": "2026-12-02"
+  },
+  {
+   "id": "fr-ponctuation",
+   "matiere": "FR",
+   "chapitre": "G1",
+   "titre": "La ponctuation",
+   "sous": "Ponctuation forte et ponctuation faible",
+   "ajout": "2026-11-28"
+  },
+  {
+   "id": "esp-retrato",
+   "matiere": "ESP",
+   "chapitre": "U2 s4",
+   "titre": "El retrato moral : décrire le caractère",
+   "sous": "Portrait moral, comparatif d'égalité, Mafalda",
+   "ajout": "2026-11-28",
+   "court": "El retrato moral"
+  },
+  {
+   "id": "svt-methode",
+   "matiere": "SVT",
+   "chapitre": "Méthode",
+   "titre": "Analyser une expérience",
+   "sous": "Travail de SVT du 26/11",
+   "ajout": "2026-11-23",
+   "eval": "2026-11-30"
+  },
+  {
+   "id": "svt-c3",
+   "matiere": "SVT",
+   "chapitre": "C3",
+   "titre": "Les besoins du muscle et ses déchets",
+   "sous": "Analyser une expérience · travail du 26/11",
+   "ajout": "2026-11-22",
+   "eval": "2026-11-30"
+  },
+  {
+   "id": "hist-graphique",
+   "matiere": "HIST",
+   "chapitre": "Méthode",
+   "titre": "Lire et analyser un graphique",
+   "sous": "Évalué au DS du 27/11",
+   "ajout": "2026-11-22"
+  },
+  {
+   "id": "hist-h2",
+   "matiere": "HIST",
+   "chapitre": "H2",
+   "titre": "L'Empire arabo-musulman",
+   "sous": "VIIe au XIIIe siècle",
+   "ajout": "2026-11-22"
+  },
+  {
+   "id": "emc-c1",
+   "matiere": "EMC",
+   "chapitre": "C1",
+   "titre": "La conquête de l'égalité femmes-hommes",
+   "sous": "Égalité, fraternité et solidarité",
+   "ajout": "2026-11-22"
+  },
+  {
+   "id": "pc-c1",
+   "matiere": "PC",
+   "chapitre": "C1",
+   "titre": "Mélanges et tests de reconnaissance",
+   "sous": "Fiches 3 et 4 · évaluation du 26/11",
+   "ajout": "2026-11-22"
+  },
+  {
+   "id": "math-c3",
+   "matiere": "MATH",
+   "chapitre": "C3",
+   "titre": "Arithmétique et divisibilité",
+   "sous": "Multiples, diviseurs et nombres premiers",
+   "ajout": "2026-11-22"
+  },
+  {
+   "id": "math-symetrie",
+   "matiere": "MATH",
+   "chapitre": "Géo",
+   "titre": "La symétrie centrale",
+   "sous": "Constructions et propriétés de conservation",
+   "ajout": "2026-11-22",
+   "eval": "2026-12-07",
+   "type": "eval",
+   "consigne": "Prépare ton évaluation sur les symétries, {quand}"
+  },
+  {
+   "id": "fr-lc1",
+   "matiere": "FR",
+   "chapitre": "LC1",
+   "titre": "Les Colombes du Roi-Soleil (t. 1)",
+   "sous": "Lecture cursive · Anne-Marie Desplat-Duc",
+   "ajout": "2026-11-22",
+   "eval": "2026-12-01"
+  },
+  {
+   "id": "fr-lc2",
+   "matiere": "FR",
+   "chapitre": "LC2",
+   "titre": "Le Fils de Molière",
+   "sous": "Lecture cursive · Annie Jay",
+   "ajout": "2026-11-22",
+   "eval": "2026-12-01"
+  },
+  {
+   "id": "esp-u2",
+   "matiere": "ESP",
+   "chapitre": "U2",
+   "titre": "¡A presentarse! Se présenter et décrire",
+   "sous": "Unidad 2 · évaluation écrite du 27/11",
+   "ajout": "2026-11-22",
+   "court": "Me presento"
+  },
+  {
+   "id": "ang-c1",
+   "matiere": "ANG",
+   "chapitre": "C1",
+   "titre": "Se présenter et parler de soi",
+   "sous": "Vocabulaire de début d'année",
+   "ajout": "2026-11-22",
+   "court": "Parler de soi"
+  },
+  {
+   "id": "ang-c2",
+   "matiere": "ANG",
+   "chapitre": "C2",
+   "titre": "Décrire une personne",
+   "sous": "Physique, caractère et portrait",
+   "ajout": "2026-11-22",
+   "court": "Décrire une personne"
+  },
+  {
+   "id": "ang-c3",
+   "matiere": "ANG",
+   "chapitre": "C3",
+   "titre": "Londres, le Royaume-Uni et New York",
+   "sous": "Civilisation et vocabulaire de la ville",
+   "ajout": "2026-11-22",
+   "court": "Londres et New York"
+  },
+  {
+   "id": "ang-c4",
+   "matiere": "ANG",
+   "chapitre": "C4",
+   "titre": "La grammaire de 5e",
+   "sous": "BE, HAVE, there is / are, présent simple",
+   "ajout": "2026-11-22",
+   "court": "La grammaire"
+  },
+  {
+   "id": "fr-theatre",
+   "matiere": "FR",
+   "chapitre": "Séq. 2",
+   "titre": "Le vocabulaire du théâtre",
+   "sous": "Séance 3 · et les formes du comique",
+   "ajout": "2026-12-01",
+   "court": "Vocabulaire du théâtre",
+   "eval": "2026-12-07",
+   "type": "eval",
+   "consigne": "Prépare ton évaluation sur le théâtre, {quand}"
+  },
+  {
+   "id": "math-axiale",
+   "matiere": "MATH",
+   "chapitre": "Symétries",
+   "titre": "La symétrie axiale",
+   "sous": "Construire, les propriétés, et la comparaison",
+   "ajout": "2026-12-01",
+   "court": "Symétrie axiale",
+   "eval": "2026-12-07",
+   "type": "eval",
+   "consigne": "Prépare ton évaluation sur les symétries, {quand}"
+  }
+ ]
+}

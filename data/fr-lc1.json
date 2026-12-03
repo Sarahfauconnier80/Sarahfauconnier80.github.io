@@ -1,0 +1,488 @@
+{
+ "titre": "Les Colombes du Roi-Soleil (t. 1)",
+ "sous": "Les comédiennes de monsieur Racine • Anne-Marie Desplat-Duc",
+ "reflexeSous": "Reconnais le personnage à ce qu'il fait.",
+ "reflexe": [
+  ["Un personnage <b>chante</b> et cache un secret", "Louise de Maisonblanche, la fille cachée du roi"],
+  ["Un personnage <b>se révolte</b> et prépare sa fuite", "Charlotte de Lestrange, la huguenote"],
+  ["Un personnage veut <b>enseigner</b>, un autre veut <b>prier</b>", "Isabeau enseigne, Hortense prie"],
+  ["La question parle du <b>spectacle</b> devant le roi", "la pièce Esther, écrite par Racine"],
+  ["On me demande <b>qui fonde</b> l'école", "Maintenon fonde, Brinon dirige"],
+  ["On me demande ce qui est <b>historique</b>", "Saint-Cyr, Louis XIV, Racine. L'intrigue est inventée"]
+ ],
+ "essentiel": "Quatre pensionnaires de <mark>Saint-Cyr</mark> jouent <mark>Esther</mark>, la pièce de <mark>Racine</mark>, devant <mark>Louis XIV</mark>.",
+ "lexique": [
+  [
+   "Pensionnaire",
+   "Élève qui vit à l'école, jour et nuit."
+  ],
+  [
+   "Dot",
+   "Argent donné à une jeune fille pour se marier."
+  ],
+  [
+   "Huguenot",
+   "Nom donné aux protestants français."
+  ],
+  [
+   "Se convertir",
+   "Changer de religion."
+  ],
+  [
+   "Dramaturge",
+   "Auteur qui écrit des pièces de théâtre."
+  ],
+  [
+   "Tragédie",
+   "Pièce de théâtre sérieuse, qui finit souvent mal."
+  ],
+  [
+   "La Cour",
+   "Les nobles qui vivent autour du roi."
+  ],
+  [
+   "Supérieure",
+   "Religieuse qui dirige la maison."
+  ],
+  [
+   "Couvent",
+   "Maison où vivent des religieuses."
+  ],
+  [
+   "Vocation",
+   "Appel intérieur à consacrer sa vie à Dieu."
+  ],
+  [
+   "Roman historique",
+   "Histoire inventée placée dans une époque réelle."
+  ],
+  [
+   "Narrateur",
+   "Celui qui raconte l'histoire."
+  ]
+ ],
+ "reperesTitre": "Les repères à retenir",
+ "reperes": [
+  [
+   "1643-1715",
+   "Le règne de <b>Louis XIV</b>, le Roi-Soleil."
+  ],
+  [
+   "1686",
+   "Ouverture de la <b>Maison royale de Saint-Louis</b>, à Saint-Cyr."
+  ],
+  [
+   "1689",
+   "<b>Esther</b> est jouée pour la première fois à Saint-Cyr."
+  ],
+  [
+   "250",
+   "Le nombre de <b>pensionnaires</b> accueillies."
+  ],
+  [
+   "7 à 20 ans",
+   "L'âge des élèves. Elles entrent enfants, elles sortent jeunes femmes."
+  ],
+  [
+   "15 ans",
+   "L'âge des quatre héroïnes. Elles sont en <b>classe jaune</b>."
+  ],
+  [
+   "Mme de Maintenon",
+   "Seconde épouse <b>secrète</b> du roi. Elle fonde l'école."
+  ],
+  [
+   "Mme de Brinon",
+   "La <b>supérieure</b>, celle qui dirige la maison."
+  ],
+  [
+   "Jean Racine",
+   "Le <b>dramaturge</b>. Il écrit Esther pour les élèves."
+  ]
+ ],
+ "cours": [
+  {
+   "titre": "Le décor : l'école de Saint-Cyr",
+   "items": [
+    "L'histoire se passe à la <b>Maison royale de Saint-Louis</b>.",
+    "Cette école se trouve à <b>Saint-Cyr</b>, tout près de Versailles.",
+    "<b>Mme de Maintenon</b> l'a voulue pour les filles nobles sans fortune.",
+    "Le roi <b>Louis XIV</b> a accepté le projet et l'a financé.",
+    "Les élèves entrent vers <b>7 ans</b>. Elles sortent à <b>20 ans</b>.",
+    "Elles sont rangées en classes. Chaque classe a une <b>couleur de ruban</b>.",
+    "Du <b>rouge</b> au <b>bleu</b> : les rouges sont les plus jeunes, les bleues les plus âgées.",
+    "La vie est très stricte : prière, silence, travail, presque aucune sortie.",
+    "À 20 ans, le roi offre une <b>dot</b>. La fille se marie ou entre au couvent."
+   ]
+  },
+  {
+   "titre": "Les quatre Colombes",
+   "items": [
+    "Elles ont <b>quinze ans</b>. Elles sont amies, mais très différentes.",
+    "<b>Louise de Maisonblanche</b> : blonde, douée pour le chant et la musique.",
+    "Louise cache un secret. Elle est la <b>fille naturelle du roi</b>.",
+    "<b>Charlotte de Lestrange</b> : la rebelle, brune et impatiente.",
+    "Sa famille est <b>huguenote</b>. Elle a dû se convertir au catholicisme.",
+    "Charlotte aime <b>François</b> et rêve de le rejoindre.",
+    "<b>Isabeau de Marsanne</b> : la Provençale, savante et généreuse.",
+    "Isabeau veut devenir maîtresse et <b>enseigner</b> à Saint-Cyr.",
+    "<b>Hortense de Kermenet</b> : la rousse, la plus <b>pieuse</b> des quatre.",
+    "Hortense voulait se donner à Dieu. Puis elle découvre l'amour."
+   ]
+  },
+  {
+   "titre": "L'histoire : la pièce Esther",
+   "items": [
+    "<b>Racine</b> écrit une pièce exprès pour les élèves de Saint-Cyr.",
+    "Cette pièce s'appelle <b>Esther</b>. L'histoire vient de la <b>Bible</b>.",
+    "C'est un hommage au roi. Toutes les pensionnaires rêvent d'un rôle.",
+    "Les répétitions sont longues. Tout doit être parfait.",
+    "Les quatre amies sont choisies pour jouer.",
+    "Elles jouent devant le <b>roi</b> et devant toute la <b>Cour</b>.",
+    "C'est un triomphe. <b>Louise</b> se fait remarquer par sa voix.",
+    "Le roi montre pour Louise une attention étrange.",
+    "Pendant ce temps, <b>Charlotte prépare sa fuite</b>.",
+    "La fin ouvre sur la suite de la série."
+   ]
+  },
+  {
+   "titre": "Les thèmes et le genre",
+   "items": [
+    "C'est un <b>roman historique</b>. Le décor est vrai, l'intrigue est inventée.",
+    "<b>Thème 1 :</b> l'éducation des filles au XVII<sup>e</sup> siècle.",
+    "<b>Thème 2 :</b> la liberté contre l'enfermement.",
+    "<b>Thème 3 :</b> l'amitié entre quatre caractères opposés.",
+    "<b>Thème 4 :</b> le poids de la religion et des secrets de famille.",
+    "Le <b>titre</b> : les colombes, ce sont les pensionnaires.",
+    "Une colombe est protégée. Mais elle reste en cage."
+   ]
+  }
+ ],
+ "extras": [
+  {
+   "ico": "🔍",
+   "titre": "Réussir l'évaluation de lecture cursive",
+   "sous": "ce que le prof attend",
+   "ton": "vert",
+   "items": [
+    "<b>1. Situer :</b> le lieu, l'époque, les personnages principaux.",
+    "<b>2. Raconter :</b> un résumé court, dans l'ordre, au présent.",
+    "<b>3. Citer :</b> au moins un nom propre exact par réponse.",
+    "<b>4. Justifier :</b> « Je pense que… parce que, dans le livre, … ».",
+    "Pour un avis : dire <b>ce qu'on a aimé</b> et <b>pourquoi</b>, avec un exemple.",
+    "Attention à l'orthographe des noms : <b>Saint-Cyr</b>, <b>Racine</b>, <b>Esther</b>, <b>Maintenon</b>."
+   ]
+  }
+ ],
+ "memos": [
+  [
+   "CHIL comme CHILI",
+   "<b>C</b>harlotte, <b>H</b>ortense, <b>I</b>sabeau, <b>L</b>ouise.<br>Les quatre Colombes."
+  ],
+  [
+   "Qui fait quoi",
+   "<b>Racine écrit.</b><br><b>Les Colombes jouent.</b><br><b>Le roi regarde.</b>"
+  ],
+  [
+   "MAINTENON",
+   "<b>MAINTENANT</b> les filles nobles sans fortune vont à l'école."
+  ],
+  [
+   "Les rubans",
+   "Du <b>rouge</b> au <b>bleu</b> : on monte en couleur comme on monte en âge."
+  ],
+  [
+   "Esther en 3 mots",
+   "<b>Bible</b>, <b>Racine</b>, <b>roi</b>."
+  ],
+  [
+   "Louise",
+   "<b>L</b>ouise = <b>L</b>a fille cachée du roi."
+  ]
+ ],
+ "pieges": [
+  "Saint-Cyr <b>n'est pas un couvent</b>. C'est une école. Les élèves ne sont pas religieuses.",
+  "Ce n'est pas <b>Molière</b> qui écrit la pièce, c'est <b>Racine</b>.",
+  "Louise n'est pas la fille de Mme de Maintenon. C'est la <b>fille cachée du roi</b>.",
+  "La pièce jouée est <b>Esther</b>, et non Athalie.",
+  "Charlotte n'est pas protestante pratiquante. Sa famille a été <b>obligée</b> de se convertir.",
+  "Mme de <b>Maintenon</b> fonde l'école. Mme de <b>Brinon</b> la dirige. Ne pas confondre.",
+  "Des quatre Colombes, seule <b>Louise de Maisonblanche</b> a existé. Mais pas à Saint-Cyr."
+ ],
+ "qcm": [
+  {
+   "t": "qcm",
+   "q": "Où se passe l'histoire ?",
+   "o": [
+    "Au château de Versailles",
+    "À la Maison royale de Saint-Louis, à Saint-Cyr",
+    "Dans un couvent à Paris",
+    "Au théâtre du Palais-Royal"
+   ],
+   "r": 1,
+   "e": "L'école se trouve à Saint-Cyr, tout près de Versailles. Les filles n'y vont presque jamais."
+  },
+  {
+   "t": "qcm",
+   "q": "Qui a voulu la création de cette école ?",
+   "o": [
+    "Mme de Brinon",
+    "La reine Marie-Thérèse",
+    "Mme de Maintenon",
+    "Jean Racine"
+   ],
+   "r": 2,
+   "e": "Mme de Maintenon a demandé cette école au roi. Mme de Brinon, elle, la dirige."
+  },
+  {
+   "t": "vf",
+   "q": "Mme de Maintenon est la seconde épouse de Louis XIV.",
+   "r": 0,
+   "e": "Vrai. C'est son épouse secrète. Elle n'est pas reine pour autant."
+  },
+  {
+   "t": "qcm",
+   "q": "Combien de jeunes filles vivent à Saint-Cyr ?",
+   "o": [
+    "50",
+    "250",
+    "600",
+    "1 000"
+   ],
+   "r": 1,
+   "e": "Environ 250 pensionnaires. Toutes sont nobles, mais sans fortune."
+  },
+  {
+   "t": "assoc",
+   "q": "Relie chaque personne à son rôle.",
+   "g": [
+    [
+     "Mme de Maintenon",
+     "Elle fonde l'école"
+    ],
+    [
+     "Mme de Brinon",
+     "Elle dirige la maison"
+    ],
+    [
+     "Jean Racine",
+     "Il écrit la pièce"
+    ],
+    [
+     "Louis XIV",
+     "Le Roi-Soleil"
+    ]
+   ],
+   "e": "Maintenon fonde, Brinon dirige, Racine écrit, Louis XIV règne."
+  },
+  {
+   "t": "trou",
+   "q": "Complète les âges de la vie à Saint-Cyr :",
+   "parts": [
+    "Les élèves entrent vers ",
+    0,
+    " ans et elles sortent à ",
+    1,
+    " ans."
+   ],
+   "sel": [
+    {
+     "o": [
+      "7",
+      "12",
+      "15"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "20",
+      "18",
+      "25"
+     ],
+     "r": 0
+    }
+   ],
+   "e": "Elles arrivent enfants et repartent jeunes femmes, après des années d'école."
+  },
+  {
+   "t": "qcm",
+   "q": "Que reçoit une pensionnaire quand elle quitte l'école ?",
+   "o": [
+    "Une maison",
+    "Un titre de noblesse",
+    "Une dot offerte par le roi",
+    "Un emploi à la Cour"
+   ],
+   "r": 2,
+   "e": "La dot lui permet de se marier. Sinon, il lui reste le couvent."
+  },
+  {
+   "t": "qcm",
+   "q": "À quelle classe appartiennent les quatre héroïnes ?",
+   "o": [
+    "La classe rouge",
+    "La classe verte",
+    "La classe jaune",
+    "La classe bleue"
+   ],
+   "r": 2,
+   "e": "La classe jaune est celle des 15-16 ans. Le rouge est pour les plus jeunes."
+  },
+  {
+   "t": "vf",
+   "q": "Les quatre héroïnes ont vingt ans.",
+   "r": 1,
+   "e": "Faux. Elles ont quinze ans. C'est à vingt ans qu'elles quitteront l'école."
+  },
+  {
+   "t": "assoc",
+   "q": "Relie chaque Colombe à ce qui la caractérise.",
+   "g": [
+    [
+     "Louise",
+     "Le chant et un secret"
+    ],
+    [
+     "Charlotte",
+     "La rebelle huguenote"
+    ],
+    [
+     "Isabeau",
+     "Elle veut enseigner"
+    ],
+    [
+     "Hortense",
+     "La plus pieuse"
+    ]
+   ],
+   "e": "Chacune a un rêve différent. C'est ce qui les oppose et les rend attachantes."
+  },
+  {
+   "t": "qcm",
+   "q": "Qui est en réalité la fille cachée du roi ?",
+   "o": [
+    "Charlotte de Lestrange",
+    "Louise de Maisonblanche",
+    "Isabeau de Marsanne",
+    "Hortense de Kermenet"
+   ],
+   "r": 1,
+   "e": "Louise de Maisonblanche est la fille naturelle de Louis XIV. Elle a vraiment existé."
+  },
+  {
+   "t": "qcm",
+   "q": "Qui écrit la pièce jouée par les pensionnaires ?",
+   "o": [
+    "Molière",
+    "Corneille",
+    "Jean Racine",
+    "La Fontaine"
+   ],
+   "r": 2,
+   "e": "Racine l'écrit exprès pour les élèves. Le titre du tome le dit : les comédiennes de monsieur Racine."
+  },
+  {
+   "t": "qcm",
+   "q": "Comment s'appelle cette pièce ?",
+   "o": [
+    "Athalie",
+    "Phèdre",
+    "Le Cid",
+    "Esther"
+   ],
+   "r": 3,
+   "e": "Esther. Athalie et Phèdre sont bien de Racine, mais ce n'est pas la pièce du roman."
+  },
+  {
+   "t": "vf",
+   "q": "L'histoire d'Esther est tirée de la Bible.",
+   "r": 0,
+   "e": "Vrai. Racine a choisi un sujet religieux, adapté à une école catholique."
+  },
+  {
+   "t": "qcm",
+   "q": "Devant qui les jeunes filles jouent-elles ?",
+   "o": [
+    "Devant leurs familles",
+    "Devant le roi et la Cour",
+    "Devant les villageois",
+    "Devant les autres élèves seulement"
+   ],
+   "r": 1,
+   "e": "Jouer devant le roi est un immense honneur. Et une énorme pression."
+  },
+  {
+   "t": "trou",
+   "q": "Complète l'histoire de la famille de Charlotte :",
+   "parts": [
+    "Sa famille est ",
+    0,
+    ". Elle a dû se convertir au ",
+    1,
+    "."
+   ],
+   "sel": [
+    {
+     "o": [
+      "huguenote",
+      "italienne",
+      "bretonne"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "catholicisme",
+      "calvinisme",
+      "protestantisme"
+     ],
+     "r": 0
+    }
+   ],
+   "e": "Huguenot veut dire protestant français. Sa famille a été obligée de devenir catholique."
+  },
+  {
+   "t": "qcm",
+   "q": "Que prépare Charlotte en secret ?",
+   "o": [
+    "Son entrée au couvent",
+    "Sa fuite pour retrouver François",
+    "Un rôle dans la pièce",
+    "Une lettre au roi"
+   ],
+   "r": 1,
+   "e": "Charlotte est la rebelle. Elle n'accepte pas d'attendre ses vingt ans."
+  },
+  {
+   "t": "qcm",
+   "q": "Que décide Isabeau pour son avenir ?",
+   "o": [
+    "Se marier vite",
+    "Repartir en Provence",
+    "Enseigner à Saint-Cyr",
+    "Entrer au service de la reine"
+   ],
+   "r": 2,
+   "e": "Isabeau veut transmettre. Elle choisit d'instruire les plus jeunes."
+  },
+  {
+   "t": "vf",
+   "q": "Hortense se destinait à la vie religieuse avant de découvrir l'amour.",
+   "r": 0,
+   "e": "Vrai. Hortense est la plus pieuse. L'amour la met devant un vrai dilemme."
+  },
+  {
+   "t": "qcm",
+   "q": "Quel est le genre de ce livre ?",
+   "o": [
+    "Un conte",
+    "Une autobiographie",
+    "Un roman historique",
+    "Une pièce de théâtre"
+   ],
+   "r": 2,
+   "e": "Le décor du XVIIe siècle est réel. Les héroïnes, elles, sont inventées."
+  }
+ ]
+}

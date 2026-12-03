@@ -1,0 +1,304 @@
+{
+ "titre": "Analyser une expérience",
+ "sous": "La méthode, pas les connaissances",
+ "reflexeSous": "L'étape où tu bloques, et le geste qui débloque.",
+ "reflexe": [
+  ["Je bloque sur la première ligne", "j'écris le problème, sous forme de <b>question</b>"],
+  ["Je dois décrire l'expérience", "deux lignes : le <b>témoin</b>, puis l'expérience"],
+  ["Le document est un <b>graphique</b>", "je donne la valeur de départ, celle d'arrivée et l'unité"],
+  ["J'ai envie d'expliquer dans l'observation", "je garde l'explication pour le dernier temps"],
+  ["Je rédige la fin", "<b>on sait que</b>, <b>on voit que</b>, <b>donc je conclus que</b>"],
+  ["J'ai écrit ma conclusion", "je relis le problème et je vérifie que j'y réponds"]
+ ],
+ "essentiel": "Une expérience se raconte en 4 temps. Au 2e et au 3e, j'écris le témoin et l'expérience.",
+ "lexique": [
+  ["Expérience", "Un test que l'on fait pour répondre à une question."],
+  ["Problème", "La question à laquelle l'expérience doit répondre."],
+  ["Hypothèse", "Une réponse que l'on propose avant de tester."],
+  ["Protocole", "La liste des gestes à faire, dans l'ordre."],
+  ["Expérience témoin", "L'expérience de référence. Elle sert à comparer."],
+  ["Observation", "Ce que l'on voit à la fin. Sans explication."],
+  ["Interprétation", "L'explication de ce que l'on a observé."],
+  ["Conclusion", "La réponse au problème de départ."],
+  ["Valider", "L'expérience confirme l'hypothèse."],
+  ["Invalider", "L'expérience montre que l'hypothèse est fausse."],
+  ["Révélateur", "Un produit qui montre la présence d'une substance."],
+  ["Reproductible", "On refait l'expérience et on trouve la même chose."],
+  ["Microscope", "Un appareil qui grossit. Il montre les cellules."]
+ ],
+ "reperesTitre": "Les repères de la méthode",
+ "reperes": [
+  [
+   "Les 4 temps, dans l'ordre",
+   [
+    ["1. Ce que l'on veut montrer", "le problème et l'hypothèse"],
+    ["2. Ce que l'on fait", "on décrit l'expérience"],
+    ["3. Ce que l'on observe", "on note le résultat"],
+    ["4. Ce que l'on interprète et conclut", "on explique, puis on répond"]
+   ],
+   "Cette trame ne change jamais. Elle sert toute l'année."
+  ],
+  [
+   "Témoin ou expérience ?",
+   [
+    ["Témoin", "sans ce que l'on teste"],
+    ["Expérience", "avec ce que l'on teste"],
+    ["Différence", "une seule, jamais deux"]
+   ],
+   "Les deux s'écrivent au 2e et au 3e temps, l'un sous l'autre."
+  ],
+  [
+   "Les mots pour conclure",
+   [
+    ["On sait que", "ce que dit le cours"],
+    ["On voit que", "ce que montre l'expérience"],
+    ["Donc je conclus que", "la réponse au problème"]
+   ]
+  ],
+  [
+   "Les révélateurs à connaître",
+   [
+    ["Eau de chaux trouble", "dioxyde de carbone"],
+    ["Eau de chaux claire", "pas de dioxyde de carbone"],
+    ["Eau iodée bleu nuit", "amidon"],
+    ["Liqueur de Fehling rouge brique", "glucose, en chauffant"],
+    ["Sulfate de cuivre anhydre devenu bleu", "eau"]
+   ],
+   "Le sulfate de cuivre anhydre est blanc. Il bleuit avec l'eau."
+  ],
+  [
+   "Les verbes de chaque temps",
+   [
+    ["Montrer", "je cherche, je suppose"],
+    ["Faire", "je place, je verse, je mesure"],
+    ["Observer", "je vois, je note"],
+    ["Conclure", "donc, j'en déduis"]
+   ]
+  ]
+ ],
+ "cours": [
+  {
+   "titre": "1. Ce que l'on veut montrer",
+   "items": [
+    "J'écris d'abord le problème. C'est une question.",
+    "Exemple : le muscle rejette-t-il du dioxyde de carbone ?",
+    "J'écris ensuite mon hypothèse. C'est une réponse possible.",
+    "Exemple : je suppose que le muscle en rejette.",
+    "L'hypothèse peut être fausse. Ce n'est pas grave.",
+    "C'est l'expérience qui tranchera."
+   ]
+  },
+  {
+   "titre": "2. Ce que l'on fait",
+   "items": [
+    "Je décris l'expérience, geste par geste.",
+    "Je nomme le matériel utilisé.",
+    "J'écris toujours deux lignes : le témoin, puis l'expérience.",
+    "Le témoin est l'expérience de référence. Il sert à comparer.",
+    "Entre les deux, il n'y a qu'une seule différence.",
+    "Cette différence, c'est ce que je veux tester.",
+    "J'écris au présent : on verse, on place, on ferme.",
+    "Je ne donne aucun résultat ici."
+   ]
+  },
+  {
+   "titre": "3. Ce que l'on observe",
+   "items": [
+    "Je note ce que je vois à la fin.",
+    "Encore deux lignes : le témoin, puis l'expérience.",
+    "J'utilise le mot juste : l'eau de chaux se trouble.",
+    "Si le document est un graphique, je donne des chiffres.",
+    "Je donne la valeur de départ et la valeur d'arrivée.",
+    "Je n'oublie pas l'unité.",
+    "Je n'explique rien ici. J'observe, c'est tout."
+   ]
+  },
+  {
+   "titre": "4. Ce que l'on interprète et conclut",
+   "items": [
+    "L'interprétation explique l'observation.",
+    "Je commence par : on sait que...",
+    "Je continue par : on voit que...",
+    "Puis je termine par : donc je conclus que...",
+    "La conclusion répond au problème de départ.",
+    "Elle dit si l'hypothèse est validée ou non.",
+    "Une ou deux phrases suffisent."
+   ]
+  }
+ ],
+ "memos": [
+  ["MFOC", "Montrer, Faire, Observer, Conclure. Toujours dans cet ordre."],
+  ["Une seule différence", "Deux différences, et l'expérience ne prouve plus rien."],
+  ["Observer n'est pas expliquer", "Observer : c'est trouble. Expliquer : il y a du dioxyde de carbone."],
+  ["Sait, voit, conclus", "On sait que... On voit que... Donc je conclus que..."],
+  ["Le témoin ne voyage jamais seul", "Jamais le témoin sans l'expérience, quand on décrit et quand on observe."],
+  ["L'hypothèse se dit avant", "Après l'expérience, ce n'est plus une hypothèse."]
+ ],
+ "pieges": [
+  "Écrire la conclusion dans « ce que l'on observe ».",
+  "Oublier de décrire l'expérience témoin.",
+  "Mettre deux différences entre le témoin et l'expérience.",
+  "Donner le résultat dans « ce que l'on fait ».",
+  "Observer sans chiffres quand le document est un graphique.",
+  "Oublier l'unité à côté du chiffre.",
+  "Confondre l'hypothèse et la conclusion.",
+  "Oublier de répondre au problème posé au départ."
+ ],
+ "qcm": [
+  {
+   "t": "qcm",
+   "q": "Par quoi commence une analyse d'expérience ?",
+   "o": ["Ce que l'on veut montrer", "Ce que l'on observe", "Ce que l'on fait", "La conclusion"],
+   "r": 0,
+   "e": "On pose d'abord le problème, puis l'hypothèse."
+  },
+  {
+   "t": "qcm",
+   "q": "Le problème s'écrit sous la forme :",
+   "o": ["D'une question", "D'une réponse", "D'un titre", "D'un dessin"],
+   "r": 0,
+   "e": "Le problème est la question à laquelle l'expérience doit répondre."
+  },
+  {
+   "t": "vf",
+   "q": "Une hypothèse peut se révéler fausse.",
+   "r": 0,
+   "e": "Vrai. L'expérience sert justement à la tester."
+  },
+  {
+   "t": "qcm",
+   "q": "À quoi sert l'expérience témoin ?",
+   "o": ["À comparer", "À aller plus vite", "À doubler le résultat", "À remplacer l'hypothèse"],
+   "r": 0,
+   "e": "C'est l'expérience de référence. Sans elle, on ne peut rien conclure."
+  },
+  {
+   "t": "qcm",
+   "q": "Combien de différences entre le témoin et l'expérience ?",
+   "o": ["Une seule", "Deux", "Trois", "Aucune"],
+   "r": 0,
+   "e": "Une seule. Sinon on ne sait pas laquelle explique le résultat."
+  },
+  {
+   "t": "trou",
+   "q": "Complète les 4 temps de la méthode.",
+   "parts": ["Ce que l'on veut ", 0, " · ce que l'on ", 1, " · ce que l'on ", 2, " · ce que l'on ", 3],
+   "sel": [
+    {"o": ["montrer", "croire", "copier"], "r": 0},
+    {"o": ["fait", "pense", "oublie"], "r": 0},
+    {"o": ["observe", "imagine", "devine"], "r": 0},
+    {"o": ["interprète et conclut", "recommence", "efface"], "r": 0}
+   ],
+   "e": "Montrer, Faire, Observer, Interpréter et conclure. Le moyen de retenir : MFOC."
+  },
+  {
+   "t": "qcm",
+   "q": "« L'eau de chaux se trouble. » Cette phrase est :",
+   "o": ["Une observation", "Une conclusion", "Une hypothèse", "Un problème"],
+   "r": 0,
+   "e": "On note ce que l'on voit, sans l'expliquer."
+  },
+  {
+   "t": "vf",
+   "q": "On peut écrire le résultat dans « ce que l'on fait ».",
+   "r": 1,
+   "e": "Faux. « Ce que l'on fait » décrit seulement le matériel et les gestes."
+  },
+  {
+   "t": "qcm",
+   "q": "Dans quel temps écrit-on « donc je conclus que » ?",
+   "o": ["Ce que l'on interprète et conclut", "Ce que l'on fait", "Ce que l'on observe", "Ce que l'on veut montrer"],
+   "r": 0,
+   "e": "C'est le dernier temps. Il répond au problème."
+  },
+  {
+   "t": "assoc",
+   "q": "Associe chaque temps à son contenu.",
+   "g": [
+    ["Ce que l'on veut montrer", "Le problème et l'hypothèse"],
+    ["Ce que l'on fait", "Le matériel et les gestes"],
+    ["Ce que l'on observe", "Le résultat vu"],
+    ["Ce que l'on interprète et conclut", "L'explication et la réponse"]
+   ],
+   "e": "Quatre temps, quatre contenus. Ne les mélange pas."
+  },
+  {
+   "t": "qcm",
+   "q": "Le document est un graphique. Dans l'observation, il faut :",
+   "o": ["Donner des chiffres", "Donner son avis", "Redessiner la courbe", "Citer le cours"],
+   "r": 0,
+   "e": "Une valeur de départ, une valeur d'arrivée, et l'unité."
+  },
+  {
+   "t": "vf",
+   "q": "Interpréter, c'est expliquer ce que l'observation veut dire.",
+   "r": 0,
+   "e": "Vrai. L'observation dit ce que l'on voit. L'interprétation dit pourquoi."
+  },
+  {
+   "t": "trou",
+   "q": "Complète la phrase de conclusion.",
+   "parts": ["On ", 0, " que l'eau de chaux se trouble en présence de dioxyde de carbone. On ", 1, " qu'elle se trouble. Donc je ", 2, " que le muscle en rejette."],
+   "sel": [
+    {"o": ["sait", "croit", "espère"], "r": 0},
+    {"o": ["voit", "pense", "oublie"], "r": 0},
+    {"o": ["conclus", "suppose", "demande"], "r": 0}
+   ],
+   "e": "On sait que... On voit que... Donc je conclus que... C'est la trame du prof."
+  },
+  {
+   "t": "qcm",
+   "q": "Qu'est-ce qu'un révélateur ?",
+   "o": ["Un produit qui montre la présence d'une substance", "Un appareil de mesure", "Un type de graphique", "Une conclusion"],
+   "r": 0,
+   "e": "L'eau de chaux est le révélateur du dioxyde de carbone."
+  },
+  {
+   "t": "assoc",
+   "q": "Associe le révélateur à ce qu'il détecte.",
+   "g": [
+    ["Eau de chaux", "Le dioxyde de carbone"],
+    ["Eau iodée", "L'amidon"],
+    ["Liqueur de Fehling", "Le glucose"]
+   ],
+   "e": "Trois révélateurs, trois substances. On les retrouve en physique-chimie."
+  },
+  {
+   "t": "qcm",
+   "q": "Dans l'expérience de l'eau de chaux, le témoin est :",
+   "o": ["L'enceinte sans muscle", "L'enceinte avec le muscle", "Le couvercle", "La grille"],
+   "r": 0,
+   "e": "Tout est identique, sauf le muscle. C'est la seule différence."
+  },
+  {
+   "t": "vf",
+   "q": "La conclusion doit répondre au problème posé au début.",
+   "r": 0,
+   "e": "Vrai. Beaucoup de copies décrivent bien, mais oublient de répondre."
+  },
+  {
+   "t": "qcm",
+   "q": "À quel temps écrit-on le matériel utilisé ?",
+   "o": ["Ce que l'on fait", "Ce que l'on observe", "Ce que l'on interprète et conclut", "Ce que l'on veut montrer"],
+   "r": 0,
+   "e": "Le matériel et les gestes vont ensemble, dans « ce que l'on fait »."
+  },
+  {
+   "t": "trou",
+   "q": "Complète la règle du témoin.",
+   "parts": ["Le ", 0, " est l'expérience de référence. Il ne doit y avoir qu'une ", 1, " différence avec l'expérience."],
+   "sel": [
+    {"o": ["témoin", "protocole", "résultat"], "r": 0},
+    {"o": ["seule", "petite", "grande"], "r": 0}
+   ],
+   "e": "Une seule différence, et c'est celle que l'on teste."
+  },
+  {
+   "t": "qcm",
+   "q": "Quelle phrase convient le mieux dans une observation ?",
+   "o": ["L'eau de chaux se trouble.", "L'eau de chaux change.", "Il y a du dioxyde de carbone.", "Ça a marché."],
+   "r": 0,
+   "e": "Le mot juste, et aucune explication. « Il y a du dioxyde de carbone » est déjà une interprétation."
+  }
+ ]
+}

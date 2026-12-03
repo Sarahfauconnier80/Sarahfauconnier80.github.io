@@ -1,0 +1,892 @@
+{
+ "titre": "¡A presentarse! Se présenter et décrire",
+ "sous": "Espagnol LV2 • 5e • Unidad 2 • niveau A1",
+ "reflexeSous": "Avant d'écrire, je choisis le bon verbe.",
+ "reflexe": [
+  ["Je donne mon <b>âge</b>", "<b>TENER</b> : tengo 12 años, jamais SER"],
+  ["C'est un <b>adjectif</b> : moreno, guapa", "<b>SER</b> : es morena"],
+  ["C'est une <b>partie du corps</b> : el pelo, los ojos", "<b>TENER</b> : tiene el pelo rizado"],
+  ["Je dis d'<b>où</b> je viens", "<b>ser de</b> : soy de España, soy de Francia"],
+  ["Je dis la <b>ville</b> où j'habite", "<b>vivir en</b> : vivo en Amiens"],
+  ["J'écris une <b>question</b>", "deux signes et un accent : <b>¿Cómo te llamas?</b>"]
+ ],
+ "essentiel": "Je me présente avec quatre verbes : <mark>llamarse</mark>, <mark>tener</mark>, <mark>vivir</mark>, <mark>ser</mark>. Je décris quelqu'un avec <mark>ser</mark> et <mark>tener</mark>. Je pose mes questions entre <mark>deux points d'interrogation</mark> : ¿...?",
+ "vocab": [
+  [
+   "Me presento",
+   "Je me présente",
+   [
+    [
+     "me llamo...",
+     "je m'appelle..."
+    ],
+    [
+     "tengo ... años",
+     "j'ai ... ans"
+    ],
+    [
+     "vivo en...",
+     "j'habite à..."
+    ],
+    [
+     "soy de...",
+     "je suis de..."
+    ],
+    [
+     "soy francés / francesa",
+     "je suis français / française"
+    ],
+    [
+     "soy español / española",
+     "je suis espagnol / espagnole"
+    ]
+   ]
+  ],
+  [
+   "Presento a alguien",
+   "Je présente quelqu'un",
+   [
+    [
+     "se llama...",
+     "il / elle s'appelle..."
+    ],
+    [
+     "tiene ... años",
+     "il / elle a ... ans"
+    ],
+    [
+     "vive en...",
+     "il / elle habite à..."
+    ],
+    [
+     "es de...",
+     "il / elle est de..."
+    ],
+    [
+     "viene de...",
+     "il / elle vient de..."
+    ]
+   ]
+  ],
+  [
+   "Las preguntas",
+   "Les questions",
+   [
+    [
+     "¿cómo?",
+     "comment ?"
+    ],
+    [
+     "¿cuántos años?",
+     "quel âge ?"
+    ],
+    [
+     "¿dónde?",
+     "où ?"
+    ],
+    [
+     "¿de dónde?",
+     "d'où ?"
+    ],
+    [
+     "¿quién?",
+     "qui ?"
+    ],
+    [
+     "¿cuándo?",
+     "quand ?"
+    ],
+    [
+     "¿qué?",
+     "que, quel ?"
+    ],
+    [
+     "¿cuál?",
+     "lequel, quel ?"
+    ],
+    [
+     "una pregunta",
+     "une question"
+    ]
+   ]
+  ],
+  [
+   "Las personas",
+   "Les personnes",
+   [
+    [
+     "un chico",
+     "un garçon"
+    ],
+    [
+     "una chica",
+     "une fille"
+    ],
+    [
+     "un / una concursante",
+     "un candidat / une candidate"
+    ],
+    [
+     "un alumno / una alumna",
+     "un élève (garçon / fille)"
+    ],
+    [
+     "un compañero de clase",
+     "un camarade de classe"
+    ],
+    [
+     "un personaje",
+     "un personnage"
+    ],
+    [
+     "un cómic",
+     "une bande dessinée"
+    ]
+   ]
+  ],
+  [
+   "La ficha de identidad",
+   "La fiche d'identité",
+   [
+    [
+     "el nombre",
+     "le prénom"
+    ],
+    [
+     "el primer apellido",
+     "le premier nom de famille"
+    ],
+    [
+     "el segundo apellido",
+     "le deuxième nom de famille"
+    ],
+    [
+     "la edad",
+     "l'âge"
+    ],
+    [
+     "la localidad",
+     "la ville"
+    ],
+    [
+     "el móvil",
+     "le portable"
+    ]
+   ]
+  ],
+  [
+   "Describir",
+   "Décrire",
+   [
+    [
+     "moreno / morena",
+     "brun / brune"
+    ],
+    [
+     "guapo / guapa",
+     "beau / belle"
+    ],
+    [
+     "grande",
+     "grand, grande : pareil aux deux genres"
+    ],
+    [
+     "el pelo rizado",
+     "les cheveux bouclés"
+    ],
+    [
+     "los ojos",
+     "les yeux"
+    ],
+    [
+     "los labios",
+     "les lèvres"
+    ]
+   ]
+  ]
+ ],
+ "reperesTitre": "Les repères clés",
+ "reperes": [
+  [
+   "SER · être",
+   [
+    [
+     "yo",
+     "<b>soy</b>"
+    ],
+    [
+     "tú",
+     "<b>eres</b>"
+    ],
+    [
+     "él / ella",
+     "<b>es</b>"
+    ],
+    [
+     "nosotros",
+     "<b>somos</b>"
+    ],
+    [
+     "vosotros",
+     "<b>sois</b>"
+    ],
+    [
+     "ellos / ellas",
+     "<b>son</b>"
+    ]
+   ],
+   "Ce que l'on est : origine, caractère, aspect."
+  ],
+  [
+   "TENER · avoir",
+   [
+    [
+     "yo",
+     "<b>tengo</b>"
+    ],
+    [
+     "tú",
+     "<b>tienes</b>"
+    ],
+    [
+     "él / ella",
+     "<b>tiene</b>"
+    ],
+    [
+     "nosotros",
+     "<b>tenemos</b>"
+    ],
+    [
+     "vosotros",
+     "<b>tenéis</b>"
+    ],
+    [
+     "ellos / ellas",
+     "<b>tienen</b>"
+    ]
+   ],
+   "Ce que l'on a : l'âge, le corps."
+  ],
+  [
+   "LLAMARSE · s'appeler",
+   [
+    [
+     "yo",
+     "<b>me llamo</b>"
+    ],
+    [
+     "tú",
+     "<b>te llamas</b>"
+    ],
+    [
+     "él / ella",
+     "<b>se llama</b>"
+    ],
+    [
+     "nosotros",
+     "<b>nos llamamos</b>"
+    ],
+    [
+     "vosotros",
+     "<b>os llamáis</b>"
+    ],
+    [
+     "ellos / ellas",
+     "<b>se llaman</b>"
+    ]
+   ],
+   "Le petit mot avant le verbe change aussi."
+  ],
+  [
+   "VIVIR · habiter",
+   [
+    [
+     "yo",
+     "<b>vivo</b>"
+    ],
+    [
+     "tú",
+     "<b>vives</b>"
+    ],
+    [
+     "él / ella",
+     "<b>vive</b>"
+    ],
+    [
+     "nosotros",
+     "<b>vivimos</b>"
+    ],
+    [
+     "vosotros",
+     "<b>vivís</b>"
+    ],
+    [
+     "ellos / ellas",
+     "<b>viven</b>"
+    ]
+   ],
+   "La ville où l'on habite."
+  ],
+  [
+   "Les articles",
+   [
+    [
+     "masculin singulier",
+     "<b>el</b> &nbsp;/&nbsp; <b>un</b>"
+    ],
+    [
+     "féminin singulier",
+     "<b>la</b> &nbsp;/&nbsp; <b>una</b>"
+    ],
+    [
+     "masculin pluriel",
+     "<b>los</b> &nbsp;/&nbsp; <b>unos</b>"
+    ],
+    [
+     "féminin pluriel",
+     "<b>las</b> &nbsp;/&nbsp; <b>unas</b>"
+    ]
+   ],
+   "défini &nbsp;/&nbsp; indéfini"
+  ],
+  [
+   "Le pluriel",
+   [
+    [
+     "finit par une voyelle",
+     "<b>+ s</b>"
+    ],
+    [
+     "finit par une consonne",
+     "<b>+ es</b>"
+    ],
+    [
+     "finit par -z",
+     "<b>-ces</b>"
+    ]
+   ],
+   "chica &rarr; chicas · español &rarr; españoles · lápiz &rarr; lápices"
+  ],
+  [
+   "Les mots interrogatifs",
+   [
+    [
+     "comment ?",
+     "<b>¿cómo?</b>"
+    ],
+    [
+     "quel âge ?",
+     "<b>¿cuántos años?</b>"
+    ],
+    [
+     "où ?",
+     "<b>¿dónde?</b>"
+    ],
+    [
+     "d'où ?",
+     "<b>¿de dónde?</b>"
+    ],
+    [
+     "qui ?",
+     "<b>¿quién?</b>"
+    ],
+    [
+     "quand ?",
+     "<b>¿cuándo?</b>"
+    ]
+   ],
+   "Le mot qui pose la question porte toujours un accent."
+  ],
+  [
+   "Les nombres",
+   [
+    [
+     "11",
+     "<b>once</b>"
+    ],
+    [
+     "12",
+     "<b>doce</b>"
+    ],
+    [
+     "13",
+     "<b>trece</b>"
+    ],
+    [
+     "14",
+     "<b>catorce</b>"
+    ],
+    [
+     "15",
+     "<b>quince</b>"
+    ],
+    [
+     "16",
+     "<b>dieciséis</b>"
+    ],
+    [
+     "20",
+     "<b>veinte</b>"
+    ],
+    [
+     "21",
+     "<b>veintiuno</b>"
+    ],
+    [
+     "30",
+     "<b>treinta</b>"
+    ],
+    [
+     "31",
+     "<b>treinta y uno</b>"
+    ]
+   ]
+  ]
+ ],
+ "cours": [
+  {
+   "titre": "Je me présente",
+   "items": [
+    "Quatre verbes suffisent pour parler de moi.",
+    "<b>Me llamo</b> Sacha. Je m'appelle Sacha.",
+    "<b>Tengo</b> 12 años. J'ai 12 ans.",
+    "<b>Vivo</b> en Amiens. J'habite à Amiens.",
+    "<b>Soy</b> francés. Je suis français.",
+    "L'âge se dit avec <b>TENER</b>. Jamais avec SER.",
+    "Les pronoms yo, tú, él existent. On les enlève presque toujours.",
+    "La terminaison du verbe dit déjà qui parle.",
+    "La nationalité s'accorde : franc<b>és</b> &rarr; franc<b>esa</b>.",
+    "L'accent disparaît au féminin : ingl<b>és</b> &rarr; ingl<b>esa</b>.",
+    "<b>español</b> n'a pas d'accent. On ajoute juste un <b>-a</b> : españ<b>ola</b>."
+   ]
+  },
+  {
+   "titre": "Je présente et je décris quelqu'un",
+   "items": [
+    "Les mêmes verbes passent à la 3e personne.",
+    "<b>Se llama</b> Aina Roglan Salvador.",
+    "<b>Tiene</b> 11 años. <b>Vive</b> en Barcelona.",
+    "<b>Es</b> una concursante de MasterChef Junior.",
+    "Pour décrire, deux verbes se partagent le travail.",
+    "<b>SER</b> + adjectif, pour ce que la personne est : <b>Es morena.</b>",
+    "<b>TENER</b> + partie du corps, pour ce qu'elle a : <b>Tiene el pelo rizado.</b>",
+    "Au pluriel : <b>Son morenas y guapas. Tienen los ojos grandes.</b>",
+    "L'adjectif s'accorde : moren<b>o</b> pour un garçon, moren<b>a</b> pour une fille.",
+    "Pour l'origine : <b>ser de</b> ou <b>venir de</b> + le pays, sans article.",
+    "Exemple : <b>Mafalda es de Argentina.</b>"
+   ]
+  },
+  {
+   "titre": "Je pose une question",
+   "items": [
+    "Une question espagnole s'ouvre et se ferme.",
+    "Un <b>¿</b> au début. Un <b>?</b> à la fin.",
+    "<b>¿Cómo te llamas?</b> Comment t'appelles-tu ?",
+    "<b>¿Cuántos años tienes?</b> Quel âge as-tu ?",
+    "<b>¿Dónde vives?</b> Où habites-tu ?",
+    "<b>¿De dónde eres?</b> D'où viens-tu ?",
+    "<b>¿Quién es?</b> Qui est-ce ?",
+    "Le mot interrogatif porte toujours un accent écrit.",
+    "On écrit <b>có</b>mo, <b>dón</b>de, <b>quién</b>, <b>cuán</b>do, <b>qué</b>, <b>cuál</b>.",
+    "L'ordre est simple : mot interrogatif, verbe, puis le reste."
+   ]
+  },
+  {
+   "titre": "Articles, pluriel et fiche d'identité",
+   "items": [
+    "Les articles définis vont par quatre : <b>el, la, los, las</b>.",
+    "Les indéfinis aussi : <b>un, una, unos, unas</b>.",
+    "Le mot finit par une voyelle : on ajoute <b>-s</b>. Chica &rarr; chica<b>s</b>.",
+    "Le mot finit par une consonne : on ajoute <b>-es</b>. Español &rarr; español<b>es</b>.",
+    "Le mot finit par -z : le z devient <b>-ces</b>. Lápiz &rarr; lápi<b>ces</b>.",
+    "Pour l'évaluation, je dois savoir remplir une fiche.",
+    "<b>Nombre</b> : mon prénom. C'est un faux ami.",
+    "<b>Primer apellido</b> : le nom de famille du père.",
+    "<b>Segundo apellido</b> : le nom de famille de la mère.",
+    "<b>Edad</b> : mon âge. <b>Localidad</b> : ma ville. <b>Móvil</b> : mon portable.",
+    "En Espagne, chacun porte <b>deux</b> noms de famille."
+   ]
+  }
+ ],
+ "extras": [
+  {
+   "ico": "🔍",
+   "titre": "Réussir le questionnaire",
+   "sous": "ce que le prof attend le 27 novembre",
+   "ton": "vert",
+   "items": [
+    "<b>1.</b> Je relis chaque question avant de répondre.",
+    "<b>2.</b> Je réponds par une phrase complète, avec le verbe.",
+    "<b>3.</b> Je vérifie mes deux points d'interrogation si j'écris une question.",
+    "<b>4.</b> Je vérifie mes accents et mes ñ.",
+    "<b>5.</b> Je relis une dernière fois : ser ou tener, le bon verbe au bon endroit."
+   ]
+  }
+ ],
+ "memos": [
+  [
+   "L.T.V.S., l'ordre d'une rencontre",
+   "On demande le nom, puis l'âge, puis la ville, puis l'origine.<br><b>L</b>lamarse, <b>T</b>ener, <b>V</b>ivir, <b>S</b>er."
+  ],
+  [
+   "Mon âge m'appartient",
+   "Je ne <i>suis</i> pas 12 ans. Je les <i>possède</i>.<br><b>Tengo 12 años.</b>"
+  ],
+  [
+   "Le ¿ est un miroir",
+   "Le premier point d'interrogation est le reflet du second.<br>Une question espagnole a ses deux miroirs."
+  ],
+  [
+   "Qui demande, accentue",
+   "Le mot qui pose la question prend un accent.<br><b>có</b>mo, <b>dón</b>de, <b>quién</b>, <b>cuán</b>do."
+  ],
+  [
+   "SER, c'est ce que je suis",
+   "<b>Es</b> morena : ce qu'elle est.<br><b>Tiene</b> el pelo rizado : ce qu'elle a."
+  ],
+  [
+   "Voyelle + s, consonne + es",
+   "chica &rarr; chicas.<br>español &rarr; españoles.<br>lápiz &rarr; lápices."
+  ]
+ ],
+ "pieges": [
+  "<b>✗ Soy 12 años.</b> &rarr; <b>✓ Tengo 12 años.</b> L'âge se dit avec TENER.",
+  "<b>✗ Como te llamas?</b> &rarr; <b>✓ ¿Cómo te llamas?</b> Le ¿ et l'accent sont obligatoires.",
+  "<b>✗ Me llamo es Sacha.</b> &rarr; <b>✓ Me llamo Sacha.</b> Pas de verbe en plus.",
+  "<b>✗ Tiene guapa.</b> &rarr; <b>✓ Es guapa.</b> Les adjectifs vont avec SER.",
+  "<b>✗ Vivo a Amiens.</b> &rarr; <b>✓ Vivo en Amiens.</b> On habite <b>en</b> une ville.",
+  "<b>✗ Soy de la España.</b> &rarr; <b>✓ Soy de España.</b> Pas d'article après ser de.",
+  "<b>✗ Soy un alumno.</b> &rarr; <b>✓ Soy alumno.</b> Pas d'article devant un rôle.",
+  "<b>✗ Tengo 12 anos.</b> &rarr; <b>✓ Tengo 12 años.</b> Le ñ est indispensable.",
+  "<b>✗ Es morena y guapo.</b> &rarr; <b>✓ Es morena y guapa.</b> Tout s'accorde avec la même personne."
+ ],
+ "qcm": [
+  {
+   "t": "qcm",
+   "q": "Comment dit-on « je m'appelle » ?",
+   "o": [
+    "Me llamo",
+    "Te llamas",
+    "Se llama",
+    "Me llama"
+   ],
+   "r": 0,
+   "e": "Me llamo. Te llamas veut dire tu t'appelles, se llama veut dire il ou elle s'appelle."
+  },
+  {
+   "t": "trou",
+   "q": "Complète ta présentation :",
+   "parts": [
+    "Para presentarme digo : ",
+    0,
+    " 12 años. Y 12 se escribe ",
+    1,
+    "."
+   ],
+   "sel": [
+    {
+     "o": [
+      "Tengo",
+      "Soy",
+      "Tiene"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "doce",
+      "once",
+      "dos"
+     ],
+     "r": 0
+    }
+   ],
+   "e": "L'âge se dit avec TENER : tengo. Et 12 s'écrit doce."
+  },
+  {
+   "t": "vf",
+   "q": "En espagnol, on dit « Soy 12 años » pour dire qu'on a 12 ans.",
+   "r": 1,
+   "e": "Faux. On dit Tengo 12 años. SER ne sert jamais à donner son âge."
+  },
+  {
+   "t": "qcm",
+   "q": "Quelle question permet de demander l'âge de quelqu'un ?",
+   "o": [
+    "¿Cuántos años tienes?",
+    "¿Cómo te llamas?",
+    "¿Dónde vives?",
+    "¿Quién es?"
+   ],
+   "r": 0,
+   "e": "¿Cuántos años tienes? Mot à mot : combien d'années as-tu ?"
+  },
+  {
+   "t": "trou",
+   "q": "Complète la présentation d'Aina :",
+   "parts": [
+    "Aina ",
+    0,
+    " en Barcelona y ",
+    1,
+    " 11 años."
+   ],
+   "sel": [
+    {
+     "o": [
+      "vive",
+      "vivo",
+      "vives"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "tiene",
+      "tengo",
+      "tienes"
+     ],
+     "r": 0
+    }
+   ],
+   "e": "Aina, c'est elle. On utilise la 3e personne : vive et tiene."
+  },
+  {
+   "t": "assoc",
+   "q": "Relie chaque question à sa réponse.",
+   "g": [
+    [
+     "¿Cómo te llamas?",
+     "Me llamo Sacha."
+    ],
+    [
+     "¿Cuántos años tienes?",
+     "Tengo 12 años."
+    ],
+    [
+     "¿Dónde vives?",
+     "Vivo en Amiens."
+    ],
+    [
+     "¿De dónde eres?",
+     "Soy de Francia."
+    ]
+   ],
+   "e": "Chaque mot interrogatif appelle une information précise : le nom, l'âge, la ville, l'origine."
+  },
+  {
+   "t": "vf",
+   "q": "Une question espagnole commence par ¿ et se termine par ?",
+   "r": 0,
+   "e": "Vrai. L'espagnol utilise deux points d'interrogation, un à l'envers au début et un normal à la fin."
+  },
+  {
+   "t": "qcm",
+   "q": "Quelle phrase est correctement écrite ?",
+   "o": [
+    "¿Cómo te llamas?",
+    "¿Como te llamas?",
+    "Cómo te llamas?",
+    "¿Cómo te llamas"
+   ],
+   "r": 0,
+   "e": "Il faut les deux points d'interrogation et l'accent sur cómo, car c'est le mot qui pose la question."
+  },
+  {
+   "t": "assoc",
+   "q": "Relie chaque verbe à sa traduction.",
+   "g": [
+    [
+     "llamarse",
+     "s'appeler"
+    ],
+    [
+     "tener",
+     "avoir"
+    ],
+    [
+     "vivir",
+     "habiter"
+    ],
+    [
+     "ser",
+     "être"
+    ]
+   ],
+   "e": "Ce sont les quatre verbes du chapitre. Nom, âge, ville, identité."
+  },
+  {
+   "t": "qcm",
+   "q": "SER : comment dit-on « nous sommes » ?",
+   "o": [
+    "somos",
+    "sois",
+    "son",
+    "eres"
+   ],
+   "r": 0,
+   "e": "SER : soy, eres, es, somos, sois, son. Nous sommes se dit somos."
+  },
+  {
+   "t": "qcm",
+   "q": "TENER : comment dit-on « ils ont » ?",
+   "o": [
+    "tienen",
+    "tenemos",
+    "tenéis",
+    "tiene"
+   ],
+   "r": 0,
+   "e": "TENER : tengo, tienes, tiene, tenemos, tenéis, tienen. Ils ont se dit tienen."
+  },
+  {
+   "t": "trou",
+   "q": "Complète la phrase sur Mafalda :",
+   "parts": [
+    "Mafalda ",
+    0,
+    " de Argentina. ",
+    1,
+    " morena."
+   ],
+   "sel": [
+    {
+     "o": [
+      "es",
+      "tiene",
+      "vive"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "Es",
+      "Tiene",
+      "Tengo"
+     ],
+     "r": 0
+    }
+   ],
+   "e": "Pour l'origine et pour un adjectif, on utilise SER : es de Argentina, es morena."
+  },
+  {
+   "t": "qcm",
+   "q": "Comment traduit-on « Elle est brune » ?",
+   "o": [
+    "Es morena.",
+    "Tiene morena.",
+    "Es moreno.",
+    "Vive morena."
+   ],
+   "r": 0,
+   "e": "Un adjectif va avec SER, et il s'accorde au féminin : es morena."
+  },
+  {
+   "t": "qcm",
+   "q": "Comment traduit-on « Elle a les cheveux bouclés » ?",
+   "o": [
+    "Tiene el pelo rizado.",
+    "Es el pelo rizado.",
+    "Tiene la pelo rizada.",
+    "Tengo el pelo rizado."
+   ],
+   "r": 0,
+   "e": "Une partie du corps va avec TENER. El pelo est masculin, donc rizado."
+  },
+  {
+   "t": "vf",
+   "q": "On utilise TENER pour dire « il est beau ».",
+   "r": 1,
+   "e": "Faux. Guapo est un adjectif, donc SER : es guapo."
+  },
+  {
+   "t": "qcm",
+   "q": "Quel est le pluriel de « guapa » ?",
+   "o": [
+    "guapas",
+    "guapes",
+    "guapaes",
+    "guapos"
+   ],
+   "r": 0,
+   "e": "Le mot finit par une voyelle. On ajoute simplement un s : guapas."
+  },
+  {
+   "t": "qcm",
+   "q": "Quel est le pluriel de « español » ?",
+   "o": [
+    "españoles",
+    "españols",
+    "españolas",
+    "españolz"
+   ],
+   "r": 0,
+   "e": "Le mot finit par une consonne. On ajoute -es : españoles."
+  },
+  {
+   "t": "assoc",
+   "q": "Relie chaque groupe à son article défini.",
+   "g": [
+    [
+     "___ chico",
+     "el"
+    ],
+    [
+     "___ chica",
+     "la"
+    ],
+    [
+     "___ ojos",
+     "los"
+    ],
+    [
+     "___ preguntas",
+     "las"
+    ]
+   ],
+   "e": "el pour un masculin singulier, la pour un féminin singulier, los et las au pluriel."
+  },
+  {
+   "t": "trou",
+   "q": "Complète la question sur l'origine :",
+   "parts": [
+    "¿",
+    0,
+    " eres? Soy ",
+    1,
+    " Francia."
+   ],
+   "sel": [
+    {
+     "o": [
+      "De dónde",
+      "Dónde",
+      "Cuándo"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "de",
+      "de la",
+      "en"
+     ],
+     "r": 0
+    }
+   ],
+   "e": "On demande ¿De dónde eres? et on répond Soy de Francia, sans article."
+  },
+  {
+   "t": "qcm",
+   "q": "Sur une fiche d'identité espagnole, « Primer apellido » désigne :",
+   "o": [
+    "le premier nom de famille",
+    "le prénom",
+    "l'âge",
+    "la ville"
+   ],
+   "r": 0,
+   "e": "C'est le premier nom de famille, celui du père. Nombre veut dire prénom : c'est un faux ami."
+  }
+ ]
+}

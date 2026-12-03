@@ -1,0 +1,500 @@
+{
+ "titre": "México : presentar un país",
+ "sous": "Séquence 3 · la carte mentale, ser et estar, les trois groupes",
+ "essentiel": "Un lieu se dit toujours avec <mark>estar</mark>. Ce qu'il <mark>est</mark> se dit avec <mark>ser</mark>.",
+ "retenirTitre": "Ce que je dois retenir",
+ "reperes": [
+  [
+   "La carte mentale",
+   [
+    [
+     "La capital",
+     "es Ciudad de México"
+    ],
+    [
+     "Está en",
+     "América central"
+    ],
+    [
+     "Es un país",
+     "hispanohablante"
+    ],
+    [
+     "La bandera",
+     "es roja, blanca y verde"
+    ],
+    [
+     "Los habitantes",
+     "132 millones"
+    ],
+    [
+     "La comida",
+     "es picante"
+    ],
+    [
+     "Se come",
+     "tacos, burritos, guacamole"
+    ],
+    [
+     "Los monumentos",
+     "las pirámides"
+    ],
+    [
+     "La fiesta",
+     "el Día de los Muertos"
+    ],
+    [
+     "El deporte",
+     "la lucha libre"
+    ],
+    [
+     "La música",
+     "los mariachis"
+    ]
+   ],
+   "Les onze bulles du tableau. C'est ça qui est évalué.",
+   null,
+   "reciter"
+  ],
+  [
+   "SER · ce que c'est",
+   [
+    [
+     "yo",
+     "soy"
+    ],
+    [
+     "tú",
+     "eres"
+    ],
+    [
+     "él, ella, usted",
+     "es"
+    ],
+    [
+     "nosotros",
+     "somos"
+    ],
+    [
+     "vosotros",
+     "sois"
+    ],
+    [
+     "ellos, ellas",
+     "son"
+    ]
+   ],
+   "<b>México es un país grande.</b>",
+   null,
+   "verbe"
+  ],
+  [
+   "ESTAR · où c'est",
+   [
+    [
+     "yo",
+     "estoy"
+    ],
+    [
+     "tú",
+     "estás"
+    ],
+    [
+     "él, ella, usted",
+     "está"
+    ],
+    [
+     "nosotros",
+     "estamos"
+    ],
+    [
+     "vosotros",
+     "estáis"
+    ],
+    [
+     "ellos, ellas",
+     "están"
+    ]
+   ],
+   "<b>México está en América central.</b>",
+   null,
+   "verbe"
+  ],
+  [
+   "VISITAR · groupe -ar",
+   [
+    [
+     "yo",
+     "visito"
+    ],
+    [
+     "tú",
+     "visitas"
+    ],
+    [
+     "él, ella, usted",
+     "visita"
+    ],
+    [
+     "nosotros",
+     "visitamos"
+    ],
+    [
+     "vosotros",
+     "visitáis"
+    ],
+    [
+     "ellos, ellas",
+     "visitan"
+    ]
+   ],
+   "<b>Los turistas visitan las pirámides.</b>",
+   null,
+   "verbe"
+  ],
+  [
+   "COMER · groupe -er",
+   [
+    [
+     "yo",
+     "como"
+    ],
+    [
+     "tú",
+     "comes"
+    ],
+    [
+     "él, ella, usted",
+     "come"
+    ],
+    [
+     "nosotros",
+     "comemos"
+    ],
+    [
+     "vosotros",
+     "coméis"
+    ],
+    [
+     "ellos, ellas",
+     "comen"
+    ]
+   ],
+   "<b>Comen tacos y guacamole.</b>",
+   null,
+   "verbe"
+  ],
+  [
+   "DESCUBRIR · groupe -ir",
+   [
+    [
+     "yo",
+     "descubro"
+    ],
+    [
+     "tú",
+     "descubres"
+    ],
+    [
+     "él, ella, usted",
+     "descubre"
+    ],
+    [
+     "nosotros",
+     "descubrimos"
+    ],
+    [
+     "vosotros",
+     "descubrís"
+    ],
+    [
+     "ellos, ellas",
+     "descubren"
+    ]
+   ],
+   "-er et -ir ne diffèrent qu'à <b>nosotros</b> et <b>vosotros</b>.",
+   null,
+   "verbe"
+  ],
+  [
+   "Les règles de la séquence",
+   [
+    [
+     "ser",
+     "ce que le pays EST"
+    ],
+    [
+     "estar",
+     "où le pays SE TROUVE"
+    ],
+    [
+     "hay",
+     "il y a, jamais de pluriel"
+    ],
+    [
+     "al norte de",
+     "au nord de"
+    ],
+    [
+     "mexicano",
+     "pas de majuscule"
+    ],
+    [
+     "tiene",
+     "il a, il possède"
+    ]
+   ],
+   null,
+   null,
+   "regle"
+  ]
+ ],
+ "vocab": [
+  [
+   "El país",
+   "Le pays",
+   [
+    [
+     "el país",
+     "le pays"
+    ],
+    [
+     "la capital",
+     "la capitale"
+    ],
+    [
+     "la frontera",
+     "la frontière"
+    ],
+    [
+     "la bandera",
+     "le drapeau"
+    ],
+    [
+     "el idioma",
+     "la langue"
+    ],
+    [
+     "la moneda",
+     "la monnaie"
+    ],
+    [
+     "los habitantes",
+     "les habitants"
+    ],
+    [
+     "la población",
+     "la population"
+    ],
+    [
+     "el continente",
+     "le continent"
+    ],
+    [
+     "millones",
+     "millions"
+    ]
+   ]
+  ],
+  [
+   "Situar",
+   "Situer",
+   [
+    [
+     "está",
+     "il, elle est quelque part"
+    ],
+    [
+     "se encuentra",
+     "il, elle se trouve"
+    ],
+    [
+     "el norte",
+     "le nord"
+    ],
+    [
+     "el sur",
+     "le sud"
+    ],
+    [
+     "el este",
+     "l'est"
+    ],
+    [
+     "el oeste",
+     "l'ouest"
+    ],
+    [
+     "al norte de",
+     "au nord de"
+    ],
+    [
+     "limita con",
+     "il a une frontière avec"
+    ],
+    [
+     "cerca de",
+     "près de"
+    ],
+    [
+     "lejos de",
+     "loin de"
+    ]
+   ]
+  ],
+  [
+   "México",
+   "Le Mexique",
+   [
+    [
+     "la pirámide",
+     "la pyramide"
+    ],
+    [
+     "el desierto",
+     "le désert"
+    ],
+    [
+     "la playa",
+     "la plage"
+    ],
+    [
+     "el maíz",
+     "le maïs"
+    ],
+    [
+     "el chile",
+     "le piment"
+    ],
+    [
+     "picante",
+     "épicé"
+    ],
+    [
+     "los mariachis",
+     "les mariachis"
+    ],
+    [
+     "la lucha libre",
+     "le catch mexicain"
+    ],
+    [
+     "el Día de los Muertos",
+     "la fête des Morts"
+    ],
+    [
+     "hispanohablante",
+     "hispanophone"
+    ],
+    [
+     "mexicano, mexicana",
+     "mexicain, mexicaine"
+    ]
+   ]
+  ],
+  [
+   "Los turistas",
+   "Les touristes",
+   [
+    [
+     "el turista",
+     "le touriste"
+    ],
+    [
+     "visitar",
+     "visiter"
+    ],
+    [
+     "comer",
+     "manger"
+    ],
+    [
+     "descubrir",
+     "découvrir"
+    ],
+    [
+     "recibir",
+     "accueillir"
+    ],
+    [
+     "viajar",
+     "voyager"
+    ],
+    [
+     "probar",
+     "goûter"
+    ],
+    [
+     "sacar fotos",
+     "prendre des photos"
+    ],
+    [
+     "hay",
+     "il y a"
+    ],
+    [
+     "también",
+     "aussi"
+    ],
+    [
+     "por ejemplo",
+     "par exemple"
+    ]
+   ]
+  ]
+ ],
+ "pieges": [
+  "Dire « México <b>es</b> en América ». Un lieu prend <b>está</b>.",
+  "Oublier l'accent sur <b>está</b>. Sans accent, ce n'est plus le même mot.",
+  "Écrire « en el norte de ». On dit <b>al norte de</b>.",
+  "Mettre <b>hay</b> au pluriel. Il ne bouge jamais.",
+  "Écrire « los turistas visit<b>en</b> ». La bonne forme est <b>visitan</b>.",
+  "Mettre une majuscule à <b>mexicano</b>. En espagnol, elle ne se met pas.",
+  "Oublier les accents de <b>país</b>, <b>maíz</b> et <b>pirámide</b>.",
+  "Écrire « América del Norte ». La prof a écrit <b>América central</b>."
+ ],
+ "coursTitre": "Si je veux aller plus loin",
+ "cours": [
+  {
+   "titre": "Choisir entre ser et estar",
+   "items": [
+    "<b>Ser</b> dit ce qu'une chose <b>est</b>, de façon durable.",
+    "<b>México es un país grande y colorido.</b>",
+    "Une nationalité prend <b>ser</b> : <b>Es mexicano.</b>",
+    "<b>Estar</b> dit <b>où</b> une chose se trouve.",
+    "<b>México está en América central.</b>",
+    "Un lieu prend toujours estar. Sans exception."
+   ]
+  },
+  {
+   "titre": "Présenter le Mexique à l'écrit",
+   "items": [
+    "Je situe : <b>México está en América central.</b>",
+    "Je donne la capitale : <b>La capital es Ciudad de México.</b>",
+    "Je donne la langue : <b>Es un país hispanohablante.</b>",
+    "Je donne la population : <b>Tiene 132 millones de habitantes.</b>",
+    "Je cite ce qu'il y a : <b>Hay pirámides y comida picante.</b>",
+    "J'ajoute la fête : <b>El Día de los Muertos es muy importante.</b>",
+    "Je relie avec <b>y</b>, <b>también</b>, <b>porque</b>."
+   ]
+  }
+ ],
+ "memos": [
+  [
+   "Un lieu, c'est ESTAR",
+   "<b>ES</b>TAR pour un <b>ES</b>pace. Les deux commencent pareil."
+  ],
+  [
+   "ER et IR sont jumeaux",
+   "Ils ne se séparent qu'à nosotros et vosotros."
+  ],
+  [
+   "Le petit mot al",
+   "Au nord <b>de</b> devient <b>al norte de</b>."
+  ],
+  [
+   "Hay, c'est il y a",
+   "<b>Hay</b> ne change jamais, singulier ou pluriel."
+  ]
+ ]
+}

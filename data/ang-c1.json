@@ -1,0 +1,784 @@
+{
+ "titre": "Se présenter et parler de soi",
+ "sous": "Anglais • 5e • Vocabulaire de début d'année",
+ "reflexeSous": "Avant d'écrire, je repère ce que je dis.",
+ "reflexe": [
+  ["Je donne mon <b>âge</b>", "<b>BE</b> : I am 12 years old"],
+  ["Je dis ma <b>ville</b>", "<b>in</b> : I live in Amiens"],
+  ["Le mot est un <b>loisir</b> : boxe, patinage", "<b>-ing</b> : I like boxing"],
+  ["Le sujet est <b>he</b>, <b>she</b> ou <b>it</b>", "verbe + <b>-s</b> : he likes pizza"],
+  ["J'écris un <b>rang</b> : 1, 2, 3", "l'<b>ordinal</b> : first, second, third"],
+  ["J'écris un <b>jour</b> ou un <b>mois</b>", "<b>majuscule</b> : Monday, November"]
+ ],
+ "essentiel": "Je dis mon <mark>nom</mark>, mon <mark>âge</mark> et ce que j'<mark>aime</mark>. Pour l'âge, j'utilise <mark>I am</mark>, jamais I have.",
+ "vocab": [
+  [
+   "Asking questions",
+   "Poser des questions",
+   [
+    [
+     "what",
+     "quoi, quel"
+    ],
+    [
+     "who",
+     "qui"
+    ],
+    [
+     "where",
+     "où"
+    ],
+    [
+     "when",
+     "quand"
+    ],
+    [
+     "why",
+     "pourquoi"
+    ],
+    [
+     "how",
+     "comment"
+    ],
+    [
+     "What is your name?",
+     "Comment t'appelles-tu ?"
+    ],
+    [
+     "How old are you?",
+     "Quel âge as-tu ?"
+    ],
+    [
+     "Where do you live?",
+     "Où habites-tu ?"
+    ],
+    [
+     "How are you?",
+     "Comment vas-tu ?"
+    ],
+    [
+     "Do you have a pet?",
+     "As-tu un animal ?"
+    ],
+    [
+     "What do you like?",
+     "Qu'aimes-tu ?"
+    ]
+   ]
+  ],
+  [
+   "Talking about me",
+   "Parler de soi",
+   [
+    [
+     "a name",
+     "un nom"
+    ],
+    [
+     "a first name",
+     "un prénom"
+    ],
+    [
+     "age",
+     "l'âge"
+    ],
+    [
+     "a city",
+     "une ville"
+    ],
+    [
+     "a brother",
+     "un frère"
+    ],
+    [
+     "a sister",
+     "une sœur"
+    ],
+    [
+     "siblings",
+     "les frères et sœurs"
+    ],
+    [
+     "twins",
+     "des jumeaux"
+    ],
+    [
+     "a teenager / a teen",
+     "un adolescent"
+    ],
+    [
+     "an aunt",
+     "une tante"
+    ],
+    [
+     "a nerd",
+     "un intello"
+    ],
+    [
+     "middle school",
+     "le collège"
+    ]
+   ]
+  ],
+  [
+   "Likes and dislikes",
+   "Dire ce qu'on aime",
+   [
+    [
+     "to like",
+     "aimer"
+    ],
+    [
+     "to love",
+     "adorer"
+    ],
+    [
+     "to enjoy",
+     "apprécier"
+    ],
+    [
+     "to prefer",
+     "préférer"
+    ],
+    [
+     "to dislike",
+     "ne pas aimer"
+    ],
+    [
+     "to hate",
+     "détester"
+    ],
+    [
+     "to have a passion for",
+     "être passionné par"
+    ],
+    [
+     "to relate to",
+     "s'identifier à"
+    ],
+    [
+     "favourite",
+     "préféré"
+    ]
+   ]
+  ],
+  [
+   "Hobbies and school",
+   "Loisirs et matières",
+   [
+    [
+     "a hobby",
+     "un loisir"
+    ],
+    [
+     "a bike",
+     "un vélo"
+    ],
+    [
+     "boxing",
+     "la boxe"
+    ],
+    [
+     "tennis",
+     "le tennis"
+    ],
+    [
+     "video games",
+     "les jeux vidéo"
+    ],
+    [
+     "ice skating",
+     "le patinage sur glace"
+    ],
+    [
+     "a subject",
+     "une matière"
+    ],
+    [
+     "PE",
+     "l'EPS"
+    ],
+    [
+     "geography",
+     "la géographie"
+    ],
+    [
+     "music",
+     "la musique"
+    ],
+    [
+     "science",
+     "les sciences"
+    ],
+    [
+     "a schedule / a timetable",
+     "un emploi du temps"
+    ],
+    [
+     "school supplies",
+     "les fournitures scolaires"
+    ]
+   ]
+  ],
+  [
+   "Food and drinks",
+   "Aliments et boissons",
+   [
+    [
+     "food",
+     "la nourriture"
+    ],
+    [
+     "a drink",
+     "une boisson"
+    ],
+    [
+     "a burger",
+     "un hamburger"
+    ],
+    [
+     "pizza",
+     "la pizza"
+    ],
+    [
+     "tea",
+     "le thé"
+    ],
+    [
+     "iced tea",
+     "le thé glacé"
+    ],
+    [
+     "chocolate",
+     "le chocolat"
+    ],
+    [
+     "fish",
+     "le poisson"
+    ],
+    [
+     "sparkling water",
+     "l'eau gazeuse"
+    ]
+   ]
+  ],
+  [
+   "Ordinal numbers",
+   "Les nombres ordinaux",
+   [
+    [
+     "first (1st)",
+     "premier"
+    ],
+    [
+     "second (2nd)",
+     "deuxième"
+    ],
+    [
+     "third (3rd)",
+     "troisième"
+    ],
+    [
+     "fourth (4th)",
+     "quatrième"
+    ],
+    [
+     "fifth (5th)",
+     "cinquième"
+    ],
+    [
+     "twelfth (12th)",
+     "douzième"
+    ]
+   ]
+  ]
+ ],
+ "reperesTitre": "Les phrases à savoir par cœur",
+ "reperes": [
+  [
+   "Mon nom",
+   "<b>What is your name?</b> &rarr; <b>My name is Louka.</b>"
+  ],
+  [
+   "Mon âge",
+   "<b>How old are you?</b> &rarr; <b>I am 12 years old.</b>"
+  ],
+  [
+   "Ma ville",
+   "<b>Where do you live?</b> &rarr; <b>I live in Amiens.</b>"
+  ],
+  [
+   "Ma famille",
+   "<b>Do you have brothers or sisters?</b> &rarr; <b>I have one brother.</b>"
+  ],
+  [
+   "Mon animal",
+   "<b>Do you have a pet?</b> &rarr; <b>Yes, I do.</b>"
+  ],
+  [
+   "Mes goûts",
+   "<b>What do you like?</b> &rarr; <b>I like pizza.</b>"
+  ],
+  [
+   "Mon loisir préféré",
+   "<b>My favourite hobby is boxing.</b>"
+  ],
+  [
+   "Ma boisson préférée",
+   "<b>My favourite drink is iced tea.</b>"
+  ],
+  [
+   "Les ordinaux",
+   "1<b>st</b>, 2<b>nd</b>, 3<b>rd</b>, puis <b>-th</b> pour presque tous les autres."
+  ],
+  [
+   "La date",
+   "<b>Monday, 2nd November.</b> Le jour prend une majuscule."
+  ]
+ ],
+ "cours": [
+  {
+   "titre": "Je me présente",
+   "items": [
+    "Quatre questions reviennent toujours.",
+    "<b>What is your name?</b> Comment t'appelles-tu ?",
+    "Je réponds : <b>My name is Louka.</b>",
+    "<b>How old are you?</b> Quel âge as-tu ?",
+    "Je réponds : <b>I am 12 years old.</b>",
+    "L'âge se dit avec <b>BE</b>. Jamais avec HAVE.",
+    "<b>Where do you live?</b> Où habites-tu ?",
+    "Je réponds : <b>I live in Amiens.</b>",
+    "<b>How are you?</b> Comment vas-tu ?",
+    "Je réponds : <b>I am fine, thank you.</b>"
+   ]
+  },
+  {
+   "titre": "Je parle de ma famille",
+   "items": [
+    "<b>Do you have brothers or sisters?</b>",
+    "Je réponds : <b>I have one brother.</b>",
+    "<b>Siblings</b> veut dire les frères et sœurs.",
+    "Un seul mot remplace toute la fratrie.",
+    "<b>Twins</b> veut dire des jumeaux.",
+    "<b>Do you have a pet?</b> As-tu un animal ?",
+    "Réponse courte : <b>Yes, I do.</b> ou <b>No, I don't.</b>",
+    "Puis je complète : <b>I have a dog.</b>",
+    "<b>An aunt</b> est une tante.",
+    "<b>A teenager</b> est un adolescent."
+   ]
+  },
+  {
+   "titre": "Je dis ce que j'aime",
+   "items": [
+    "Six verbes classent mes goûts.",
+    "<b>I love</b> pizza. J'adore.",
+    "<b>I like</b> sparkling water. J'aime.",
+    "<b>I enjoy</b> video games. J'apprécie.",
+    "<b>I prefer</b> tea. Je préfère.",
+    "<b>I dislike</b> fish. Je n'aime pas.",
+    "<b>I hate</b> fish. Je déteste.",
+    "Devant un loisir, le verbe prend <b>-ing</b>.",
+    "Exemple : <b>I like boxing.</b>",
+    "Mon préféré se dit <b>my favourite</b>."
+   ]
+  },
+  {
+   "titre": "Les nombres ordinaux et la date",
+   "items": [
+    "Un ordinal donne un rang, pas une quantité.",
+    "<b>First</b> veut dire premier.",
+    "<b>Second</b> veut dire deuxième.",
+    "<b>Third</b> veut dire troisième.",
+    "Ces trois formes sont irrégulières.",
+    "Ensuite on ajoute <b>-th</b> : four<b>th</b>, six<b>th</b>, seven<b>th</b>.",
+    "Attention à <b>fifth</b> : le <i>v</i> de five devient <i>f</i>.",
+    "<b>Twelfth</b> suit la même règle que fifth.",
+    "En chiffres, je garde les <b>deux dernières lettres</b>.",
+    "1<b>st</b>, 2<b>nd</b>, 3<b>rd</b>, 4<b>th</b>.",
+    "La date s'écrit <b>Monday, 2nd November</b>.",
+    "Les jours et les mois prennent une majuscule."
+   ]
+  }
+ ],
+ "extras": [
+  {
+   "ico": "🔍",
+   "titre": "Me présenter à l'oral en 5 phrases",
+   "sous": "la méthode qui marche à tous les coups",
+   "ton": "vert",
+   "items": [
+    "<b>1.</b> Hello! My name is Louka.",
+    "<b>2.</b> I am 12 years old.",
+    "<b>3.</b> I live in Amiens.",
+    "<b>4.</b> I have one brother and a dog.",
+    "<b>5.</b> I love pizza and I enjoy boxing."
+   ]
+  }
+ ],
+ "memos": [
+  [
+   "BE + âge, toujours",
+   "Mon âge n'est pas une chose que je possède.<br><b>I am 12.</b> Jamais I have 12."
+  ],
+  [
+   "1st, 2nd, 3rd, puis -th partout",
+   "Trois exceptions au départ.<br>Ensuite, -th jusqu'au bout."
+  ],
+  [
+   "FIVE perd son V",
+   "five &rarr; fi<b>f</b>th.<br>twelve &rarr; twel<b>f</b>th."
+  ],
+  [
+   "Siblings, un mot pour deux",
+   "brothers + sisters = <b>siblings</b>.<br>Un seul mot, toute la fratrie."
+  ],
+  [
+   "Le loisir prend -ING",
+   "I like box<b>ing</b>.<br>I enjoy skat<b>ing</b>."
+  ],
+  [
+   "Les majuscules anglaises",
+   "<b>M</b>onday, <b>N</b>ovember, <b>E</b>nglish.<br>Jours, mois et langues : majuscule."
+  ]
+ ],
+ "pieges": [
+  "<b>✗ I have 12 years old.</b> &rarr; <b>✓ I am 12 years old.</b> L'âge se dit avec BE.",
+  "<b>✗ I am 12 years.</b> &rarr; <b>✓ I am 12 years old.</b> Ou simplement I am 12.",
+  "<b>✗ I live at Amiens.</b> &rarr; <b>✓ I live in Amiens.</b> On habite <b>in</b> une ville.",
+  "<b>✗ My name is call Louka.</b> &rarr; <b>✓ My name is Louka.</b> Un seul verbe suffit.",
+  "<b>✗ I like very much pizza.</b> &rarr; <b>✓ I like pizza very much.</b>",
+  "<b>✗ He like pizza.</b> &rarr; <b>✓ He likes pizza.</b> La 3e personne prend un -s.",
+  "<b>✗ monday</b> &rarr; <b>✓ Monday.</b> Les jours prennent une majuscule.",
+  "<b>✗ I am agree.</b> &rarr; <b>✓ I agree.</b> Agree est déjà un verbe.",
+  "<b>✗ I like boxe.</b> &rarr; <b>✓ I like boxing.</b> Le loisir prend -ing."
+ ],
+ "qcm": [
+  {
+   "t": "qcm",
+   "q": "Comment dit-on « J'ai 12 ans » ?",
+   "o": [
+    "I am 12 years old.",
+    "I have 12 years old.",
+    "I have 12 years.",
+    "I am 12 years."
+   ],
+   "r": 0,
+   "e": "L'âge se dit avec BE. On écrit I am 12 years old, ou simplement I am 12."
+  },
+  {
+   "t": "vf",
+   "q": "En anglais, on dit « I have 12 years old » pour donner son âge.",
+   "r": 1,
+   "e": "Faux. On dit I am 12 years old. L'âge va toujours avec BE."
+  },
+  {
+   "t": "trou",
+   "q": "Complète ta présentation :",
+   "parts": [
+    "My name ",
+    0,
+    " Louka. I ",
+    1,
+    " 12 years old."
+   ],
+   "sel": [
+    {
+     "o": [
+      "is",
+      "am",
+      "are"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "am",
+      "have",
+      "is"
+     ],
+     "r": 0
+    }
+   ],
+   "e": "My name is Louka, car name est à la 3e personne. Puis I am, car l'âge va avec BE."
+  },
+  {
+   "t": "qcm",
+   "q": "Quelle question sert à demander l'âge ?",
+   "o": [
+    "How old are you?",
+    "What is your name?",
+    "Where do you live?",
+    "How are you?"
+   ],
+   "r": 0,
+   "e": "How old are you ? demande l'âge. How are you ? demande comment on va."
+  },
+  {
+   "t": "assoc",
+   "q": "Relie chaque question à sa réponse.",
+   "g": [
+    [
+     "What is your name?",
+     "My name is Sacha."
+    ],
+    [
+     "How old are you?",
+     "I am 12 years old."
+    ],
+    [
+     "Where do you live?",
+     "I live in Amiens."
+    ],
+    [
+     "Do you have a pet?",
+     "Yes, I do."
+    ]
+   ],
+   "e": "Chaque question appelle une information précise : le nom, l'âge, la ville, l'animal."
+  },
+  {
+   "t": "qcm",
+   "q": "Que veut dire « siblings » ?",
+   "o": [
+    "les frères et sœurs",
+    "les parents",
+    "les jumeaux",
+    "les cousins"
+   ],
+   "r": 0,
+   "e": "Siblings désigne les frères et sœurs ensemble. Les jumeaux se disent twins."
+  },
+  {
+   "t": "trou",
+   "q": "Complète la réponse :",
+   "parts": [
+    "Do you have a pet? Yes, I ",
+    0,
+    ". I ",
+    1,
+    " a dog."
+   ],
+   "sel": [
+    {
+     "o": [
+      "do",
+      "am",
+      "have"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "have",
+      "has",
+      "am"
+     ],
+     "r": 0
+    }
+   ],
+   "e": "La réponse courte reprend do. Ensuite I have a dog, car I prend have."
+  },
+  {
+   "t": "qcm",
+   "q": "Comment dit-on « J'adore la pizza » ?",
+   "o": [
+    "I love pizza.",
+    "I like pizza.",
+    "I enjoy pizza.",
+    "I prefer pizza."
+   ],
+   "r": 0,
+   "e": "Love est plus fort que like. Love veut dire adorer."
+  },
+  {
+   "t": "assoc",
+   "q": "Relie chaque verbe à sa traduction.",
+   "g": [
+    [
+     "to like",
+     "aimer"
+    ],
+    [
+     "to love",
+     "adorer"
+    ],
+    [
+     "to dislike",
+     "ne pas aimer"
+    ],
+    [
+     "to hate",
+     "détester"
+    ]
+   ],
+   "e": "Du plus positif au plus négatif : love, like, dislike, hate."
+  },
+  {
+   "t": "qcm",
+   "q": "Comment dit-on « Mon loisir préféré est la boxe » ?",
+   "o": [
+    "My favourite hobby is boxing.",
+    "My favourite hobby is boxe.",
+    "My hobby favourite is boxing.",
+    "My favourite hobby are boxing."
+   ],
+   "r": 0,
+   "e": "Favourite se place avant le nom. Et le sport prend -ing : boxing."
+  },
+  {
+   "t": "vf",
+   "q": "En anglais, l'adjectif se place avant le nom.",
+   "r": 0,
+   "e": "Vrai. On dit a red bus, et non a bus red."
+  },
+  {
+   "t": "qcm",
+   "q": "Que veut dire « a subject at school » ?",
+   "o": [
+    "une matière scolaire",
+    "un sujet de rédaction",
+    "un élève",
+    "un emploi du temps"
+   ],
+   "r": 0,
+   "e": "A subject, c'est une matière comme la géographie. L'emploi du temps se dit a timetable."
+  },
+  {
+   "t": "trou",
+   "q": "Complète la phrase sur tes goûts :",
+   "parts": [
+    "My favourite ",
+    0,
+    " is iced tea. I ",
+    1,
+    " sparkling water too."
+   ],
+   "sel": [
+    {
+     "o": [
+      "drink",
+      "food",
+      "hobby"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "like",
+      "likes",
+      "liking"
+     ],
+     "r": 0
+    }
+   ],
+   "e": "Iced tea est une boisson, donc drink. Avec I, le verbe ne prend pas de -s."
+  },
+  {
+   "t": "qcm",
+   "q": "Quel est l'ordinal de 5 ?",
+   "o": [
+    "fifth",
+    "fiveth",
+    "fifteenth",
+    "fived"
+   ],
+   "r": 0,
+   "e": "Five perd son v et devient fifth. La même règle donne twelfth."
+  },
+  {
+   "t": "qcm",
+   "q": "Comment écrit-on « 2e » en chiffres puis en lettres ?",
+   "o": [
+    "2nd, second",
+    "2th, second",
+    "2st, secund",
+    "2nd, two"
+   ],
+   "r": 0,
+   "e": "On garde les deux dernières lettres du mot. Second donne 2nd."
+  },
+  {
+   "t": "assoc",
+   "q": "Relie chaque nombre à son ordinal.",
+   "g": [
+    [
+     "1",
+     "first"
+    ],
+    [
+     "2",
+     "second"
+    ],
+    [
+     "3",
+     "third"
+    ],
+    [
+     "4",
+     "fourth"
+    ]
+   ],
+   "e": "Les trois premiers ordinaux sont irréguliers. Ensuite on ajoute -th."
+  },
+  {
+   "t": "vf",
+   "q": "En anglais, les jours de la semaine prennent une majuscule.",
+   "r": 0,
+   "e": "Vrai. On écrit Monday et November. En français, pas de majuscule."
+  },
+  {
+   "t": "qcm",
+   "q": "Comment dit-on « J'habite à Amiens » ?",
+   "o": [
+    "I live in Amiens.",
+    "I live at Amiens.",
+    "I live on Amiens.",
+    "I living in Amiens."
+   ],
+   "r": 0,
+   "e": "On habite in une ville. At sert pour une adresse précise."
+  },
+  {
+   "t": "qcm",
+   "q": "Que veut dire « a nerd » ?",
+   "o": [
+    "un intello",
+    "un adolescent",
+    "un nerveux",
+    "un camarade"
+   ],
+   "r": 0,
+   "e": "A nerd est un intello, un élève très studieux. Un adolescent se dit a teenager."
+  },
+  {
+   "t": "trou",
+   "q": "Complète la question et la réponse :",
+   "parts": [
+    "",
+    0,
+    " do you live? I live ",
+    1,
+    " Amiens."
+   ],
+   "sel": [
+    {
+     "o": [
+      "Where",
+      "What",
+      "Who"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "in",
+      "at",
+      "on"
+     ],
+     "r": 0
+    }
+   ],
+   "e": "Where demande le lieu. Et on habite in une ville."
+  }
+ ]
+}

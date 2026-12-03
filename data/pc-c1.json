@@ -1,0 +1,534 @@
+{
+ "titre": "Mélanges, miscibilité et tests de reconnaissance",
+ "sous": "Physique-chimie • 5e • Fiches 3 et 4",
+ "reflexeSous": "Ce que tu vois dans l'expérience, et ce que ça prouve.",
+ "reflexe": [
+  ["La poudre blanche devient <b>bleue</b>", "il y a de l'<b>eau</b>"],
+  ["L'eau de chaux se <b>trouble</b>", "c'est du <b>dioxyde de carbone</b>"],
+  ["Je vois <b>deux couches</b> après le repos", "mélange hétérogène, liquides <b>non miscibles</b>"],
+  ["L'énoncé parle de deux <b>liquides</b>", "je dis miscibles, jamais solubles"],
+  ["On me demande la masse de la solution", "j'additionne la masse du soluté et celle du solvant"],
+  ["On me demande de récupérer le sel dissous", "je fais <b>évaporer</b> l'eau, le filtre ne suffit pas"]
+ ],
+ "essentiel": "Un mélange a <mark>une seule phase</mark> ou <mark>plusieurs phases</mark>. Deux liquides qui donnent une seule phase sont <mark>miscibles</mark>. Un solide qui semble disparaître dans l'eau est <mark>dissous</mark>. Deux tests sont à connaître : le <mark>sulfate de cuivre anhydre</mark> pour l'eau, l'<mark>eau de chaux</mark> pour le CO₂.",
+ "lexique": [
+  [
+   "Phase",
+   "Une partie du mélange qu'on distingue à l'œil nu."
+  ],
+  [
+   "Mélange homogène",
+   "Une seule phase. On ne distingue pas les constituants."
+  ],
+  [
+   "Mélange hétérogène",
+   "Au moins deux phases visibles à l'œil nu."
+  ],
+  [
+   "Miscible",
+   "Deux liquides qui forment une seule phase après repos."
+  ],
+  [
+   "Non miscible",
+   "Deux liquides qui forment deux phases après repos."
+  ],
+  [
+   "Soluté",
+   "La substance qui se dissout. Exemple : le sel."
+  ],
+  [
+   "Solvant",
+   "Le liquide qui dissout. Exemple : l'eau."
+  ],
+  [
+   "Solution",
+   "Le mélange obtenu après dissolution. Exemple : l'eau salée."
+  ],
+  [
+   "Dissoudre",
+   "Disperser un solide dans un liquide jusqu'à ne plus le voir. Il est toujours là."
+  ],
+  [
+   "Solubilité",
+   "Masse maximale de soluté dissoute dans 1 L de solvant."
+  ],
+  [
+   "Solution saturée",
+   "Une solution qui ne peut plus dissoudre de soluté."
+  ],
+  [
+   "Décantation",
+   "Laisser reposer un mélange pour séparer ses phases."
+  ],
+  [
+   "Filtration",
+   "Faire passer dans un filtre pour retenir le solide."
+  ],
+  [
+   "Sulfate de cuivre anhydre",
+   "Poudre blanche qui devient bleue avec de l'eau."
+  ],
+  [
+   "Eau de chaux",
+   "Liquide clair qui se trouble avec le dioxyde de carbone."
+  ]
+ ],
+ "reperesTitre": "Les repères et les formules",
+ "reperes": [
+  [
+   "Test de l'eau",
+   "<b>Sulfate de cuivre anhydre.</b> Blanc &rarr; bleu : il y a de l'eau."
+  ],
+  [
+   "Test du gaz",
+   "<b>Eau de chaux.</b> Claire &rarr; trouble : c'est du dioxyde de carbone (CO₂)."
+  ],
+  [
+   "1 phase",
+   "<b>Mélange homogène.</b> Pour deux liquides : ils sont <b>miscibles</b>."
+  ],
+  [
+   "2 phases",
+   "<b>Mélange hétérogène.</b> Pour deux liquides : ils sont <b>non miscibles</b>."
+  ],
+  [
+   "Masse",
+   "<b>m solution = m soluté + m solvant.</b> La masse se conserve."
+  ],
+  [
+   "Volume",
+   "<b>Le volume ne se conserve pas</b> lors d'une dissolution."
+  ],
+  [
+   "Solubilité",
+   "En <b>grammes par litre (g/L)</b>, pour une <b>température donnée</b>."
+  ],
+  [
+   "Masses",
+   "<b>1 kg = 1 000 g.</b> Donc 250 g = 0,250 kg."
+  ],
+  [
+   "Volumes",
+   "<b>1 L = 100 cL = 1 000 mL.</b> Et 1 mL = 1 cm³."
+  ],
+  [
+   "Pourcentage",
+   "<b>10 % de 65 L</b> = 65 × 10 ÷ 100 = 6,5 L."
+  ]
+ ],
+ "cours": [
+  {
+   "titre": "Reconnaître deux substances",
+   "items": [
+    "Deux tests sont à connaître par cœur.",
+    "<b>Test de l'eau :</b> le <b>sulfate de cuivre anhydre</b>. C'est une poudre blanche.",
+    "Sur un <b>liquide</b> : déposer quelques gouttes sur la poudre.",
+    "Sur un <b>solide</b> : déposer un peu de poudre sur le solide.",
+    "Résultat : <b>blanc &rarr; bleu</b>. Il y a de l'eau.",
+    "<b>Test du gaz :</b> l'<b>eau de chaux</b>. C'est un liquide clair.",
+    "On recueille le gaz par <b>déplacement d'eau</b>, dans un tube retourné.",
+    "Résultat : l'eau de chaux <b>se trouble</b>. Le gaz est du <b>dioxyde de carbone (CO₂)</b>."
+   ]
+  },
+  {
+   "titre": "Homogène ou hétérogène ?",
+   "items": [
+    "Une <b>phase</b>, c'est une partie qu'on voit à l'œil nu.",
+    "<b>Une seule phase</b> = mélange <b>homogène</b>. Exemple : eau + vinaigre.",
+    "<b>Deux phases</b> = mélange <b>hétérogène</b>. Exemple : eau + huile.",
+    "Pour deux <b>liquides</b>, on dit <b>miscibles</b> ou <b>non miscibles</b>.",
+    "<b>Miscibles :</b> eau + vinaigre, eau + alcool coloré, eau + sirop.",
+    "<b>Non miscibles :</b> eau + huile, eau + pétrole.",
+    "Le <b>protocole</b> : verser, agiter, laisser reposer, observer.",
+    "On conclut <b>après le repos</b>. Juste après l'agitation, tout semble mélangé."
+   ]
+  },
+  {
+   "titre": "Dissoudre un solide",
+   "items": [
+    "Le <b>soluté</b> est le solide qui disparaît. Exemple : le sel.",
+    "Le <b>solvant</b> est le liquide qui dissout. Exemple : l'eau.",
+    "La <b>solution</b> est le mélange obtenu. Exemple : l'eau salée.",
+    "La <b>solubilité</b> est la masse maximale qu'on peut dissoudre dans 1 L de solvant.",
+    "Elle s'exprime en <b>grammes par litre (g/L)</b>.",
+    "Elle dépend de la <b>température</b>. En général, l'eau chaude dissout mieux.",
+    "Au-delà, le soluté reste au fond. La solution est <b>saturée</b>.",
+    "<b>La masse se conserve :</b> m solution = m soluté + m solvant.",
+    "Exemple : 250 g d'eau + 27 g de sel donnent <b>277 g</b> d'eau salée.",
+    "<b>Le volume, lui, ne se conserve pas.</b> Il n'y a pas de formule à additionner."
+   ]
+  },
+  {
+   "titre": "Séparer et calculer",
+   "items": [
+    "<b>Décantation :</b> laisser reposer. L'huile monte, l'eau reste en bas.",
+    "<b>Filtration :</b> le filtre retient le sable. Le mélange devient limpide.",
+    "Le sel <b>dissous traverse le filtre</b>. Il reste dans l'eau salée.",
+    "Pour récupérer le sel, il faut faire <b>évaporer</b> l'eau.",
+    "<b>Masses :</b> 1 kg = 1 000 g. Donc 250 g = 0,250 kg.",
+    "<b>Volumes :</b> si 1 kg occupe 2 L, alors 250 g occupent 0,5 L.",
+    "<b>Pourcentage :</b> 10 % de 65 L = 65 × 10 ÷ 100 = 6,5 L, soit 650 cL."
+   ]
+  }
+ ],
+ "extras": [
+  {
+   "ico": "🔍",
+   "titre": "Rédiger une réponse d'expérience",
+   "sous": "ce que le prof attend",
+   "ton": "vert",
+   "items": [
+    "<b>1. J'observe.</b> Je décris ce qui change : couleur, couches, trouble, dépôt.",
+    "<b>2. Je cite</b> mon observation dans ma réponse.",
+    "<b>3. Je conclus</b> avec le mot juste du cours.",
+    "Exemple : « L'eau de chaux se trouble. Ce gaz est donc du dioxyde de carbone. »",
+    "La démarche complète : <b>hypothèse, expérience, observation, conclusion</b>."
+   ]
+  }
+ ],
+ "memos": [
+  [
+   "1 phase, 1 mot",
+   "<b>1 phase</b> = homogène = miscibles. <b>2 phases</b> = hétérogène = non miscibles."
+  ],
+  [
+   "MIscible = MIxer",
+   "<b>Miscible</b> ne concerne que deux <b>liquides</b>. Pense à « mixer deux liquides »."
+  ],
+  [
+   "Bleu comme l'eau",
+   "Le sulfate de cuivre devient <b>bleu</b> comme l'<b>eau</b> d'une piscine."
+  ],
+  [
+   "Trouble comme le lait",
+   "L'eau de chaux devient <b>trouble</b> comme du lait. C'est le <b>CO₂</b>."
+  ],
+  [
+   "Les 3 S",
+   "<b>S</b>oluté = le sel.<br><b>S</b>olvant = le liquide.<br><b>S</b>olution = le résultat."
+  ],
+  [
+   "Rien ne se perd",
+   "La <b>masse</b> se conserve.<br>Le <b>volume</b>, non."
+  ]
+ ],
+ "pieges": [
+  "<b>Miscible</b> ne vaut que pour deux <b>liquides</b>. Pour un solide, on dit <b>soluble</b>.",
+  "Le sel <b>ne fond pas</b> dans l'eau. Il <b>se dissout</b>.",
+  "Un mélange homogène n'est pas de l'eau pure. L'eau salée est un <b>mélange</b>.",
+  "On conclut <b>après repos</b>. Juste après l'agitation, on ne conclut rien.",
+  "<b>250 g = 0,250 kg</b>, et non 2,5 kg. On divise par 1 000.",
+  "La <b>filtration ne retient pas</b> le sel dissous.",
+  "<b>Solubilité</b> est le nom de la grandeur. <b>Saturée</b> est l'état de la solution."
+ ],
+ "qcm": [
+  {
+   "t": "qcm",
+   "q": "Quelle poudre blanche permet de détecter la présence d'eau ?",
+   "o": [
+    "Le sulfate de cuivre anhydre",
+    "L'eau de chaux",
+    "Le sel fin",
+    "Le sulfate de cuivre bleu"
+   ],
+   "r": 0,
+   "e": "Le sulfate de cuivre anhydre. « Anhydre » veut dire « sans eau », et la poudre est blanche au départ."
+  },
+  {
+   "t": "qcm",
+   "q": "De quelle couleur devient le sulfate de cuivre anhydre en présence d'eau ?",
+   "o": [
+    "Vert",
+    "Bleu",
+    "Rouge",
+    "Il reste blanc"
+   ],
+   "r": 1,
+   "e": "Blanc puis bleu. Retiens : bleu comme l'eau d'une piscine."
+  },
+  {
+   "t": "vf",
+   "q": "L'eau de chaux devient bleue en présence de dioxyde de carbone.",
+   "r": 1,
+   "e": "Faux. L'eau de chaux se trouble, elle devient blanchâtre comme du lait. Le bleu, c'est le test de l'eau."
+  },
+  {
+   "t": "trou",
+   "q": "Complète le test du gaz des boissons pétillantes :",
+   "parts": [
+    "Le gaz libéré est le ",
+    0,
+    ". On le recueille par ",
+    1,
+    " d'eau, puis on le met en contact avec l'eau de chaux."
+   ],
+   "sel": [
+    {
+     "o": [
+      "dioxyde de carbone",
+      "dioxygène",
+      "sulfate de cuivre"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "déplacement",
+      "filtration",
+      "décantation"
+     ],
+     "r": 0
+    }
+   ],
+   "e": "On recueille le gaz par déplacement d'eau : le gaz monte dans le tube retourné et chasse l'eau."
+  },
+  {
+   "t": "qcm",
+   "q": "Un mélange dans lequel on distingue au moins deux constituants à l'œil nu est appelé :",
+   "o": [
+    "homogène",
+    "hétérogène",
+    "miscible",
+    "saturé"
+   ],
+   "r": 1,
+   "e": "Hétérogène. On voit au moins deux phases."
+  },
+  {
+   "t": "trou",
+   "q": "Complète le type de chaque mélange.",
+   "parts": [
+    "Eau + vinaigre : ",
+    0,
+    " · Eau + huile : ",
+    1,
+    " · Eau + alcool coloré : ",
+    2,
+    " · Eau + sable : ",
+    3
+   ],
+   "sel": [
+    {
+     "o": [
+      "homogène",
+      "hétérogène",
+      "saturé"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "homogène",
+      "hétérogène",
+      "saturé"
+     ],
+     "r": 1
+    },
+    {
+     "o": [
+      "homogène",
+      "hétérogène",
+      "saturé"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "homogène",
+      "hétérogène",
+      "saturé"
+     ],
+     "r": 1
+    }
+   ],
+   "e": "Une seule phase = homogène. Deux phases visibles = hétérogène."
+  },
+  {
+   "t": "qcm",
+   "q": "Combien de phases observe-t-on dans un mélange eau + huile après repos ?",
+   "o": [
+    "Une seule",
+    "Deux",
+    "Trois",
+    "Aucune"
+   ],
+   "r": 1,
+   "e": "Deux phases : l'huile flotte au-dessus de l'eau. Le mélange est hétérogène, les liquides sont non miscibles."
+  },
+  {
+   "t": "vf",
+   "q": "L'eau et le vinaigre sont miscibles.",
+   "r": 0,
+   "e": "Vrai. Après agitation et repos, on n'observe qu'une seule phase."
+  },
+  {
+   "t": "qcm",
+   "q": "Le mot « miscible » s'emploie pour :",
+   "o": [
+    "un solide et un liquide",
+    "deux liquides",
+    "deux solides",
+    "un gaz et un solide"
+   ],
+   "r": 1,
+   "e": "Miscible ne concerne que deux liquides. Pour un solide dans un liquide, on dit soluble."
+  },
+  {
+   "t": "trou",
+   "q": "Complète le protocole de la miscibilité :",
+   "parts": [
+    "Verser les deux liquides, ",
+    0,
+    ", laisser ",
+    1,
+    ", puis observer le nombre de phases."
+   ],
+   "sel": [
+    {
+     "o": [
+      "agiter",
+      "chauffer",
+      "filtrer"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "reposer",
+      "bouillir",
+      "sécher"
+     ],
+     "r": 0
+    }
+   ],
+   "e": "Verser, agiter, laisser reposer, observer. On ne conclut qu'après le repos."
+  },
+  {
+   "t": "qcm",
+   "q": "On dissout du sel dans l'eau. Comment appelle-t-on le sel ?",
+   "o": [
+    "Le solvant",
+    "Le soluté",
+    "La solution",
+    "Le filtrat"
+   ],
+   "r": 1,
+   "e": "Le sel est le soluté : c'est la substance qui se dissout."
+  },
+  {
+   "t": "assoc",
+   "q": "Relie chaque mot à ce qu'il désigne dans l'eau salée.",
+   "g": [
+    [
+     "Le sel",
+     "Le soluté"
+    ],
+    [
+     "L'eau",
+     "Le solvant"
+    ],
+    [
+     "L'eau salée",
+     "La solution"
+    ]
+   ],
+   "e": "Les 3 S : Soluté = le sel, Solvant = le liquide, Solution = le résultat."
+  },
+  {
+   "t": "qcm",
+   "q": "En quelle unité exprime-t-on la solubilité ?",
+   "o": [
+    "En grammes par litre (g/L)",
+    "En litres (L)",
+    "En kilogrammes (kg)",
+    "En degrés (°C)"
+   ],
+   "r": 0,
+   "e": "En g/L : c'est la masse maximale de soluté dissoute dans 1 L."
+  },
+  {
+   "t": "vf",
+   "q": "Quand le soluté ne se dissout plus et reste au fond, la solution est saturée.",
+   "r": 0,
+   "e": "Vrai. La solubilité est atteinte : la solution ne peut plus rien dissoudre."
+  },
+  {
+   "t": "trou",
+   "q": "Complète la conservation de la masse :",
+   "parts": [
+    "Je dissous 20 g de sel dans 200 g d'eau. La solution pèse ",
+    0,
+    " g, car la masse se ",
+    1,
+    "."
+   ],
+   "sel": [
+    {
+     "o": [
+      "220",
+      "180",
+      "200"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "conserve",
+      "perd",
+      "double"
+     ],
+     "r": 0
+    }
+   ],
+   "e": "m solution = m soluté + m solvant, soit 20 + 200 = 220 g. La masse se conserve toujours."
+  },
+  {
+   "t": "vf",
+   "q": "Lors d'une dissolution, le volume se conserve comme la masse.",
+   "r": 1,
+   "e": "Faux. La masse se conserve, mais pas le volume. On ne peut pas additionner les volumes."
+  },
+  {
+   "t": "qcm",
+   "q": "Convertis 250 g en kilogrammes.",
+   "o": [
+    "2,5 kg",
+    "0,250 kg",
+    "25 kg",
+    "0,025 kg"
+   ],
+   "r": 1,
+   "e": "1 kg = 1 000 g. On divise par 1 000 : 250 ÷ 1 000 = 0,250 kg."
+  },
+  {
+   "t": "qcm",
+   "q": "1 kg de farine occupe 2 L. Quel volume occupent 250 g de farine ?",
+   "o": [
+    "0,5 L",
+    "2 L",
+    "4,5 L",
+    "0,25 L"
+   ],
+   "r": 0,
+   "e": "250 g, c'est 4 fois moins que 1 kg. Donc 2 ÷ 4 = 0,5 L."
+  },
+  {
+   "t": "qcm",
+   "q": "Combien font 10 % de 65 L ?",
+   "o": [
+    "650 L",
+    "6,5 L",
+    "0,65 L",
+    "10 L"
+   ],
+   "r": 1,
+   "e": "65 × 10 ÷ 100 = 6,5 L, soit 650 cL."
+  },
+  {
+   "t": "vf",
+   "q": "La filtration permet de récupérer le sel dissous dans l'eau salée.",
+   "r": 1,
+   "e": "Faux. Le sel dissous traverse le filtre. Pour le récupérer, il faut faire évaporer l'eau."
+  }
+ ]
+}

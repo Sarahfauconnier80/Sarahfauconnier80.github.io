@@ -1,0 +1,542 @@
+{
+ "titre": "La symétrie centrale",
+ "sous": "Maths • 5e • Géométrie",
+ "reflexeSous": "Ce que l'énoncé demande, et le geste de géométrie qui suit.",
+ "reflexe": [
+  ["On me demande de vérifier que A' est le symétrique de A", "je vérifie l'alignement A, O, A' et <b>OA = OA'</b>"],
+  ["Je dois construire le symétrique d'une figure", "je construis chaque <b>sommet</b>, puis je relie dans le même ordre"],
+  ["Je travaille sur un <b>quadrillage</b>", "je compte les carreaux de A à O, puis je recommence"],
+  ["On me demande si la figure a un <b>centre</b>", "je fais tourner la feuille d'un <b>demi-tour</b>"],
+  ["L'énoncé parle d'une <b>demi-droite</b>", "parallèle, mais de <b>sens contraire</b>"],
+  ["On me demande une longueur ou un angle après symétrie", "rien ne change, je recopie la valeur"]
+ ],
+ "essentiel": "La symétrie centrale, c'est un <mark>demi-tour autour d'un point O</mark> : le symétrique de A est le point A' tel que <mark>O soit le milieu de [AA']</mark>, et la figure obtenue est exactement la même, tournée d'un demi-tour.",
+ "lexique": [
+  [
+   "Symétrie centrale",
+   "La transformation qui fait faire un demi-tour à une figure autour d'un point."
+  ],
+  [
+   "Centre de symétrie",
+   "Le point autour duquel la figure fait un demi-tour sans bouger."
+  ],
+  [
+   "Symétrique",
+   "Le point ou la figure obtenus après la transformation. On les note souvent A'."
+  ],
+  [
+   "Milieu",
+   "Le point qui coupe un segment en deux parties de même longueur."
+  ],
+  [
+   "Alignés",
+   "Se dit de points situés sur une même droite."
+  ],
+  [
+   "Demi-tour",
+   "Une rotation de 180 degrés. La figure se retrouve tête-bêche."
+  ],
+  [
+   "Superposable",
+   "Deux figures qui se recouvrent exactement, posées l'une sur l'autre."
+  ],
+  [
+   "Conserver",
+   "Garder sans changement. La symétrie conserve les longueurs, les angles et les aires."
+  ],
+  [
+   "Parallèles",
+   "Deux droites qui gardent le même écart. Elles ne se croisent pas."
+  ],
+  [
+   "Axe de symétrie",
+   "La droite le long de laquelle on peut plier la figure."
+  ],
+  [
+   "Symétrie axiale",
+   "La symétrie par rapport à une droite, comme dans un miroir. Celle vue en 6e."
+  ]
+ ],
+ "reperesTitre": "Les propriétés à connaître",
+ "reperes": [
+  [
+   "La règle de base",
+   "A' est le symétrique de A par rapport à O <b>si et seulement si O est le milieu de [AA']</b>. Donc A, O et A' sont <b>alignés</b>, et <b>OA = OA'</b>."
+  ],
+  [
+   "Un point",
+   "devient un point. Et le symétrique de <b>O</b> est <b>O lui-même</b>."
+  ],
+  [
+   "Un segment",
+   "devient un segment de <b>même longueur</b>."
+  ],
+  [
+   "Une droite",
+   "devient une droite <b>parallèle</b> à la première.",
+   "Si la droite passe par O, son symétrique est elle-même."
+  ],
+  [
+   "Une demi-droite",
+   "devient une demi-droite <b>parallèle</b>, mais de <b>sens contraire</b>."
+  ],
+  [
+   "Un angle",
+   "devient un angle de <b>même mesure</b>."
+  ],
+  [
+   "Un cercle",
+   "devient un cercle de <b>même rayon</b>. Son centre est le symétrique du centre."
+  ],
+  [
+   "Une figure",
+   "devient une figure <b>superposable</b> : même aire, même périmètre, mêmes angles."
+  ],
+  [
+   "Centre, axe, ou les deux ?",
+   [
+    [
+     "Parallélogramme",
+     "un centre, aucun axe"
+    ],
+    [
+     "Triangle isocèle",
+     "un axe, aucun centre"
+    ],
+    [
+     "Rectangle",
+     "un centre et deux axes"
+    ],
+    [
+     "Losange",
+     "un centre et deux axes"
+    ],
+    [
+     "Carré",
+     "un centre et quatre axes"
+    ],
+    [
+     "Cercle",
+     "un centre et une infinité d'axes"
+    ],
+    [
+     "Segment",
+     "un centre : son milieu"
+    ]
+   ],
+   "Le parallélogramme est l'exemple à citer : un centre, pas d'axe."
+  ]
+ ],
+ "extras": [
+  {
+   "ico": "&#128208;",
+   "titre": "Axes et centre : le tableau à retenir",
+   "sous": "Figure par figure",
+   "ton": "orange",
+   "items": [
+    "<b>Carré</b> : 4 axes, et <b>un centre</b>.",
+    "<b>Rectangle</b> : 2 axes, et <b>un centre</b>.",
+    "<b>Losange</b> : 2 axes, et <b>un centre</b>.",
+    "<b>Parallélogramme</b> : <b>0 axe</b>, mais <b>un centre</b>, au croisement des diagonales.",
+    "<b>Cercle</b> : une infinité d'axes, et <b>un centre</b>.",
+    "<b>Segment</b> : <b>1 axe</b>, sa médiatrice, et <b>1 centre</b>, son milieu.",
+    "<b>Triangle équilatéral</b> : 3 axes, mais <b>aucun centre</b>.",
+    "<b>Triangle isocèle</b> : 1 axe, mais <b>aucun centre</b>."
+   ]
+  },
+  {
+   "ico": "&#128269;",
+   "titre": "La méthode sur un exercice",
+   "sous": "Les trois réflexes",
+   "ton": "vert",
+   "items": [
+    "<b>Vérifier que A' est bien le symétrique de A :</b> est-ce que A, O et A' sont <b>alignés</b> ? Et est-ce que <b>OA = OA'</b> ? Si une seule réponse est non, c'est faux.",
+    "<b>Trouver si une figure a un centre de symétrie :</b> je pose le doigt sur le point que je soupçonne et je fais tourner la feuille d'un <b>demi-tour</b>. Si la figure retombe exactement pareil, c'est bon.",
+    "<b>Rédiger :</b> j'utilise les mots du cours. « Le symétrique du segment [AB] par rapport au point O est le segment [A'B'] <b>de même longueur</b>. »"
+   ]
+  }
+ ],
+ "cours": [
+  {
+   "titre": "Le symétrique d'un point",
+   "items": [
+    "Le <b>symétrique de A par rapport à O</b> est le point <b>A'</b>.",
+    "La règle : <b>O est le milieu du segment [AA']</b>.",
+    "Cela veut dire deux choses en même temps.",
+    "Un : A, O et A' sont <b>alignés</b>. Deux : <b>OA = OA'</b>.",
+    "A' est l'image de A par un <b>demi-tour</b> autour de O.",
+    "Un demi-tour, c'est une rotation de <b>180°</b>.",
+    "Cas particulier : le symétrique de <b>O</b> par rapport à <b>O</b>, c'est <b>O</b>."
+   ]
+  },
+  {
+   "titre": "Construire un symétrique",
+   "items": [
+    "<b>Au compas</b> : je trace la demi-droite [AO), bien au-delà de O.",
+    "Je pique le compas en O, j'écarte jusqu'à A.",
+    "Je reporte cette longueur de l'autre côté de O.",
+    "<b>À la règle graduée</b> : je mesure AO.",
+    "Je reporte la même longueur de l'autre côté, sur la même droite.",
+    "<b>Sur un quadrillage</b> : je compte les carreaux de A jusqu'à O.",
+    "Puis je refais le même déplacement en continuant après O.",
+    "<b>Pour une figure</b> : je construis le symétrique de chaque <b>sommet</b>.",
+    "Puis je relie les points dans le même ordre."
+   ]
+  },
+  {
+   "titre": "Ce que la symétrie conserve",
+   "items": [
+    "La figure symétrique est <b>superposable</b> à la figure de départ. Rien ne change, sauf la position.",
+    "Les <b>longueurs</b> : un segment garde sa longueur, le périmètre ne bouge pas.",
+    "Les <b>angles</b> : un angle garde sa mesure. Et l'<b>aire</b> : la figure a la même surface.",
+    "L'<b>alignement</b> : des points alignés restent alignés.",
+    "Les <b>milieux</b> : le milieu d'un segment devient le milieu du segment symétrique.",
+    "Le <b>parallélisme</b> et la <b>perpendicularité</b> sont gardés eux aussi."
+   ]
+  },
+  {
+   "titre": "Centre de symétrie et axe de symétrie",
+   "items": [
+    "<b>Centre de symétrie.</b> C'est un point O.",
+    "La figure est <b>sa propre symétrique</b> par rapport à O.",
+    "Autrement dit : je fais un demi-tour, la figure ne bouge pas.",
+    "<b>Axe de symétrie.</b> C'est une <b>droite</b>.",
+    "Je plie la figure le long de cette droite. Les deux moitiés se superposent.",
+    "Les deux sont <b>indépendants</b>. Le tableau des repères donne les cas.",
+    "<b>Réciproque :</b> O milieu de [AA'] et de [BB'] ?",
+    "Alors ABA'B' est un <b>parallélogramme</b>."
+   ]
+  }
+ ],
+ "memos": [
+  [
+   "Axe ou centre ?",
+   "<b>A</b>xe = une dro<b>i</b>te. <b>C</b>entre = un point."
+  ],
+  [
+   "La phrase qui contient tout",
+   "<b>O est le milieu de [AA']</b>. Tout est dans cette phrase."
+  ],
+  [
+   "La droite reste parallèle",
+   "Un demi-tour ne penche rien. La droite symétrique reste <b>parallèle</b>."
+  ],
+  [
+   "La demi-droite fait demi-tour",
+   "Une demi-droite devient une demi-droite. Mais elle part dans l'autre sens."
+  ],
+  [
+   "Le parallélogramme, l'exception à citer",
+   "À sortir si on demande si un centre oblige à avoir un axe."
+  ]
+ ],
+ "pieges": [
+  "Le point O doit être <b>sur la droite</b> (AA'). Sinon la construction est fausse.",
+  "Symétrie <b>axiale</b> : par rapport à une <b>droite</b>. Symétrie <b>centrale</b> : par rapport à un <b>point</b>.",
+  "Le symétrique d'une <b>demi-droite</b> est de <b>sens contraire</b>. C'est la seule propriété où le mot « contraire » apparaît.",
+  "Le symétrique de <b>O</b> est <b>O</b>. Ce n'est pas un piège d'énoncé, c'est vraiment la réponse.",
+  "Pour un cercle, le <b>rayon ne change pas</b>, mais le <b>centre se déplace</b>.",
+  "Un centre n'oblige pas à avoir un axe. Et le contraire non plus.",
+  "Sur un quadrillage, je compte les carreaux <b>deux fois</b>. De A à O, puis de O à A'."
+ ],
+ "qcm": [
+  {
+   "t": "qcm",
+   "q": "Le symétrique du point A par rapport au point O est le point A' tel que...",
+   "o": [
+    "O soit le milieu de [AA']",
+    "A soit le milieu de [OA']",
+    "A' soit le milieu de [AO]",
+    "les trois points forment un triangle"
+   ],
+   "r": 0,
+   "e": "C'est la définition du chapitre : O est le milieu de [AA']. Donc A, O et A' sont alignés et OA = OA'."
+  },
+  {
+   "t": "vf",
+   "q": "Dans une symétrie centrale, les points A, O et A' sont alignés.",
+   "r": 0,
+   "e": "Vrai. Si O est le milieu de [AA'], c'est que les trois points sont sur la même droite."
+  },
+  {
+   "t": "qcm",
+   "q": "À quoi correspond une symétrie centrale ?",
+   "o": [
+    "À un pliage le long d'une droite",
+    "À un demi-tour de 180 degrés autour d'un point",
+    "À un quart de tour",
+    "À un agrandissement de la figure"
+   ],
+   "r": 1,
+   "e": "Un demi-tour autour du centre O, soit une rotation de 180 degrés. Le pliage, lui, c'est la symétrie axiale."
+  },
+  {
+   "t": "assoc",
+   "q": "Relie chaque symétrie à ce qui la caractérise.",
+   "g": [
+    [
+     "Symétrie axiale",
+     "On plie le long d'une droite"
+    ],
+    [
+     "Symétrie centrale",
+     "On fait un demi-tour autour d'un point"
+    ],
+    [
+     "Axe de symétrie",
+     "C'est une droite"
+    ],
+    [
+     "Centre de symétrie",
+     "C'est un point"
+    ]
+   ],
+   "e": "Mémo : axe = une droite, je plie. Centre = un point, je tourne."
+  },
+  {
+   "t": "qcm",
+   "q": "Le symétrique d'un segment est...",
+   "o": [
+    "Un segment de même longueur",
+    "Un segment deux fois plus long",
+    "Une droite",
+    "Un point"
+   ],
+   "r": 0,
+   "e": "La symétrie conserve les longueurs. Le segment garde exactement la même longueur."
+  },
+  {
+   "t": "vf",
+   "q": "Le symétrique d'une droite (d) est une droite parallèle à (d).",
+   "r": 0,
+   "e": "Vrai. Un demi-tour ne change pas la direction, donc la droite obtenue est parallèle à la première."
+  },
+  {
+   "t": "qcm",
+   "q": "Le symétrique d'une demi-droite est une demi-droite...",
+   "o": [
+    "De même sens",
+    "De sens contraire",
+    "Perpendiculaire",
+    "Deux fois plus longue"
+   ],
+   "r": 1,
+   "e": "Elle est parallèle, mais de sens contraire. C'est la seule propriété du chapitre où le mot contraire apparaît."
+  },
+  {
+   "t": "trou",
+   "q": "Complète la propriété du cercle.",
+   "parts": [
+    "Le symétrique d'un cercle est un ",
+    0,
+    " de même ",
+    1,
+    "."
+   ],
+   "sel": [
+    {
+     "o": [
+      "cercle",
+      "carré",
+      "disque",
+      "point"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "centre",
+      "rayon",
+      "position"
+     ],
+     "r": 1
+    }
+   ],
+   "e": "Le rayon ne change pas. En revanche, le centre se déplace : c'est le symétrique de l'ancien centre."
+  },
+  {
+   "t": "qcm",
+   "q": "Quel est le symétrique du point O par rapport à O lui-même ?",
+   "o": [
+    "Un point à l'infini",
+    "Le point O lui-même",
+    "Le milieu du segment",
+    "Il n'existe pas"
+   ],
+   "r": 1,
+   "e": "O est son propre symétrique. C'est le seul point qui ne bouge pas dans un demi-tour autour de O."
+  },
+  {
+   "t": "vf",
+   "q": "La symétrie centrale conserve les longueurs, les angles et les aires.",
+   "r": 0,
+   "e": "Vrai. La figure obtenue est superposable à celle de départ : seule sa position change."
+  },
+  {
+   "t": "assoc",
+   "q": "Relie chaque élément à ce que devient son symétrique.",
+   "g": [
+    [
+     "Un segment",
+     "Un segment de même longueur"
+    ],
+    [
+     "Une droite",
+     "Une droite parallèle"
+    ],
+    [
+     "Un angle",
+     "Un angle de même mesure"
+    ],
+    [
+     "Un cercle",
+     "Un cercle de même rayon"
+    ]
+   ],
+   "e": "Tout est conservé : les longueurs, les mesures d'angle, les rayons. Seule la position change."
+  },
+  {
+   "t": "qcm",
+   "q": "Qu'est-ce qu'un centre de symétrie d'une figure ?",
+   "o": [
+    "Le point qui se trouve au milieu de la figure",
+    "Le point O tel que la figure soit sa propre symétrique par rapport à O",
+    "Le centre du cercle qui entoure la figure",
+    "Le croisement de ses axes de symétrie"
+   ],
+   "r": 1,
+   "e": "Si on fait tourner la figure d'un demi-tour autour de O et qu'elle retombe exactement pareil, alors O est son centre de symétrie."
+  },
+  {
+   "t": "qcm",
+   "q": "Laquelle de ces figures n'a pas de centre de symétrie ?",
+   "o": [
+    "Le rectangle",
+    "Le parallélogramme",
+    "Le triangle équilatéral",
+    "Le cercle"
+   ],
+   "r": 2,
+   "e": "Le triangle équilatéral a 3 axes de symétrie, mais aucun centre : un demi-tour le met la pointe en bas."
+  },
+  {
+   "t": "vf",
+   "q": "Le parallélogramme a un centre de symétrie, mais aucun axe de symétrie.",
+   "r": 0,
+   "e": "Vrai. C'est l'exemple à retenir : 0 axe, 1 centre, qui est le point de croisement des diagonales."
+  },
+  {
+   "t": "trou",
+   "q": "Complète les deux centres de symétrie à connaître.",
+   "parts": [
+    "Le centre de symétrie d'un parallélogramme est le point de croisement de ses ",
+    0,
+    ". Celui d'un segment est son ",
+    1,
+    "."
+   ],
+   "sel": [
+    {
+     "o": [
+      "diagonales",
+      "côtés",
+      "hauteurs"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "extrémité",
+      "milieu",
+      "sommet"
+     ],
+     "r": 1
+    }
+   ],
+   "e": "Les diagonales d'un parallélogramme se coupent en leur milieu : ce point est son centre de symétrie."
+  },
+  {
+   "t": "qcm",
+   "q": "Combien le carré a-t-il d'axes de symétrie ?",
+   "o": [
+    "1",
+    "2",
+    "4",
+    "Aucun"
+   ],
+   "r": 2,
+   "e": "Quatre : les deux diagonales et les deux médiatrices des côtés. Il a aussi un centre de symétrie."
+  },
+  {
+   "t": "trou",
+   "q": "Complète la construction au compas.",
+   "parts": [
+    "Je trace la demi-droite [AO), je pique le compas en ",
+    0,
+    " et je reporte la longueur ",
+    1,
+    " de l'autre côté."
+   ],
+   "sel": [
+    {
+     "o": [
+      "A",
+      "O",
+      "A'"
+     ],
+     "r": 1
+    },
+    {
+     "o": [
+      "AA'",
+      "OA",
+      "OO"
+     ],
+     "r": 1
+    }
+   ],
+   "e": "On pique en O, le centre, et on reporte OA de l'autre côté. C'est ce qui garantit que OA = OA'."
+  },
+  {
+   "t": "assoc",
+   "q": "Relie chaque figure à son nombre d'axes de symétrie.",
+   "g": [
+    [
+     "Le carré",
+     "4 axes"
+    ],
+    [
+     "Le rectangle",
+     "2 axes"
+    ],
+    [
+     "Le triangle équilatéral",
+     "3 axes"
+    ],
+    [
+     "Le parallélogramme",
+     "0 axe"
+    ]
+   ],
+   "e": "Attention : le parallélogramme n'a aucun axe, alors qu'il a bien un centre de symétrie."
+  },
+  {
+   "t": "vf",
+   "q": "Si une figure a un centre de symétrie, alors elle a forcément un axe de symétrie.",
+   "r": 1,
+   "e": "Faux. Le parallélogramme a un centre et aucun axe. Les deux notions sont indépendantes."
+  },
+  {
+   "t": "qcm",
+   "q": "Sur un quadrillage, comment trouver le symétrique de A par rapport à O ?",
+   "o": [
+    "Je compte les carreaux de A à O, puis je refais le même déplacement après O",
+    "Je compte les carreaux et je reporte du même côté que A",
+    "Je plie la feuille sur O",
+    "Je mesure l'angle en O"
+   ],
+   "r": 0,
+   "e": "Le déplacement se fait deux fois de suite : de A jusqu'à O, puis de O jusqu'à A'. C'est ce qui place O au milieu."
+  }
+ ]
+}
