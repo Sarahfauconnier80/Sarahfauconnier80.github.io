@@ -1,0 +1,3215 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Mes révisions">
+<meta name="theme-color" content="#FBF3E4">
+<link rel="apple-touch-icon" href="icone.png">
+<link rel="icon" href="icone.png">
+<link rel="manifest" href="app.webmanifest">
+<title>Mon classeur de révisions</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--fond:#FBF3E4;--carte:#FFFCF6;--encre:#33302B;--encre2:#6B655C;
+--bleu:#2F6FB5;--bleuf:#E3EFFB;--orange:#C8721A;--orangef:#FCEEDC;
+--vert:#2E7D52;--vertf:#E2F3E9;--violet:#7A4BA8;--violetf:#F0E7F9;--vif:#7C5CBF;--viff:#F0EAFB;
+--corail:#C0392B;--corailf:#FBE6E3;--trait:#E6DCC8;--ech:1;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fond);color:var(--encre);
+font-family:'Lexend',Verdana,Tahoma,sans-serif;
+font-size:calc(18px * var(--ech));line-height:1.75;letter-spacing:.012em;text-align:left}
+.wrap{max-width:860px;margin:0 auto;padding:10px 15px calc(68px + 36px * var(--ech));position:relative}
+.aretenir{background:var(--fond);border:2px dashed var(--trait);border-radius:14px;padding:11px 12px;margin-bottom:12px}
+.aretenir.r-verbe{background:#E6F4F6;border:2px solid #1F8A9B;border-style:solid}
+.aretenir.r-verbe .entete{color:#13616E}
+.aretenir.r-reciter{background:#FFF6DC;border:2px solid #D6A400;border-style:solid}
+.aretenir.r-reciter .entete{color:#8A6A00}
+.aretenir.r-date{background:#FFF0E2;border:2px solid #C8721A;border-style:solid}
+.aretenir.r-date .entete{color:#8F4F10}
+.aretenir.r-regle{background:#E9F6EC;border:2px solid #2E7D52;border-style:solid}
+.aretenir.r-regle .entete{color:#1D5436}
+.aretenir .entete{font-weight:700;font-size:.8em;text-transform:uppercase;letter-spacing:.045em;color:var(--encre2);margin-bottom:9px}
+.encadre{background:var(--fond);border:2px solid var(--trait);border-radius:14px;padding:11px 12px;margin:10px 0}
+.encadre .entete{font-weight:700;font-size:.88em;margin-bottom:7px}
+.barretest{position:fixed;left:0;right:0;bottom:0;z-index:70;padding:9px 12px;
+background:rgba(251,243,228,.95);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-top:2px solid var(--trait)}
+.barretest button{display:block;width:100%;max-width:836px;margin:0 auto;border:none;background:var(--vert);color:#fff;
+font:inherit;font-size:1em;font-weight:700;padding:13px;border-radius:14px;cursor:pointer}
+.barretest button:active{transform:scale(.99)}
+button{font-family:inherit}
+h2{font-size:1.28em;font-weight:700;margin:0 0 13px;display:flex;align-items:center;gap:10px}
+.ico{font-size:1.35em;line-height:1}
+.consigne{font-size:.85em;color:var(--encre2);margin:-5px 0 15px}
+
+/* reglages */
+.reglages{display:flex;gap:8px;align-items:center;justify-content:flex-end;margin-bottom:10px}
+/* sur les vues qui ont un bouton Retour, l'A moins / A plus se range à côté de lui
+   au lieu de prendre une ligne pour lui tout seul. Sans :has(), on garde l'ancien
+   comportement, qui reste correct. */
+#app > .reglages:has(+ .retour){position:absolute;top:10px;right:15px;margin:0;z-index:61}
+/* sur un téléphone étroit, on rend sa ligne au bouton Retour plutôt que de couper son libellé */
+@media(max-width:360px){#app > .reglages:has(+ .retour){position:static;margin-bottom:6px}
+.retour{max-width:100%}}
+.mini{border:2px solid var(--trait);background:var(--carte);color:var(--encre);font-size:.8em;font-weight:600;padding:3px 9px;border-radius:9px;cursor:pointer}
+
+/* accueil */
+.hero{background:var(--carte);border:3px solid var(--trait);border-radius:20px;padding:20px;margin-bottom:16px}
+.hero h1{font-size:1.6em;margin:0 0 5px;line-height:1.2}
+.hero p{margin:0;color:var(--encre2);font-size:.88em}
+.defi{background:linear-gradient(135deg,var(--violetf),var(--bleuf));border:3px solid var(--violet);
+border-radius:20px;padding:18px 20px;margin-bottom:18px;cursor:pointer;transition:.15s}
+.defi:hover{transform:translateY(-2px)}
+.defi.fait{background:var(--vertf);border-color:var(--vert);cursor:pointer}
+.defi h3{margin:0 0 4px;font-size:1.25em;display:flex;align-items:center;gap:9px}
+.defi p{margin:0;font-size:.85em;color:var(--encre2)}
+.defi .go{margin-top:12px;padding:11px 20px;font-size:.95em}
+.jauge{background:var(--carte);border:3px solid var(--trait);border-radius:18px;padding:12px 16px;margin-bottom:18px;display:flex;gap:16px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.jauge .b3{display:flex;align-items:center;gap:8px}
+.jauge .gr{font-size:1.45em;font-weight:700;line-height:1}
+.jauge .pt{font-size:.72em;color:var(--encre2);line-height:1.2}
+.jauge .em{font-size:1.55em;line-height:1}
+.flamme0{filter:grayscale(1);opacity:.4}
+.grille{display:grid;grid-template-columns:1fr;gap:8px}
+.mat{display:flex;flex-wrap:wrap;align-items:center;gap:9px;background:var(--carte);border:3px solid var(--trait);border-radius:14px;padding:9px 13px;cursor:pointer;transition:.15s;text-align:left}
+.mat:hover{border-color:var(--bleu)}
+.mat.vide{opacity:.42;cursor:default}
+.mat .e{font-size:1.25em;line-height:1;flex:none}
+.mat .n{font-size:1em;font-weight:700;flex:none}
+.mat .c{font-size:.73em;color:var(--encre2);flex:none}
+.mat.urgent{border-color:var(--orange)}
+.mat .interro{flex-basis:100%;background:var(--orangef);border:2px solid var(--orange);color:var(--orange);border-radius:10px;padding:5px 9px;font-size:.72em;font-weight:700;line-height:1.4}
+.mat .interro b{font-size:1.1em}
+.mat .arevoir{margin-left:auto;font-size:.72em;font-weight:700;color:var(--orange);flex:none}
+.teteM{display:flex;flex-wrap:wrap;align-items:center;gap:9px;background:var(--carte);
+border:3px solid var(--trait);border-radius:16px;padding:10px 14px;margin-bottom:12px}
+.teteM .tm{font-size:1.2em;font-weight:700}
+.teteM .tc{font-size:.76em;color:var(--encre2)}
+.teteM .bm2{border:2px solid var(--violet);background:var(--violetf);color:var(--violet);
+font:inherit;font-size:.78em;font-weight:700;padding:6px 12px;border-radius:999px;cursor:pointer;flex:none}
+.teteM .bm2.premier{margin-left:auto}
+/* sommaire des thèmes du dictionnaire : un thème par soir plutôt qu'un long défilement */
+.themes{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 12px}
+.themes button{border:2px solid var(--trait);background:var(--carte);color:var(--encre2);font:inherit;
+font-size:.78em;font-weight:700;padding:6px 11px;border-radius:999px;cursor:pointer;line-height:1.3}
+.themes button.on{background:var(--bleu);border-color:var(--bleu);color:#fff}
+.themes button i{font-style:normal;font-weight:600;opacity:.65;margin-left:3px}
+.themes.niv2{margin-top:-5px}
+.themes.niv2 button{font-size:.73em;padding:5px 10px}
+.themes.niv2 button.on{background:var(--vert);border-color:var(--vert);color:#fff}
+.themes.niv2 .lbl{font-size:.7em;font-weight:700;color:var(--encre2);text-transform:uppercase;
+letter-spacing:.06em;align-self:center;margin-right:3px}
+/* un chapitre évalué bientôt : en rouge, avec le test à portée de pouce */
+.chapbloc{margin-bottom:10px}
+.chapbloc .chap{margin-bottom:0}
+.chapbloc.interro .chap{border-color:var(--corail);background:var(--corailf);border-radius:16px 16px 0 0}
+.interbar{display:flex;flex-wrap:wrap;align-items:center;gap:9px;background:var(--corailf);
+border:3px solid var(--corail);border-top:none;border-radius:0 0 16px 16px;padding:9px 13px;
+font-size:.8em;font-weight:700;color:var(--corail)}
+.interbar .bjs{margin-left:auto;border:none;background:var(--corail);color:#fff;font:inherit;
+font-size:.95em;font-weight:700;padding:8px 13px;border-radius:11px;cursor:pointer;line-height:1.3}
+.interbar .bjs:active{transform:scale(.97)}
+.badges{display:flex;flex-wrap:wrap;gap:8px}
+.bdg{background:var(--carte);border:3px solid var(--trait);border-radius:14px;padding:8px 12px;display:flex;gap:8px;align-items:center;font-size:.82em;font-weight:600}
+.bdg.off{opacity:.36}
+.bdg .em{font-size:1.2em}
+/* accueil compact : le prénom, les compteurs et le défi tiennent en deux lignes */
+.tete{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;
+background:var(--carte);border:3px solid var(--trait);border-radius:16px;padding:10px 14px;margin-bottom:10px}
+.tete .bj{font-size:1.12em;font-weight:700}
+.tete .cpt{display:flex;gap:11px;font-size:.84em;font-weight:700;color:var(--encre2)}
+.tete .cpt .flamme0{filter:grayscale(1);opacity:.45}
+.defi2{display:flex;align-items:center;gap:11px;width:100%;text-align:left;line-height:1.35;
+background:linear-gradient(135deg,var(--violetf),var(--bleuf));border:3px solid var(--violet);
+border-radius:16px;padding:11px 15px;font:inherit;font-size:.98em;color:var(--encre);cursor:pointer;margin-bottom:13px}
+.defi2 b{font-weight:700}
+.defi2 small{color:var(--encre2);font-size:.8em}
+.defi2 .ar{margin-left:auto;color:var(--violet);font-weight:700;flex:none}
+.defi2.fait{background:var(--vertf);border-color:var(--vert)}
+.defi2.fait .ar{color:var(--vert)}
+.badgesmini{display:flex;align-items:center;gap:9px;flex-wrap:wrap;background:var(--carte);
+border:3px solid var(--trait);border-radius:14px;padding:9px 13px;margin-bottom:11px;cursor:pointer;font-size:1.15em}
+.badgesmini .off{filter:grayscale(1);opacity:.3}
+.badgesmini .bmt{margin-left:auto;font-size:.62em;font-weight:700;color:var(--encre2)}
+.bdgnoms{display:none;font-size:.8em;color:var(--encre2);line-height:1.65;margin:-5px 0 12px;padding:0 5px}
+.bdgnoms.on{display:block}
+.gotest{display:flex;align-items:center;gap:10px;width:100%;text-align:left;
+background:var(--bleuf);border:3px solid var(--bleu);border-radius:16px;padding:12px 15px;
+font:inherit;font-size:1em;font-weight:600;color:var(--bleu);cursor:pointer;margin:0 0 16px}
+.gotest .ar{margin-left:auto;font-weight:700;flex:none}
+
+/* chapitres */
+.chap{background:var(--carte);border:3px solid var(--trait);border-radius:16px;padding:14px 16px;margin-bottom:10px;cursor:pointer;display:flex;gap:13px;align-items:center;transition:.15s}
+.chap:hover{border-color:var(--bleu)}
+.chap.due{border-color:var(--orange);background:var(--orangef)}
+.chap{border-left-width:9px}
+.chap .num{font-size:1em;font-weight:700;color:#fff;background:var(--encre);
+width:2.1em;height:2.1em;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;flex:none}
+.chap .ref{font-size:.74em;color:var(--encre2);margin-left:5px}
+.mat{border-left-width:9px}
+.chap .t{font-size:1.03em;font-weight:600;line-height:1.3}
+.chap .s{font-size:.78em;color:var(--encre2)}
+.chap .fait{font-size:1.1em;flex:none;margin-left:auto}
+.retour{position:sticky;top:10px;z-index:60;border:2px solid var(--trait);background:var(--carte);
+ font-size:.88em;font-weight:700;color:var(--encre);cursor:pointer;padding:7px 14px;margin-bottom:8px;
+ max-width:calc(100% - 8.2em);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+ border-radius:999px;box-shadow:0 3px 10px rgba(0,0,0,.09);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.retour:active{transform:scale(.97)}
+
+/* fiche */
+header.f{background:var(--carte);border:3px solid var(--trait);border-radius:18px;padding:12px 16px;margin-bottom:12px}
+#essentiel{margin-bottom:12px}
+#essentiel .bloc{padding:12px 14px}
+/* le bloc à apprendre par cœur : un chant, un poème, une formule. Il ouvre la fiche. */
+.amem{background:var(--vertf);border:3px solid var(--vert);border-left-width:9px;border-radius:14px;padding:11px 15px}
+.aml{line-height:1.85}
+.aml.fort{font-weight:700}
+.fil{font-size:.78em;font-weight:600;color:var(--encre2);letter-spacing:.07em;text-transform:uppercase}
+header.f h1{font-size:1.3em;line-height:1.25;margin:3px 0 0}
+.repere{display:flex;flex-wrap:wrap;gap:7px}
+.puce{font-size:.78em;font-weight:600;padding:5px 11px;border-radius:999px;background:var(--bleuf);color:var(--bleu)}
+nav.som{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:20px}
+nav.som button{font-size:.83em;font-weight:600;padding:8px 13px;border-radius:12px;background:var(--carte);border:2px solid var(--trait);color:var(--encre);cursor:pointer}
+section{margin-bottom:28px;scroll-margin-top:66px}
+.lire{border:2px solid var(--bleu);background:var(--carte);color:var(--bleu);font-size:.78em;font-weight:600;padding:5px 11px;border-radius:9px;cursor:pointer;margin-left:auto;flex:none}
+.lire.on{background:var(--bleu);color:#fff}
+.bloc{background:var(--carte);border-left:8px solid var(--trait);border-radius:14px;padding:15px 17px;margin-bottom:12px}
+.bloc .titre{font-weight:700;font-size:.85em;letter-spacing:.04em;text-transform:uppercase;margin-bottom:7px;display:flex;align-items:center;gap:8px}
+.b-vert{border-left-color:var(--vert);background:var(--vertf)}.b-vert .titre{color:var(--vert)}
+.b-orange{border-left-color:var(--orange);background:var(--orangef)}.b-orange .titre{color:var(--orange)}
+.b-violet{border-left-color:var(--violet);background:var(--violetf)}.b-violet .titre{color:var(--violet)}
+.b-corail{border-left-color:var(--corail);background:var(--corailf)}.b-corail .titre{color:var(--corail)}
+.b-bleu{border-left-color:var(--bleu);background:var(--bleuf)}.b-bleu .titre{color:var(--bleu)}
+.bloc p{margin:0 0 7px}.bloc p:last-child{margin-bottom:0}
+.gros{font-size:1.01em;font-weight:600;line-height:1.6}
+mark{background:#FBE7A8;padding:1px 4px;border-radius:4px}
+ul.liste{margin:7px 0;padding-left:20px}ul.liste li{margin-bottom:6px}
+.rech{width:100%;font-family:inherit;font-size:1em;padding:12px 15px;border:3px solid var(--bleu);
+border-radius:14px;background:var(--carte);color:var(--encre);margin-bottom:14px}
+.rech::placeholder{color:var(--encre2)}
+.orig{font-size:.72em;color:var(--encre2);font-weight:400;margin-left:6px}
+.vide2{text-align:center;color:var(--encre2);padding:24px;font-size:.9em}
+.vgroupes{display:grid;grid-template-columns:repeat(auto-fill,minmax(285px,1fr));gap:12px}
+.vgroupe{background:var(--carte);border:2px solid var(--trait);border-left:8px solid var(--encre2);border-radius:14px;padding:12px 14px}
+.vtitre{font-weight:700;font-size:.82em;text-transform:uppercase;letter-spacing:.045em;margin-bottom:8px;line-height:1.3}
+.vtitre small{display:block;font-size:.88em;font-weight:400;text-transform:none;letter-spacing:0;color:var(--encre2)}
+.vtbl{width:100%;border-collapse:collapse}
+.vtbl td{padding:5px 0;font-size:.88em;line-height:1.4;vertical-align:baseline}
+.vtbl td.es{font-weight:700;padding-right:12px}
+.vtbl td.fr{color:var(--encre2);text-align:right}
+.vtbl tr+tr td{border-top:1px solid var(--trait)}
+.v-bleu{border-left-color:var(--bleu)} .v-bleu .vtitre{color:var(--bleu)}
+.v-vert{border-left-color:var(--vert)} .v-vert .vtitre{color:var(--vert)}
+.v-orange{border-left-color:var(--orange)} .v-orange .vtitre{color:var(--orange)}
+.v-violet{border-left-color:var(--violet)} .v-violet .vtitre{color:var(--violet)}
+.v-corail{border-left-color:var(--corail)} .v-corail .vtitre{color:var(--corail)}
+.test .vtbl tr{cursor:pointer}
+.test .vtbl td.fr{color:transparent}
+.test .vtbl tr.vu td.fr{color:var(--encre2)}
+.colonnes{display:grid;grid-template-columns:repeat(auto-fill,minmax(215px,1fr));gap:11px;margin-bottom:12px}
+.colonne{background:var(--carte);border:2px solid var(--trait);border-left:7px solid var(--orange);border-radius:13px;padding:11px 13px}
+.colonne .ctitre{font-weight:700;color:var(--orange);font-size:.82em;text-transform:uppercase;letter-spacing:.05em;margin-bottom:7px}
+.tbl{width:100%;border-collapse:collapse}
+.tbl td{padding:4px 0;font-size:.92em;vertical-align:baseline;line-height:1.4}
+.tbl td.g{color:var(--encre2);padding-right:11px;white-space:nowrap;width:1%}
+.tbl td.d{font-weight:600}
+.tbl tr+tr td{border-top:1px solid var(--trait)}
+.colonne .pied{font-size:.78em;color:var(--encre2);margin-top:7px;font-style:italic}
+.reflex{display:grid;gap:9px;margin-bottom:12px}
+.rl{background:var(--vertf);border:2px solid var(--vert);border-left-width:9px;border-radius:13px;padding:11px 14px;line-height:1.5}
+.rl .rg{display:block;font-size:.95em}
+.rl .rd{display:block;font-weight:700;color:var(--vert);margin-top:2px}
+/* sections repliables : la fiche s'ouvre courte, on déplie ce qu'on veut */
+section.pli>h2{cursor:pointer;font-size:1.12em;line-height:1.3;background:var(--carte);border:3px solid var(--trait);border-radius:14px;padding:7px 13px;margin:0 0 7px}
+section.pli>h2:active{transform:scale(.995)}
+section.pli>h2 .chev{margin-left:9px;font-size:.8em;color:var(--encre2);flex:none}
+section.pli.ferme>h2{margin-bottom:0}
+section.pli.ferme>h2 .lire{display:none}
+section.pli.ferme>.corpsec{display:none}
+section.pli{margin-bottom:7px}
+.alerte{background:var(--carte);border:3px solid var(--violet);border-left-width:9px;border-radius:16px;padding:14px 16px;margin-bottom:16px}
+.alerte b{display:block;font-size:1.02em;margin-bottom:5px;line-height:1.4}
+.alerte span{display:block;font-size:.86em;color:var(--encre2);line-height:1.55}
+.alerte .dire{margin-top:8px;padding-top:8px;border-top:2px dashed var(--trait);color:var(--encre);font-weight:600}
+.alerte.ok{border-color:var(--vert)}
+.sc .quand{margin:0 0 9px;font-size:.84em;font-weight:700;color:var(--encre2)}
+.sc .bravo{margin:0 0 9px;padding:9px 11px;background:var(--vertf);border-radius:11px;font-size:.86em}
+.sc .bravo b{font-weight:800}
+.jauge3{display:flex;height:11px;border-radius:999px;overflow:hidden;background:#E3DCCE;margin:8px 0 6px}
+.jauge3 i{display:block;height:100%}
+.jauge3 .v{background:#2E7D52} .jauge3 .o{background:#D98324} .jauge3 .g{background:#CFC6B4}
+.leg{display:flex;gap:12px;flex-wrap:wrap;font-size:.76em;font-weight:700;color:var(--encre2)}
+.leg b{font-weight:800}
+.leg .pv{color:#2E7D52} .leg .po{color:#D98324} .leg .pg{color:#8C8474}
+.sc .arev{margin:11px 0 0;padding:10px 12px;background:var(--fond);border-radius:11px}
+.sc .arev b{display:block;font-size:.8em;color:#D98324;margin-bottom:5px}
+.sc .arev ul{margin:0;padding-left:18px;font-size:.86em;line-height:1.6}
+.sc .rab{margin:9px 0 0;font-size:.82em;color:var(--encre2)}
+.bas{display:flex;gap:10px;margin:18px 0 6px}
+.bas button{flex:1;background:var(--carte);border:2px solid var(--trait);border-radius:14px;padding:12px 8px;font:inherit;font-size:.86em;font-weight:700;color:var(--encre2);cursor:pointer;line-height:1.35}
+.bas button:hover{border-color:var(--violet);color:var(--violet)}
+.bilan{background:var(--violetf);border:3px solid var(--violet);border-radius:16px;padding:15px 17px;margin-bottom:14px}
+.bilan h3{margin:0 0 7px;color:var(--violet);font-size:1em}
+.bilan p{margin:0 0 11px;font-size:.88em;color:var(--encre2)}
+.bilan textarea{width:100%;box-sizing:border-box;min-height:160px;font:inherit;font-size:.82em;border:2px solid var(--trait);border-radius:11px;padding:10px;background:var(--carte);color:var(--encre);resize:vertical}
+.qui{text-align:center;padding:34px 18px}
+.qui h1{font-size:1.7em;margin:0 0 6px}
+.qui p{color:var(--encre2);margin:0 0 22px}
+.quil{display:flex;flex-direction:column;gap:12px;max-width:330px;margin:0 auto}
+.quib{display:flex;align-items:center;gap:14px;background:var(--carte);border:3px solid var(--trait);border-radius:18px;padding:15px 18px;font:inherit;font-size:1.15em;font-weight:700;color:var(--encre);cursor:pointer;text-align:left}
+.quib:hover{border-color:var(--violet)}
+.quib .av{width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.25em;font-weight:800;color:#fff;flex:0 0 auto}
+.quib small{display:block;font-size:.62em;font-weight:600;color:var(--encre2)}
+.suivil{display:flex;flex-direction:column;gap:13px}
+.sc{background:var(--carte);border:3px solid var(--trait);border-radius:18px;padding:15px 17px}
+.sc .tete{display:flex;align-items:center;gap:12px;margin-bottom:11px}
+.sc .tete .av{width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;flex:0 0 auto}
+.sc .tete b{font-size:1.1em}
+.sc .mini{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:10px}
+.sc .mini span{background:var(--fond);border-radius:9px;padding:4px 10px;font-size:.82em;font-weight:700}
+.sc ul{margin:0;padding-left:19px;font-size:.87em;line-height:1.65}
+.sc .rien{color:var(--encre2);font-size:.87em;margin:0}
+.minitest{background:var(--violetf);border:3px solid var(--violet);border-radius:16px;padding:14px 16px;margin-top:14px}
+.minitest .mt{font-weight:700;color:var(--violet);font-size:.88em;margin-bottom:4px;display:flex;align-items:center;gap:7px}
+.minitest .ms{font-size:.8em;color:var(--encre2);margin-bottom:11px}
+.mq{background:var(--carte);border:2px solid var(--trait);border-radius:13px;padding:12px 14px;margin-bottom:10px}
+.mq:last-child{margin-bottom:0}
+.mq.ok{border-color:var(--vert)} .mq.ko{border-color:var(--corail)}
+.mq .e{font-size:.95em;font-weight:600;margin:0 0 9px}
+.tuiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(235px,1fr));gap:10px;margin-top:4px}
+.tuile{background:var(--fond);border:2px solid var(--trait);border-left:7px solid var(--encre2);
+border-radius:13px;padding:11px 13px;font-size:.9em;line-height:1.52;position:relative}
+.tuile.t-bleu{border-left-color:var(--bleu);background:var(--bleuf)}
+.tuile.t-vert{border-left-color:var(--vert);background:var(--vertf)}
+.tuile.t-orange{border-left-color:var(--orange);background:var(--orangef)}
+.tuile.t-violet{border-left-color:var(--violet);background:var(--violetf)}
+.tuile.t-corail{border-left-color:var(--corail);background:var(--corailf)}
+.tuile .pastille{display:inline-flex;align-items:center;justify-content:center;
+width:1.5em;height:1.5em;border-radius:50%;background:var(--encre);color:var(--fond);
+font-size:.78em;font-weight:700;margin-right:7px;vertical-align:1px}
+.tuile.t-corail .pastille{background:var(--corail)}
+.tuile.t-bleu .pastille{background:var(--bleu)}
+.tuile.t-vert .pastille{background:var(--vert)}
+.cartes{display:grid;grid-template-columns:repeat(auto-fill,minmax(218px,1fr));gap:11px}
+.carte{background:var(--carte);border:3px solid var(--bleu);border-radius:16px;padding:13px;min-height:90px;transition:.15s}
+.carte .mot{font-size:.95em;font-weight:700;color:var(--bleu);margin-bottom:4px}
+.carte .def{font-size:.9em;line-height:1.55}
+.carte .aide{display:none;font-size:.8em;color:var(--encre2);font-style:italic}
+.test .carte{cursor:pointer;display:flex;flex-direction:column;justify-content:center}
+.test .carte .def{display:none}.test .carte .aide{display:block}
+.test .carte .mot{font-size:1.05em;margin-bottom:5px}
+.test .carte.ouverte{background:var(--bleuf)}
+.test .carte.ouverte .def{display:block}.test .carte.ouverte .aide{display:none}
+.test .carte.ouverte .mot{font-size:.85em}
+.dis{border:2px solid var(--bleu);background:var(--carte);color:var(--bleu);font-size:.8em;padding:1px 7px;border-radius:8px;cursor:pointer;margin-left:7px;vertical-align:middle}
+.dis.on{background:var(--bleu);color:#fff}
+.carte .mot{display:flex;align-items:center;gap:4px;justify-content:space-between}
+.bascule{border:none;background:var(--encre);color:var(--fond);font-size:.85em;font-weight:600;padding:9px 16px;border-radius:12px;cursor:pointer;margin-bottom:12px}
+.frise{display:grid;gap:9px;margin:9px 0}
+.date{display:grid;grid-template-columns:minmax(5em,max-content) 1fr;gap:11px;align-items:start;background:var(--orangef);border-radius:12px;padding:9px 13px}
+.date b{color:var(--orange);font-size:1.03em}
+.etape{background:var(--carte);border:3px solid var(--trait);border-radius:16px;padding:15px 17px;margin-bottom:12px}
+.etape h3{font-size:1.05em;margin:0 0 9px;display:flex;align-items:center;gap:9px}
+.num2{background:var(--encre);color:var(--fond);width:1.7em;height:1.7em;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:.85em;flex:none}
+.cache{border:none;background:var(--encre);color:var(--fond);font-size:.78em;font-weight:600;padding:7px 13px;border-radius:10px;cursor:pointer;margin-top:9px}
+.corps.masque{filter:blur(7px);user-select:none;pointer-events:none}
+
+/* QCM plein ecran */
+.prog{background:var(--trait);border-radius:999px;height:12px;overflow:hidden;margin-bottom:6px}
+.prog i{display:block;height:100%;background:var(--vert);transition:width .3s}
+.progtxt{display:flex;justify-content:space-between;font-size:.8em;color:var(--encre2);margin-bottom:16px;font-weight:600}
+.serie{display:inline-flex;align-items:center;gap:4px;background:#FFF0DC;color:#B45309;border:2px solid #F2A516;border-radius:999px;padding:1px 9px;font-weight:800;transition:transform .18s}
+.serie.pop{transform:scale(1.35)}
+@keyframes flash{0%{opacity:0}12%{opacity:1}100%{opacity:0}}
+@keyframes respire{0%,100%{opacity:.55}50%{opacity:1}}
+@media (prefers-reduced-motion: reduce){@keyframes respire{0%,100%{opacity:0}}}
+@keyframes secoue{0%,100%{transform:translate(0,0)}15%{transform:translate(-5px,3px)}30%{transform:translate(5px,-3px)}45%{transform:translate(-4px,-2px)}60%{transform:translate(4px,3px)}75%{transform:translate(-3px,1px)}90%{transform:translate(2px,-1px)}}
+.secoue{animation:secoue .62s ease-in-out}
+@media (prefers-reduced-motion: reduce){.secoue{animation:none}}
+.jeton2{display:flex;align-items:center;gap:10px;width:100%;border:none;border-radius:14px;padding:13px 15px;margin:0 0 10px;cursor:pointer;font:inherit;text-align:left;color:#fff;font-weight:800;background:linear-gradient(135deg,#7C3AED,#2E6FD9);box-shadow:0 3px 12px rgba(124,58,237,.32)}
+.jchrono{height:14px;border-radius:999px;background:var(--trait);overflow:hidden;margin:10px 0 14px}
+.jchrono i{display:block;height:100%;background:linear-gradient(90deg,#38B06B,#F2A516,#E8577D);transition:width .2s linear}
+.jmot{font-size:1.75em;font-weight:900;text-align:center;margin:10px 0 4px;line-height:1.2}
+.jsens{text-align:center;font-size:.85em;color:var(--encre2);font-weight:700;margin-bottom:12px}
+.jopts{display:grid;grid-template-columns:1fr;gap:9px}
+.jopt{padding:14px 13px;border:3px solid var(--trait);border-radius:14px;background:var(--carte);font:inherit;font-weight:700;font-size:1.02em;color:inherit;text-align:left;cursor:pointer}
+.jopt:active{transform:scale(.985)}
+.jopt.juste{background:var(--vertf);border-color:var(--vert)}
+.jopt.faux{background:#FDE7EA;border-color:#D62246}
+.jscore{display:flex;justify-content:space-between;font-weight:800;font-size:.95em;margin-bottom:4px}
+.jbulle{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);z-index:9998;pointer-events:none;font-size:3.4em;font-weight:900;color:#38B06B;text-shadow:0 3px 0 #fff;animation:pouf .5s ease-out forwards}
+@keyframes pouf{0%{opacity:0;transform:translate(-50%,-50%) scale(.5)}30%{opacity:1;transform:translate(-50%,-50%) scale(1.15)}100%{opacity:0;transform:translate(-50%,-70%) scale(1)}}
+.ballonj{position:fixed;z-index:9998;font-size:3.4em;cursor:pointer;user-select:none;line-height:1}
+.kase{flex:0 0 auto;width:30px;height:30px;border-radius:9px;border:3px solid var(--trait);background:var(--carte);cursor:pointer;font:inherit;font-weight:900;font-size:1.05em;line-height:1;color:#fff;display:flex;align-items:center;justify-content:center;padding:0}
+.kase.ok{background:#2E7D52;border-color:#2E7D52;animation:coche .4s ease-out}
+@keyframes coche{0%{transform:scale(.6)}55%{transform:scale(1.22)}100%{transform:scale(1)}}
+.chapbloc.fini .chap{opacity:.62}
+.interro.ok{background:var(--vertf);color:#1D5436;border-color:var(--vert)}
+.faitbar{display:flex;align-items:center;gap:8px;background:var(--vertf);border:3px solid var(--vert);border-radius:12px;padding:8px 11px;margin-top:6px;font-weight:800;font-size:.9em;color:#1D5436}
+@media (prefers-reduced-motion: reduce){.kase.ok{animation:none}}
+.devoile{display:flex;align-items:center;gap:9px;width:100%;margin:9px 0 0;padding:11px 13px;cursor:pointer;background:linear-gradient(100deg,var(--carte) 30%,#FFF3D4 45%,var(--carte) 60%);background-size:260% 100%;border:3px dashed var(--vif);border-radius:14px;font-family:inherit;font-size:1em;font-weight:800;color:inherit;text-align:left;animation:brille 2.8s linear infinite}
+@keyframes brille{0%{background-position:120% 0}100%{background-position:-60% 0}}
+.devoile .dvi{font-size:1.3em}
+.devoile .dvt{flex:1}
+.devoile .dvc{opacity:.75}
+.devoile:active{transform:scale(.985)}
+.phrj{margin:9px 0 0;font-size:.95em;line-height:1.45;padding:10px 13px;background:var(--carte);border:3px solid var(--vif);border-radius:14px}
+.phrj.neuve{animation:deplie .55s ease-out}
+@keyframes deplie{0%{opacity:0;transform:scale(.92) translateY(-6px)}60%{opacity:1;transform:scale(1.02)}100%{transform:scale(1)}}
+@media (prefers-reduced-motion: reduce){.devoile{animation:none}.phrj.neuve{animation:none}}
+.elan{margin-top:8px;padding-top:7px;border-top:2px dashed rgba(0,0,0,.09);font-weight:700;font-size:.95em;opacity:.92}
+.ordre{display:flex;flex-wrap:wrap;gap:7px;margin:4px 0 12px;min-height:46px;padding:9px;background:var(--fond);border:3px dashed var(--trait);border-radius:14px}
+.ordre:empty::after{content:'Clique les mots dans le bon ordre';color:var(--encre2);font-size:.9em;opacity:.8}
+.jeton{background:var(--carte);border:3px solid var(--trait);border-radius:11px;padding:7px 12px;font-weight:700;font-size:1em;cursor:pointer;font-family:inherit;color:inherit}
+.jeton:active{transform:scale(.96)}
+.jeton.pose{background:var(--vif);border-color:var(--vif);color:#fff}
+.jeton[disabled]{opacity:.25;cursor:default}
+.bqchamp{background:linear-gradient(135deg,#F2A516,#EA580C);color:#fff;border:none}
+.champ{background:#FFF6DC;border:3px solid #F2A516;border-radius:16px;padding:13px 15px;margin:14px 0;text-align:center}
+.champ h3{margin:0 0 5px;font-size:1.15em}
+.champ p{margin:0 0 10px;font-size:.95em}
+.serie.chaude{background:#FFE2C2;border-color:#EA580C;color:#9A3412}
+.gainvol{position:fixed;z-index:9998;pointer-events:none;font-weight:800;font-size:1.35em;color:#B45309;text-shadow:0 2px 0 #fff;animation:monte 1.15s ease-out forwards}
+@keyframes monte{0%{opacity:0;transform:translateY(6px) scale(.8)}18%{opacity:1;transform:translateY(-4px) scale(1.1)}100%{opacity:0;transform:translateY(-70px) scale(1)}}
+.palier{position:fixed;left:50%;top:38%;transform:translate(-50%,-50%);z-index:9998;pointer-events:none;text-align:center;background:var(--carte);border:4px solid #F2A516;border-radius:22px;padding:16px 26px;box-shadow:0 14px 40px rgba(0,0,0,.22);animation:surgit 1.9s ease-out forwards}
+.palier b{display:block;font-size:1.7em;line-height:1.15}
+.palier small{display:block;font-size:.95em;color:var(--encre2);margin-top:3px;font-weight:700}
+@keyframes surgit{0%{opacity:0;transform:translate(-50%,-50%) scale(.6)}14%{opacity:1;transform:translate(-50%,-50%) scale(1.06)}24%{transform:translate(-50%,-50%) scale(1)}78%{opacity:1}100%{opacity:0;transform:translate(-50%,-60%) scale(.97)}}
+@media (prefers-reduced-motion: reduce){.gainvol,.palier{animation:none}}
+.carteq{background:var(--carte);border:3px solid var(--trait);border-radius:20px;padding:20px}
+.carteq.ok{border-color:var(--vert)}
+.carteq.ko{border-color:var(--corail)}
+.qtype{display:inline-block;font-size:.7em;font-weight:700;text-transform:uppercase;letter-spacing:.05em;padding:3px 9px;border-radius:999px;background:var(--violetf);color:var(--violet);margin-bottom:9px}
+.qtxt{font-size:1.15em;font-weight:600;margin:0 0 15px;line-height:1.5}
+.opts{display:grid;gap:9px}
+.opt{display:flex;gap:11px;align-items:center;background:var(--fond);border:3px solid var(--trait);border-radius:13px;padding:12px 15px;cursor:pointer;font-size:.97em;transition:.12s}
+.opt:hover{border-color:var(--bleu)}
+.opt input{width:1.15em;height:1.15em;flex:none;accent-color:var(--bleu);cursor:pointer}
+.opt.juste{border-color:var(--vert);background:var(--vertf)}
+.opt.faux{border-color:var(--corail);background:var(--corailf)}
+select{font-family:inherit;font-size:.95em;padding:8px 10px;border:3px solid var(--bleu);border-radius:10px;background:var(--carte);color:var(--encre);margin:0 4px;max-width:100%}
+select.juste{border-color:var(--vert);background:var(--vertf)}
+select.faux{border-color:var(--corail);background:var(--corailf)}
+.trou{font-size:1.05em;line-height:2.5}
+.paires{display:grid;gap:9px}
+.paire{display:grid;grid-template-columns:1fr auto;gap:9px;align-items:center;background:var(--fond);border:3px solid var(--trait);border-radius:13px;padding:10px 14px}
+.paire span{font-size:.95em;font-weight:600}
+.expl{display:none;margin-top:14px;padding:13px 15px;border-radius:13px;font-size:.9em;line-height:1.65}
+.expl.ok{display:block;background:var(--vertf);border-left:7px solid var(--vert)}
+.expl.ko{display:block;background:var(--corailf);border-left:7px solid var(--corail)}
+.expl b{display:block;margin-bottom:4px}
+.suite{margin-top:18px;display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end}
+button.go{border:none;background:var(--vert);color:#fff;font-size:1em;font-weight:700;padding:14px 26px;border-radius:14px;cursor:pointer}
+button.go.gris{background:var(--encre2)}
+button.go.bleu{background:var(--bleu)}
+.pause{background:var(--violetf);border:3px solid var(--violet);border-radius:20px;padding:24px;text-align:center}
+.pause h3{font-size:1.25em;margin:0 0 8px;color:var(--violet)}
+.pause p{margin:0 0 16px;font-size:.95em}
+.bilan{background:var(--carte);border:3px solid var(--vert);border-radius:20px;padding:24px;text-align:center}
+.bilan .note{font-size:2.6em;font-weight:700;color:var(--vert);line-height:1.1}
+.bilan p{font-size:1em;margin:10px 0 0}
+.gain{background:var(--vertf);border:3px solid var(--vert);border-radius:16px;padding:14px;margin-top:14px;font-size:.95em;font-weight:600}
+.gain .pts{font-size:1.5em;font-weight:700;color:var(--vert);display:block}
+.neuf{background:var(--violetf);border:3px solid var(--violet);border-radius:14px;padding:11px;margin-top:9px;font-size:.9em;font-weight:600;color:var(--violet)}
+footer{text-align:center;font-size:.78em;color:var(--encre2);margin-top:36px}
+@media(max-width:600px){.wrap{padding:12px 11px calc(60px + 36px * var(--ech))}.date{grid-template-columns:minmax(4em,max-content) 1fr}.paire{grid-template-columns:1fr}
+/* sur téléphone : une seule colonne de blocs, et on laisse le texte revenir
+   à la ligne des deux côtés, sinon la colonne de droite est écrasée.
+   Les conjugaisons restent bien en deux colonnes : leurs deux côtés sont courts. */
+.colonnes{grid-template-columns:1fr}
+.tbl td.g{white-space:normal;width:auto;padding-right:14px}
+.vtbl td.fr{text-align:left;padding-left:12px}
+}
+</style>
+</head>
+<body>
+<div class="wrap" id="app">Chargement...</div>
+<script>
+var MAN=null, CACHE={}, APP=document.getElementById('app');
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');}
+function melange(a){var b=a.slice();for(var i=b.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=b[i];b[i]=b[j];b[j]=t;}return b;}
+function go(h){location.hash=h;}
+function txt(h){var d=document.createElement('div');d.innerHTML=h;return d.textContent;}
+
+/* ================= PROGRESSION ================= */
+var ENFANTS=[{n:'Sacha',c:'#2F6FB5'},{n:'Louka',c:'#2E7D52'},{n:'Lou',c:'#C0392B'}];
+var QUI='';
+try{QUI=localStorage.getItem('classeur5e:qui')||'';}catch(e){}
+/* chacun a son lien : ...?moi=Louka ou ...#moi=Louka ouvre direct sur son profil,
+   sans repasser par l'écran des prénoms, même si le téléphone a tout oublié */
+(function(){
+  try{
+    var src=(location.search||'')+' '+(location.hash||'')+' '+(document.referrer||'');
+    var m=src.match(/moi=([A-Za-z\u00C0-\u017F]+)/);
+    if(!m)return;
+    var vise=decodeURIComponent(m[1]).toLowerCase();
+    for(var i=0;i<ENFANTS.length;i++){
+      if(ENFANTS[i].n.toLowerCase()===vise){
+        QUI=ENFANTS[i].n;
+        try{localStorage.setItem('classeur5e:qui',QUI);}catch(e){}
+        if(location.hash.indexOf('moi=')>=0){
+          try{location.hash=location.hash.replace(/#?moi=[^&#]*/,'');}catch(e){}
+        }
+        return;
+      }
+    }
+  }catch(e){}
+})();
+function CLE(){return 'classeur5e:'+(QUI||'moi');}
+function couleurDe(n){for(var i=0;i<ENFANTS.length;i++)if(ENFANTS[i].n===n)return ENFANTS[i].c;return '#7A4BA8';}
+function choisir(n){
+  QUI=n;
+  try{
+    localStorage.setItem('classeur5e:qui',n);
+    /* la première fois, on reprend la progression déjà faite sur cet appareil */
+    var vieux=localStorage.getItem('classeur5e');
+    if(vieux && !localStorage.getItem(CLE())){localStorage.setItem(CLE(),vieux);localStorage.removeItem('classeur5e');}
+  }catch(e){}
+  go('#');router();
+}
+function vueQui(titre){
+  stopVoix();
+  var h='<div class="qui"><h1>'+(titre||'Qui es-tu ?')+'</h1><p>Touche ton prénom.</p><div class="quil">';
+  ENFANTS.forEach(function(e){
+    var pr=null; try{var r=localStorage.getItem('classeur5e:'+e.n); if(r)pr=JSON.parse(r);}catch(x){}
+    h+='<button class="quib" data-n="'+e.n+'"><span class="av" style="background:'+e.c+'">'+e.n.charAt(0)+'</span><span>'+e.n+'</span></button>';
+  });
+  h+='</div><div class="bas" style="max-width:330px;margin:20px auto 0"><button id="bSuivi">👥<br>Le suivi</button></div></div>';
+  APP.innerHTML=h;
+  APP.querySelectorAll('.quib').forEach(function(b){b.onclick=function(){choisir(b.dataset.n);};});
+  var bs=document.getElementById('bSuivi'); if(bs)bs.onclick=function(){go('#suivi');};
+}
+function retour(href,txt){
+  return '<button class="retour" id="rt" data-h="'+href+'">&larr; '+(txt||'Retour')+'</button>';
+}
+function brancherRetour(){
+  var b=document.getElementById('rt');
+  if(b)b.onclick=function(){go(b.dataset.h||'#');};
+}
+function statsDe(nom){
+  var pr=null; try{var r=localStorage.getItem('classeur5e:'+nom); if(r)pr=JSON.parse(r);}catch(x){}
+  var st={pr:pr, acquis:[], fragile:[], jamais:[], total:0};
+  var liste=(MAN&&MAN.fiches)?MAN.fiches:[];
+  st.total=liste.length;
+  liste.forEach(function(f){
+    var d=pr&&pr.fiches?pr.fiches[f.id]:null;
+    if(!d||!d.total){st.jamais.push(f);return;}
+    var dern=(typeof d.dernier==='number')?d.dernier:d.meilleur;
+    var part=Math.round(dern/d.total*100);
+    var e={f:f, part:part, j:joursDepuis(d.date)};
+    if(part>=80)st.acquis.push(e); else st.fragile.push(e);
+  });
+  st.fragile.sort(function(a,b){return a.part-b.part;});
+  return st;
+}
+function barre3(st){
+  var t=st.total||1;
+  var a=Math.round(st.acquis.length/t*100), f=Math.round(st.fragile.length/t*100);
+  return '<div class="jauge3"><i class="v" style="width:'+a+'%"></i><i class="o" style="width:'+f+'%"></i>'
+   +'<i class="g" style="width:'+Math.max(0,100-a-f)+'%"></i></div>'
+   +'<div class="leg"><span class="pv"><b>'+st.acquis.length+'</b> acquis</span>'
+   +'<span class="po"><b>'+st.fragile.length+'</b> à revoir</span>'
+   +'<span class="pg"><b>'+st.jamais.length+'</b> pas ouverts</span></div>';
+}
+function texteBilan(nom){
+  var pr=null; try{var r=localStorage.getItem('classeur5e:'+nom); if(r)pr=JSON.parse(r);}catch(x){}
+  if(!pr)return nom+" n'a encore rien fait sur cet appareil.";
+  var L=[nom+' \u2022 bilan du '+new Date().toLocaleDateString('fr-FR'),
+         pr.pts+' points \u2022 '+pr.flamme+' jours de suite \u2022 '+pr.qcm+' QCM faits',''];
+  var acquis=[], revoir=[], jamais=[];
+  (MAN&&MAN.fiches?MAN.fiches:[]).forEach(function(f){
+    var d=(pr.fiches||{})[f.id];
+    if(!d){jamais.push(f.titre);return;}
+    var dern=(typeof d.dernier==='number')?d.dernier:d.meilleur;
+    var part=d.total?Math.round(dern/d.total*100):0;
+    var ligne=f.titre+' : '+part+'% (il y a '+joursDepuis(d.date)+' j)';
+    if(part>=80)acquis.push(ligne); else revoir.push(ligne);
+  });
+  if(acquis.length)L.push('ACQUIS','- '+acquis.join('\n- '),'');
+  if(revoir.length)L.push('A REVOIR','- '+revoir.join('\n- '),'');
+  if(jamais.length)L.push('JAMAIS FAIT','- '+jamais.join('\n- '));
+  return L.join('\n');
+}
+function vueBilan(){
+  stopVoix();
+  var t=texteBilan(QUI||'');
+  APP.innerHTML=retour('#','Retour')
+   +'<div class="hero"><h1>Mon bilan</h1><p>Un r\u00e9sum\u00e9 de ce que tu as fait, \u00e0 envoyer \u00e0 tes parents.</p></div>'
+   +'<div class="bilan"><h3>📤 Pr\u00eat \u00e0 envoyer</h3>'
+   +'<p>Appuie sur le bouton. Ton application de messages s\'ouvre avec le texte d\u00e9j\u00e0 \u00e9crit.</p>'
+   +'<textarea id="tb" readonly></textarea></div>'
+   +'<button class="go" id="env">Envoyer mon bilan</button>'
+   +'<button class="cache" id="cop" style="width:100%;margin-top:10px">Copier le texte</button>';
+  document.getElementById('tb').value=t;
+  brancherRetour();
+  document.getElementById('env').onclick=function(){
+    if(navigator.share){navigator.share({text:t}).catch(function(){});}
+    else{copier(t);}
+  };
+  document.getElementById('cop').onclick=function(){copier(t);};
+}
+function copier(t){
+  var z=document.getElementById('tb');
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(t).then(function(){alert('Texte copi\u00e9. Colle-le dans tes messages.');},
+      function(){z.removeAttribute('readonly');z.select();alert('S\u00e9lectionne le texte et copie-le.');});
+  } else {z.removeAttribute('readonly');z.select();alert('S\u00e9lectionne le texte et copie-le.');}
+}
+function phraseADire(f){
+  var t=f.titre;
+  if(f.matiere==='ANG'||f.matiere==='ESP')
+    return 'Demande-lui de te dire cinq mots de « '+t+' ».';
+  if(f.matiere==='MATH')
+    return 'Demande-lui de te refaire un exercice de « '+t+' ».';
+  return 'Demande-lui de t’expliquer « '+t+' » sans regarder.';
+}
+function alerte(){
+  /* on cherche la seule chose qui mérite l’attention ce soir */
+  var cand=null;
+  ENFANTS.forEach(function(e){
+    var st=statsDe(e.n); if(!st.pr)return;
+    st.fragile.forEach(function(x){
+      var score=(100-x.part)+Math.min(x.j,14)*3;
+      if(!cand||score>cand.score)cand={nom:e.n,c:e.c,f:x.f,part:x.part,j:x.j,score:score};
+    });
+  });
+  if(cand)return '<div class="alerte" style="border-color:'+cand.c+'"><b>'+esc(cand.nom)+' : '
+    +esc(cand.f.titre)+' est à revoir.</b><span>'+cand.part+' % au dernier essai'
+    +(cand.j<900?', il y a '+cand.j+' j':'')+'.</span><span class="dire">\u{1F4AC} '+phraseADire(cand.f)+'</span></div>';
+  var rien=ENFANTS.filter(function(e){return !statsDe(e.n).pr;}).length;
+  if(rien===ENFANTS.length)return '<div class="alerte"><b>Personne n’a encore ouvert le classeur ici.</b>'
+    +'<span>Les scores restent sur l’appareil de chacun.</span></div>';
+  return '<div class="alerte ok"><b>Rien d’urgent ce soir.</b><span>Tout ce qui a été travaillé est encore frais.</span></div>';
+}
+function vueSuivi(){
+  stopVoix();
+  var h=retour('#qui','Retour')+'<div class="hero"><h1>Le suivi</h1><p>Ce qui s’est passé sur cet appareil.</p></div>';
+  h+=alerte();
+  h+='<div class="suivil">';
+  ENFANTS.forEach(function(e){
+    var st=statsDe(e.n), pr=st.pr;
+    h+='<div class="sc"><div class="tete"><span class="av" style="background:'+e.c+'">'+e.n.charAt(0)+'</span><b>'+e.n+'</b></div>';
+    if(!pr){h+='<p class="rien">Pas encore ouvert sur cet appareil.</p></div>';return;}
+    h+='<p class="quand">'+(pr.jour===jour()
+      ? '✅ A travaillé aujourd’hui'
+      : (pr.jour? 'Dernière fois : il y a '+joursDepuis(pr.jour)+' j' : 'Pas encore commencé'))
+      +((pr.flamme||0)>0? '  •  \u{1F525} '+pr.flamme+' semaine'+((pr.flamme>1)?'s':'')+' de suite':'')+'</p>';
+    if(st.acquis.length){
+      var meil=st.acquis.slice().sort(function(a,b){return b.part-a.part;})[0];
+      h+='<p class="bravo">✅ <b>'+esc(meil.f.titre)+'</b> est solide : '+meil.part+' %.</p>';
+    }
+    if(st.fragile.length){
+      h+='<div class="arev"><b>À revoir</b><ul>';
+      st.fragile.slice(0,3).forEach(function(x){
+        h+='<li>'+esc(x.f.titre)+' : <b>'+x.part+' %</b>'+(x.j<900?' (il y a '+x.j+' j)':'')+'</li>';});
+      if(st.fragile.length>3)h+='<li>et '+(st.fragile.length-3)+' autre'+(st.fragile.length>4?'s':'')+'</li>';
+      h+='</ul></div>';
+    }
+    h+=barre3(st);
+    if(st.jamais.length)h+='<p class="rab">○ '+st.jamais.length+' chapitre'+(st.jamais.length>1?'s':'')+' pas encore ouvert'+(st.jamais.length>1?'s':'')+'.</p>';
+    if(!st.fragile.length&&st.acquis.length&&!st.jamais.length)h+='<p class="rab">✅ Tout est acquis.</p>';
+    h+='</div>';
+  });
+  h+='</div>';
+  APP.innerHTML=h;
+  brancherRetour();
+}
+var BADGES=[
+ {id:'depart', em:'\u{1F331}', nom:'Premier QCM',        test:function(p){return p.qcm>=1;}},
+ {id:'parfait',em:'\u{1F3AF}', nom:'Sans faute',         test:function(p){return p.parfaits>=1;}},
+ {id:'cinq',   em:'\u2B50',    nom:'5 QCM faits',        test:function(p){return p.qcm>=5;}},
+ {id:'f3',     em:'\u{1F525}', nom:'3 semaines de suite',test:function(p){return (p.flamme||0)>=3;}},
+ {id:'f7',     em:'\u{1F3C6}', nom:'2 mois d\'affilée',  test:function(p){return (p.flamme||0)>=8;}},
+ {id:'cent',   em:'\u{1F48E}', nom:'1000 points',        test:function(p){return p.pts>=1000;}}
+];
+function vide(){return {pts:0,flamme:0,flammes:0,jour:'',defi:'',qcm:0,parfaits:0,badges:[],fiches:{},ech:1,sem:'',joursSem:0};}
+/* identifiant de semaine : lundi comme premier jour */
+function semaine(dec){
+  var d=new Date(); if(dec)d.setDate(d.getDate()+dec*7);
+  var j=(d.getDay()+6)%7; d.setDate(d.getDate()-j);
+  return d.getFullYear()+'-S'+('0'+(d.getMonth()+1)).slice(-2)+('0'+d.getDate()).slice(-2);
+}
+/* reprise : ce que chacun avait déjà gagné avant que son téléphone n'efface tout.
+   un profil neuf repart de là, jamais de zéro, et le rattrapage ne s'y rejoue pas. */
+var REPRISE={
+ 'Sacha':{pts:4200,flammes:20,qcm:12,parfaits:3},
+ 'Louka':{pts:3000,flammes:15,qcm:8,parfaits:2},
+ 'Lou'  :{pts:1100,flammes:7, qcm:4, parfaits:1}
+};
+function neuf(){
+  var v=vide(), r=REPRISE[QUI];
+  if(r)for(var k in r)v[k]=r[k];
+  v.v2=1; v.v3=1; v.v4=1; v.v5=1;
+  return v;
+}
+function lire(){try{var r=localStorage.getItem(CLE());if(!r)return neuf();
+ var p=JSON.parse(r); if(!p||typeof p!=='object'||Array.isArray(p))return vide();
+ var v=vide();
+ for(var k in v){
+   var bon=(p[k]!==null && typeof p[k]===typeof v[k] && Array.isArray(p[k])===Array.isArray(v[k]));
+   if(!bon)p[k]=v[k];
+ }
+ return p;}catch(e){return vide();}}
+function ecrire(p){try{localStorage.setItem(CLE(),JSON.stringify(p));}catch(e){}}
+function jour(dec){var d=new Date();if(dec)d.setDate(d.getDate()+dec);
+ return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2);}
+function joursDepuis(s){if(!s)return 9999;
+ var a=new Date(s+'T00:00:00'),b=new Date(jour()+'T00:00:00');
+ return Math.round((b-a)/86400000);}
+
+/* repetition espacee : rate -> demain, moyen -> 3 jours, reussi -> 7 jours */
+function delai(part){ return part>=0.95 ? 14 : (part>=0.9 ? 7 : (part>=0.7 ? 3 : 1)); }
+/* niveau d'une question : 0 = ratee, 1..4 = reussie n fois de suite */
+function niveauQ(p,fid,qi){
+  var f=p.fiches[fid]; if(!f||!f.q)return -1;           // -1 = jamais vue
+  var v=f.q[qi]; return (typeof v==='number')?v:-1;
+}
+function majQ(fid,qi,bon){
+  var p=lire(), f=p.fiches[fid]||{meilleur:0,fois:0,total:0};
+  f.q=f.q||{};
+  var v=(typeof f.q[qi]==='number')?f.q[qi]:0;
+  f.q[qi]= bon ? Math.min(4,v+1) : 0;
+  p.fiches[fid]=f; ecrire(p);
+}
+/* points de priorite : plus c'est bas, plus ca doit revenir */
+function prioriteQ(n){ return n<0 ? 1 : n; }
+/* suivi du vocabulaire, mot par mot */
+function niveauV(p,fid,mot){
+  var f=p.fiches[fid]; if(!f||!f.v)return -1;
+  var v=f.v[mot]; return (typeof v==='number')?v:-1;
+}
+function majV(fid,mot,bon){
+  var p=lire(), f=p.fiches[fid]||{meilleur:0,fois:0,total:0};
+  f.v=f.v||{};
+  var v=(typeof f.v[mot]==='number')?f.v[mot]:0;
+  f.v[mot]= bon ? Math.min(4,v+1) : 0;
+  p.fiches[fid]=f; ecrire(p);
+}
+
+/* ----- fabrique des questions de vocabulaire a partir du champ "vocab" ----- */
+function questionsVocab(d, fid, meta, nomLangue){
+  var groupes=Array.isArray(d.vocab)?d.vocab:[];
+  if(!groupes.length && Array.isArray(d.lexique) && d.lexique.length)
+    groupes=[[d.titre,'',d.lexique.map(function(e){return [e[0],e[1]];})]];
+  var tous=[];
+  groupes.forEach(function(gr){(gr[2]||[]).forEach(function(pa){
+    if(pa && pa[0] && pa[1]) tous.push({mot:pa[0], trad:pa[1], gr:gr[0]||''});});});
+  if(tous.length<4)return [];
+
+  /* le nombre de propositions change d'une question à l'autre : trois le plus
+     souvent, quatre parfois, deux de temps en temps. Toujours la même grille,
+     c'est la grille qu'on apprend, pas le mot. */
+  function distracteurs(cible, champ, combien){
+    var mm=tous.filter(function(x){return x.gr===cible.gr && x[champ]!==cible[champ];});
+    if(mm.length<combien)mm=mm.concat(tous.filter(function(x){return x.gr!==cible.gr && x[champ]!==cible[champ];}));
+    var vus={}, out=[];
+    melange(mm).forEach(function(x){
+      if(out.length>=combien)return;
+      var v=x[champ]; if(vus[v])return; vus[v]=1; out.push(v);});
+    return out;
+  }
+  /* relier quatre mots d'un même thème : c'est quatre questions en une,
+     et il faut vraiment les connaître pour ne pas se tromper. */
+  function questionAssoc(groupe){
+    var dedans=tous.filter(function(x){return x.gr===groupe;});
+    if(dedans.length<4)return null;
+    var pris=[], vusG={}, vusD={};
+    melange(dedans.slice()).forEach(function(x){
+      if(pris.length>=4)return;
+      if(vusG[x.mot]||vusD[x.trad])return;
+      vusG[x.mot]=1; vusD[x.trad]=1;
+      pris.push([x.mot, x.trad]);
+    });
+    if(pris.length<4)return null;
+    return {q:{t:'assoc', q:'Relie chaque mot à sa traduction.', g:pris,
+               e:'Thème : '+groupe+'.'}, vkey:'assoc:'+groupe};
+  }
+
+  var items=[];
+  /* une question à relier par thème assez fourni */
+  var themes={}, ordreThemes=[];
+  tous.forEach(function(w){ if(!themes[w.gr]){themes[w.gr]=0;ordreThemes.push(w.gr);} themes[w.gr]++; });
+  ordreThemes.forEach(function(g){
+    if(themes[g]<6)return;
+    var qa=questionAssoc(g);
+    if(qa)items.push(qa);
+  });
+  tous.forEach(function(w){
+    var versFr = Math.random()<0.5;
+    var r=Math.random();
+    var combien = (r<0.18)?2:((r<0.72)?3:3);   /* 3 ou 4 propositions en tout */
+    if(r>=0.72)combien=3;
+    var bonne, opts, enonce, expl;
+    if(versFr){
+      bonne=w.trad; opts=distracteurs(w,'trad',combien);
+      enonce='Que veut dire « '+w.mot+' » ?';
+    } else {
+      bonne=w.mot; opts=distracteurs(w,'mot',combien);
+      enonce='Comment dit-on « '+w.trad+' » en '+nomLangue+' ?';
+    }
+    if(opts.length<2)return;
+    expl='« '+w.mot+' » veut dire « '+w.trad+' ».'+(w.gr?' Thème : '+w.gr+'.':'');
+    var o=opts.concat([bonne]);
+    items.push({q:{t:'qcm', q:enonce, o:o, r:o.length-1, e:expl}, vkey:w.mot});
+  });
+  return items;
+}   // ratee (0) d'abord, puis jamais vue (1), puis acquises
+function etat(p,id){
+  var f=p.fiches[id];
+  /* répondre à un mini-test crée une entrée sans date ni score : le chapitre a été lu,
+     pas révisé. Il n'entre dans le cycle de révision qu'après un vrai test terminé,
+     sinon il apparaîtrait « à réviser » une seconde après avoir été ouvert. */
+  if(!f || !f.total || !f.date) return {code:'neuf', libelle:'Jamais fait'};
+  var dern=(typeof f.dernier==='number')?f.dernier:f.meilleur;
+  var part=f.total?dern/f.total:0;
+  var attendu=delai(part), passe=joursDepuis(f.date);
+  if(passe>=attendu) return {code:'du', libelle:'À réviser', f:f};
+  return {code:'ok', libelle:(passe===0?"Revu aujourd'hui":'Revu il y a '+passe+' j'), f:f, dans:attendu-passe};
+}
+function aReviser(p){
+  return MAN.fiches.filter(function(f){var e=etat(p,f.id);return e.code==='du';});
+}
+/* la flamme s'allume dès qu'on ouvre le classeur, pas seulement quand un QCM se termine */
+function marquerVisite(p){
+  var seul=!p; if(seul)p=lire();
+  /* rattrapage unique. les flammes n'existaient pas avant : on les reconstitue
+     depuis le travail déjà fait sur ce téléphone, un test fait = une flamme,
+     un sans-faute = une de plus. et quel que soit le barème qu'a connu ce
+     téléphone, les étoiles atterrissent toutes sur l'échelle finale. */
+  if(!p.v4){
+    if(!p.v2){
+      p.flammes=(p.flammes||0)+(p.qcm||0)+(p.parfaits||0);
+      p.pts=(p.pts||0)*10;
+    } else if(p.v3){
+      p.pts=(p.pts||0)*10;
+    }
+    p.v2=1; p.v3=1; p.v4=1;
+    if(seul)ecrire(p);
+  }
+  /* l'échelle des rangs a changé : on remet chacun au plancher qui lui revient.
+     ça ne fait que monter, jamais descendre, et seulement une fois. */
+  if(!p.v5){
+    var rep=REPRISE[QUI];
+    if(rep && (p.pts||0)<rep.pts) p.pts=rep.pts;
+    if(rep && (p.flammes||0)<rep.flammes) p.flammes=rep.flammes;
+    p.v5=1;
+    if(seul)ecrire(p);
+  }
+  var sa=semaine();
+  if(p.sem!==sa){ p.flamme=(p.sem===semaine(-1))?(p.flamme||0)+1:1; p.sem=sa; p.joursSem=0; p.jour=''; }
+  if(p.jour!==jour()){ p.joursSem=(p.joursSem||0)+1; p.jour=jour(); p.flammes=(p.flammes||0)+1; }
+  if(seul){
+    BADGES.forEach(function(b){if(p.badges.indexOf(b.id)<0&&b.test(p))p.badges.push(b.id);});
+    ecrire(p);
+  }
+  return p;
+}
+/* le barème. une bonne réponse vaut 10 étoiles. un bonus de fin de test
+   récompense le niveau atteint, et il est atteignable tous les soirs,
+   contrairement à l'ancien tout-ou-rien qui ne tombait presque jamais.
+   à partir du 4e QCM du jour les étoiles sont divisées par deux : réviser
+   rapporte, enchaîner des tests bâclés ne rapporte plus. */
+function bonusTest(score,total){
+  if(!total||total<10)return 0;
+  if(score===total)return 100;
+  var part=score/total;
+  if(part>=0.85)return 60;
+  if(part>=0.70)return 30;
+  return 0;
+}
+function enregistrer(id,score,total,estDefi,mult,serie,champion){
+  var p=lire(), e0=p.pts||0, pal0=palier(e0), flash=((mult||1)>1)&&!champion;
+  var gagne=Math.round(score*10*(mult||1)), bonus=0, moitie=false;
+  var jetonNeuf=0;
+  if(champion){
+    /* trois questions dures, points doublés, et une prime si tout est juste */
+    if(score===total&&total>0){bonus=50;gagne+=50;}
+    p.champions=(p.champions||0)+1;
+    if(score===total&&total>0)p.championsParfaits=(p.championsParfaits||0)+1;
+    /* une manche champion terminée, quel que soit le score : c'est d'avoir osé qui compte */
+    jetonNeuf=gagnerJeton(p,'champion');
+  } else if(flash){
+    /* le défi flash compte une fois par jour. On peut le rejouer autant qu'on veut,
+       pour s'entraîner, mais les étoiles ne tombent plus : sinon il suffit de
+       refaire trois questions faciles en boucle pour monter de rang. */
+    var dejaFait=(p.x2===jour());
+    p.x2=jour();
+    if(dejaFait){ gagne=Math.round(gagne*0.15); bonus=0; moitie=true; }
+    else if(score===total&&total>0){bonus=20;gagne+=20;}
+  } else {
+    bonus=bonusTest(score,total); gagne+=bonus;
+    if(total>=10){
+      if(p.qjour!==jour()){p.qjour=jour();p.nqcm=0;}
+      p.nqcm=(p.nqcm||0)+1;
+      if(p.nqcm>3){gagne=Math.floor(gagne/2);bonus=Math.floor(bonus/2);moitie=true;}
+    }
+  }
+  /* le bonus de série, gagné question par question pendant le test */
+  /* deux tests dans la même journée : un jeton aussi */
+  if(!champion && !flash){
+    if(p.tjour!==jour()){p.tjour=jour();p.ntests=0;}
+    p.ntests=(p.ntests||0)+1;
+    if(p.ntests===2)jetonNeuf=gagnerJeton(p,'deux tests');
+  }
+  var bs=(serie&&serie.bonus)||0;
+  gagne+=bs;
+  var record=false;
+  if(serie&&serie.max>(p.serieRecord||0)){ record=(p.serieRecord||0)>0 && serie.max>=3; p.serieRecord=serie.max; }
+  p.pts=(p.pts||0)+gagne; p.qcm+=1; if(score===total&&total>0)p.parfaits+=1;
+  marquerVisite(p);
+  if(estDefi){p.defi=jour();}
+  if(id){
+    var f=p.fiches[id]||{meilleur:0,fois:0};
+    f.fois+=1; if(score>f.meilleur)f.meilleur=score; f.total=total; f.date=jour(); f.dernier=score;
+    p.fiches[id]=f;
+  }
+  var neufs=[];
+  BADGES.forEach(function(b){if(p.badges.indexOf(b.id)<0&&b.test(p)){p.badges.push(b.id);neufs.push(b);}});
+  ecrire(p);
+  return {gagne:gagne,bonus:bonus,bonusSerie:bs,record:record,moitie:moitie,neufs:neufs,p:p,avant:e0,
+          jeton:jetonNeuf,
+          palierNeuf:palier(p.pts)>pal0};
+}
+/* corriger ses erreurs est l'étape qui fait le plus progresser : elle rapporte.
+   plafonné à 50 pour qu'on ne gagne pas plus en ratant tout exprès. */
+function enregistrerReprise(corrigees){
+  var p=lire(), e0=p.pts||0, pal0=palier(e0);
+  var gagne=Math.min(corrigees,5)*10;
+  p.pts=(p.pts||0)+gagne;
+  marquerVisite(p);
+  var neufs=[];
+  BADGES.forEach(function(b){if(p.badges.indexOf(b.id)<0&&b.test(p)){p.badges.push(b.id);neufs.push(b);}});
+  ecrire(p);
+  return {gagne:gagne,neufs:neufs,p:p,avant:e0,palierNeuf:palier(p.pts)>pal0};
+}
+
+function majApresReprise(id){
+  var p=lire(), f=p.fiches[id];
+  if(!f||!f.total)return;
+  f.dernier=f.total; if(f.meilleur<f.total)f.meilleur=f.total; f.date=jour();
+  p.fiches[id]=f; ecrire(p);
+}
+
+/* ================= TAILLE DU TEXTE ================= */
+function appliquerEch(){var p=lire();document.documentElement.style.setProperty('--ech',p.ech||1);}
+/* chacun choisit sa couleur de fond : id, nom, fond, carte, trait */
+/* id, nom, fond, carte, trait, couleur vive, fond de la couleur vive */
+var THEMES=[
+ ['creme','Crème','#FBF3E4','#FFFCF6','#E3DCCE','#7C5CBF','#F0EAFB'],
+ ['ciel','Ciel','#EAF2FB','#FBFDFF','#D2E0F0','#2E6FD9','#DDE9FA'],
+ ['menthe','Menthe','#E9F5EE','#F8FDFA','#CDE4D7','#0B8A4D','#D8F0E3'],
+ ['lavande','Lavande','#F0EBF9','#FCFAFF','#DCD1EF','#7C3AED','#E9E0FC'],
+ ['peche','Pêche','#FDEDE6','#FFF9F6','#F1D8CB','#D9601F','#FBE0D1'],
+ ['rose','Rose','#FCEBF2','#FFF8FB','#F0D2E0','#C9357A','#FBDCEA'],
+ ['sable','Sable','#F4F1E8','#FDFCF8','#DFDACB','#9A7628','#F0E6CE']
+];
+function themeDe(p){
+  var id=p.theme||'creme';
+  return THEMES.filter(function(x){return x[0]===id;})[0]||THEMES[0];
+}
+function appliquerTheme(){
+  var t=themeDe(lire()), r=document.documentElement.style;
+  r.setProperty('--fond',t[2]); r.setProperty('--carte',t[3]); r.setProperty('--trait',t[4]);
+  r.setProperty('--vif',t[5]); r.setProperty('--viff',t[6]);
+}
+function choisirTheme(id){var p=lire();p.theme=id;ecrire(p);appliquerTheme();router();}
+function changerEch(d){var p=lire();p.ech=Math.min(1.5,Math.max(0.85,Math.round(((p.ech||1)+d)*100)/100));ecrire(p);appliquerEch();}
+function reglages(){
+  return '<div class="reglages"><button class="mini" id="eMoins">A &minus;</button>'
+   +'<button class="mini" id="ePlus">A +</button></div>';
+}
+function brancherReglages(){
+  var a=document.getElementById('eMoins'), b=document.getElementById('ePlus');
+  if(a)a.onclick=function(){changerEch(-0.1);};
+  if(b)b.onclick=function(){changerEch(0.1);};
+}
+
+/* ================= LECTURE A VOIX HAUTE ================= */
+var VOIX=('speechSynthesis' in window);
+var SIECLES={'I':'premier','II':'deuxième','III':'troisième','IV':'quatrième','V':'cinquième',
+'VI':'sixième','VII':'septième','VIII':'huitième','IX':'neuvième','X':'dixième','XI':'onzième',
+'XII':'douzième','XIII':'treizième','XIV':'quatorzième','XV':'quinzième','XVI':'seizième',
+'XVII':'dix-septième','XVIII':'dix-huitième','XIX':'dix-neuvième','XX':'vingtième','XXI':'vingt-et-unième'};
+
+function pourLaVoix(t){
+  t=t.replace(/\s*[\u2190-\u21FF\u27A1\u279E\u27F6]\s*/g,', ');
+  t=t.replace(/[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}\u{FE0F}\u{2B00}-\u{2BFF}]/gu,' ');
+  t=t.replace(/\b([IVX]+)(?:e|er|ème)\s*(s\.|siècles?)/g,function(m,r,s2){
+    var k=SIECLES[r]; return k?(k+' siècle'+(/s$/.test(s2)?'s':'')):m;});
+  t=t.replace(/\b([IVX]+)e\b/g,function(m,r){var k=SIECLES[r.toUpperCase()];return k?k:m;});
+  t=t.replace(/\s*[→➞]\s*/g,', ');
+  t=t.replace(/\s*[•·]\s*/g,'. ');
+  t=t.replace(/(\d)\s*%/g,'$1 pour cent');
+  t=t.replace(/\s*=\s*/g,', c\'est ');
+  t=t.replace(/\s*\/\s*/g,' sur ');
+  t=t.replace(/«\s*/g,'').replace(/\s*»/g,'');
+  t=t.replace(/[«»"“”(){}\[\]]/g,' ');
+  t=t.replace(/\s*&\s*/g,' et ');
+  t=t.replace(/\.{2,}/g,'.');
+  t=t.replace(/\s*:\s*/g,'. ');
+  t=t.replace(/\s*;\s*/g,'. ');
+  t=t.replace(/\s+/g,' ').replace(/\s+([.,!?])/g,'$1');
+  t=t.replace(/([.,!?])\1+/g,'$1');
+  return t.trim();
+}
+
+function langue(code){ return code==='ANG'?'en-GB':(code==='ESP'?'es-ES':'fr-FR'); }
+/* matieres qui servent toute l'annee : elles nourrissent le defi quotidien */
+var CUMUL=['ANG','ESP','MATH','FR'];
+function couleurMat(code){
+  var m=(MAN.matieres||[]).filter(function(x){return x.code===code;})[0];
+  return (m&&m.couleur)||'#6B655C';
+}
+function nomMat(code){
+  var m=(MAN.matieres||[]).filter(function(x){return x.code===code;})[0];
+  return m?m.nom:code;
+}
+function estCumul(code){
+  var m=(MAN.matieres||[]).filter(function(x){return x.code===code;})[0];
+  if(m && typeof m.cumul==='boolean')return m.cumul;
+  return CUMUL.indexOf(code)>=0;
+}
+
+function stopVoix(){try{speechSynthesis.cancel();}catch(e){}
+  document.querySelectorAll('[data-actif="1"]').forEach(function(b){
+    b.classList.remove('on');b.dataset.actif='';
+    b.innerHTML=b.classList.contains('dis')?'🔊':'🔊 Écouter';});}
+
+function dire(texte,bouton,lang){
+  if(!VOIX)return;
+  try{
+    var relance = !(bouton && bouton.dataset.actif==='1');
+    stopVoix();
+    if(!relance) return;
+    var u=new SpeechSynthesisUtterance(pourLaVoix(texte));
+    u.lang=lang||'fr-FR'; u.rate=(u.lang==='fr-FR')?0.92:0.82;
+    if(bouton){var pet=bouton.classList.contains('dis');
+      bouton.classList.add('on');bouton.dataset.actif='1';bouton.innerHTML=pet?'⏸':'⏸ Arrêter';
+      u.onend=function(){bouton.classList.remove('on');bouton.dataset.actif='';
+        bouton.innerHTML=pet?'🔊':'🔊 Écouter';};
+      u.onerror=u.onend;}
+    speechSynthesis.speak(u);
+  }catch(e){}
+}
+var LANGUE_COURANTE='fr-FR';
+function boutonLire(){return (VOIX && LANGUE_COURANTE==='fr-FR')?'<button class="lire">🔊 Écouter</button>':'';}
+function brancherLecture(lang){
+  /* les blocs sont redigés en francais : on les lit en francais.
+     En langues, pas de lecture vocale : la voix du navigateur n.est pas fiable. */
+  APP.querySelectorAll('.lire').forEach(function(b){
+    b.onclick=function(ev){ev.stopPropagation();
+      var sec=b.closest('section')||b.closest('header');
+      var clone=sec.cloneNode(true);
+      clone.querySelectorAll('button, .aide, .qtype, .fil, .consigne, .test .def').forEach(function(n){n.remove();});
+      clone.querySelectorAll('br').forEach(function(n){n.replaceWith(document.createTextNode('. '));});
+      clone.querySelectorAll('li, p, .date, .carte, .bloc').forEach(function(n){n.insertAdjacentText('beforeend','. ');});
+      dire(clone.textContent, b, 'fr-FR');};
+  });
+}
+
+/* ================= INTERROS A VENIR ================= */
+var MOISCOURT=['janv.','févr.','mars','avril','mai','juin','juil.','août','sept.','oct.','nov.','déc.'];
+var JOURSEM=['dimanche','lundi','mardi','mercredi','jeudi','vendredi','samedi'];
+function joursAvant(s){
+  if(!s)return null;
+  var a=new Date(s+'T00:00:00'), b=new Date(jour()+'T00:00:00');
+  if(isNaN(a.getTime()))return null;
+  return Math.round((a-b)/86400000);
+}
+/* rend null si la date est passee ou absente */
+/* Ce qu'il y a à faire, dit avec les mots du cahier de texte.
+   Une interro et un devoir à apprendre, ce n'est pas la même chose : on ne dit
+   "prépare ton interro" que quand c'en est une. Le champ `consigne` du manifeste
+   reprend mot pour mot ce qu'a écrit le prof, et il prime sur tout le reste. */
+function consigneDe(f, k){
+  if(f && f.consigne) return f.consigne.replace('{quand}', k?k.q:'');
+  var quand = k ? k.q : '';
+  if(f && f.type==='devoir') return 'Révise ' + (f.court?('« '+f.court+' »'):'cette leçon') + ' ' + quand;
+  return 'Prépare ton interro ' + quand;
+}
+function quandInterro(s){
+  var n=joursAvant(s); if(n===null||n<0)return null;
+  /* l'interro du jour a eu lieu : à partir de 17 h elle ne compte plus,
+     ce qui doit remonter en tête, c'est celle de demain */
+  if(n===0 && new Date().getHours()>=17) return null;
+  var d=new Date(s+'T00:00:00');
+  var q = (n===0) ? "aujourd'hui" : ((n===1) ? 'demain'
+        : JOURSEM[d.getDay()]+' '+d.getDate()+' '+MOISCOURT[d.getMonth()]);
+  return {n:n, q:q};
+}
+/* l'interro la plus proche d'une matiere */
+function interroMat(code){
+  var best=null;
+  MAN.fiches.forEach(function(f){
+    if(f.matiere!==code)return;
+    var k=quandInterro(f.eval); if(!k)return;
+    if(!best||k.n<best.n)best={n:k.n,q:k.q,f:f};
+  });
+  return best;
+}
+/* « C'est fait ». Une case par chapitre, cochée pour la journée.
+   Le lendemain elle se vide : réviser hier ne dispense pas de réviser aujourd'hui. */
+function estFait(p,id){
+  var f=p.fiches&&p.fiches[id];
+  return !!(f && f.faitLe===jour());
+}
+var BRAVO_FAIT=['Tu vas gérer.','Tu vas tout déchirer.','C\'est dans la poche.',
+                'Tu es au top.','Prêt, et bien prêt.','Tu peux dormir tranquille.',
+                'Ça, c\'est réglé.','Tu l\'as dans la tête.'];
+function motFait(id){
+  var n=0,i; for(i=0;i<id.length;i++)n+=id.charCodeAt(i);
+  return BRAVO_FAIT[(n+(new Date()).getDate())%BRAVO_FAIT.length];
+}
+function basculerFait(id){
+  var p=lire();
+  var f=p.fiches[id]||{meilleur:0,fois:0};
+  if(f.faitLe===jour()){ f.faitLe=''; }
+  else { f.faitLe=jour(); }
+  p.fiches[id]=f; ecrire(p);
+  return f.faitLe===jour();
+}
+function caseFaite(id,fait){
+  return '<button type="button" class="kase'+(fait?' ok':'')+'" data-k="'+id+'" '
+   +'aria-label="'+(fait?'fait':'pas encore fait')+'">'+(fait?'✓':'')+'</button>';
+}
+function dusMat(code,p){
+  return MAN.fiches.filter(function(f){
+    return f.matiere===code && etat(p,f.id).code==='du';}).length;
+}
+
+/* ================= LE MOT DU JOUR ================= */
+var VERSION='14';
+var CITATIONS=[["Tombe sept fois, relève-toi huit.","Proverbe japonais"],["Petit à petit, l'oiseau fait son nid.","Proverbe français"],["C'est en forgeant qu'on devient forgeron.","Proverbe français"],["Un voyage de mille lieues commence par un premier pas.","Lao Tseu"],["Peu importe la lenteur, tant que tu ne t'arrêtes pas.","Confucius"],["On ne doit rien craindre dans la vie, seulement comprendre.","Marie Curie"],["Je n'ai pas échoué. J'ai trouvé des façons qui ne marchent pas.","Thomas Edison"],["La chance ne sourit qu'aux esprits préparés.","Louis Pasteur"],["Ce que l'on conçoit bien s'énonce clairement.","Nicolas Boileau"],["Goutte à goutte, l'eau creuse la pierre.","Proverbe latin"],["Celui qui déplace la montagne commence par les petites pierres.","Proverbe chinois"],["Mieux vaut allumer une bougie que maudire l'obscurité.","Proverbe chinois"],["Qui veut voyager loin ménage sa monture.","Proverbe français"],["Le découragement est la seule faute.","Georges Bernanos"],["Une difficulté est une lumière. Une difficulté insurmontable est un soleil.","Paul Valéry"],["Patience et longueur de temps font plus que force ni que rage.","Jean de La Fontaine"],["Rien ne sert de courir, il faut partir à point.","Jean de La Fontaine"],["À cœur vaillant rien d'impossible.","Devise de Jacques Cœur"],["Chaque jour est une petite vie.","Sénèque"],["Ce n'est pas parce que c'est difficile qu'on n'ose pas.","Sénèque"],["C'est parce qu'on n'ose pas que c'est difficile.","Sénèque"],["Il n'y a pas de vent favorable pour qui ne sait où il va.","Sénèque"],["Deviens ce que tu es.","Pindare"],["Connais-toi toi-même.","Inscription du temple de Delphes"],["Le commencement est la moitié de tout.","Proverbe grec"],["La répétition est la mère de l'apprentissage.","Proverbe latin"],["Il vaut mieux demander deux fois que se tromper une fois.","Proverbe danois"],["Dis-moi et j'oublie. Enseigne-moi et je me souviens.","Benjamin Franklin"],["Ce n'est pas la montagne que l'on conquiert, mais soi-même.","Edmund Hillary"],["Celui qui n'a jamais commis d'erreur n'a jamais rien tenté.","Albert Einstein"],["Tout devrait être rendu aussi simple que possible.","Albert Einstein"],["Celui qui pose une question est bête cinq minutes.","Proverbe chinois"],["Celui qui n'en pose pas le reste toute sa vie.","Proverbe chinois"],["On ne récolte que ce que l'on a semé.","Proverbe français"],["Chaque pas compte, même le plus petit.","Proverbe"],["Les grandes choses se font petit à petit.","Proverbe"],["Un échec n'est qu'un essai qui n'est pas fini.","Proverbe"],["Le travail d'aujourd'hui est le repos de demain.","Proverbe"]];
+/* ton demandé : bienveillance, tolérance, courage, gaieté. Attributions vérifiées. */
+CITATIONS=[["Un sourire ne coûte rien et donne beaucoup.","Proverbe"],["Un mot gentil ne coûte rien et réchauffe longtemps.","Proverbe"],["Seul on va plus vite, ensemble on va plus loin.","Proverbe"],["Il faut tout un village pour élever un enfant.","Proverbe africain"],["Un étranger est un ami qu'on ne connaît pas encore.","Proverbe irlandais"],["La douceur est invincible.","Marc Aurèle, Pensées"],["Chacun appelle barbarie ce qui n'est pas de son usage.","Montaigne, Essais"],["On ne voit bien qu'avec le cœur.","Antoine de Saint-Exupéry"],["Le courage, c'est de chercher la vérité et de la dire.","Jean Jaurès, 1903"],["Le rire est le soleil qui chasse l'hiver du visage humain.","Victor Hugo"],["Qui vit sans folie n'est pas si sage qu'il croit.","La Rochefoucauld"],["Toutes les fleurs de demain sont dans les graines d'aujourd'hui.","Proverbe chinois"],["Une main qui donne reçoit toujours quelque chose.","Proverbe"],["La gaieté est la forme la plus simple de la gentillesse.","Proverbe"],["Mieux vaut allumer une bougie que maudire l'obscurité.","William Watkinson, 1907"],["Celui qui n'a jamais commis d'erreur n'a jamais fait de découverte.","Samuel Smiles, 1859"],["Tombe sept fois, relève-toi huit.","Proverbe japonais"],["Petit à petit, l'oiseau fait son nid.","Proverbe français"],["C'est en forgeant qu'on devient forgeron.","Proverbe français"],["Qui veut voyager loin ménage sa monture.","Proverbe français"],["On ne récolte que ce que l'on a semé.","Proverbe français"],["Goutte à goutte, l'eau creuse la pierre.","Proverbe latin"],["Un voyage de mille li commence sous le pied.","Lao Tseu, Tao Te King"],["Ne crains pas d'avancer lentement. Crains seulement de t'arrêter.","Proverbe chinois"],["Demander, c'est la honte d'un instant. Ne pas demander, la honte d'une vie.","Proverbe japonais"],["Dans les champs de l'observation, le hasard ne favorise que les esprits préparés.","Louis Pasteur, 1854"],["Ce que l'on conçoit bien s'énonce clairement.","Nicolas Boileau"],["Patience et longueur de temps font plus que force ni que rage.","Jean de La Fontaine"],["Rien ne sert de courir, il faut partir à point.","Jean de La Fontaine"],["À cœur vaillant rien d'impossible.","Devise de Jacques Cœur, 1441"],["Ce n'est pas parce que c'est difficile qu'on n'ose pas. C'est parce qu'on n'ose pas que c'est difficile.","Sénèque"],["Il n'y a pas de vent favorable pour qui ne sait où il va.","D'après Sénèque"],["Deviens ce que tu es.","D'après Pindare"],["Connais-toi toi-même.","Temple de Delphes"],["Le commencement est la moitié de tout.","Proverbe grec"],["La répétition est la mère de l'apprentissage.","Proverbe latin médiéval"],["Mieux vaut allumer une bougie que maudire l'obscurité.","William Watkinson, 1907"],["Celui qui n'a jamais commis d'erreur n'a jamais fait de découverte.","Samuel Smiles, 1859"],["Des résultats ? J'en ai beaucoup. Je connais des milliers de choses qui ne marchent pas.","Thomas Edison"],["Avons-nous vaincu un ennemi ? Aucun, sinon nous-mêmes.","George Mallory, 1918"],["Les grandes choses se font petit à petit.","Proverbe"],["Un échec n'est qu'un essai qui n'est pas fini.","Proverbe"],["Le travail d'aujourd'hui est le repos de demain.","Proverbe"],["Chaque pas compte, même le plus petit.","Proverbe"]];
+/* des phrases courtes, connues de tous, bienveillantes. Attributions vérifiées. */
+CITATIONS=[["On ne voit bien qu'avec le cœur.","Saint-Exupéry"],["On a souvent besoin d'un plus petit que soi.","La Fontaine"],["Rien ne sert de courir, il faut partir à point.","La Fontaine"],["Patience et longueur de temps font plus que force ni que rage.","La Fontaine"],["Aide-toi, le Ciel t'aidera.","La Fontaine"],["Il faut cultiver notre jardin.","Voltaire"],["Le rire est le soleil qui chasse l'hiver du visage humain.","Victor Hugo"],["Chacun appelle barbarie ce qui n'est pas de son usage.","Montaigne"],["La douceur est invincible.","Marc Aurèle"],["Connais-toi toi-même.","Temple de Delphes"],["À cœur vaillant rien d'impossible.","Jacques Cœur"],["L'habit ne fait pas le moine.","Proverbe"],["Après la pluie, le beau temps.","Proverbe"],["Tout vient à point à qui sait attendre.","Proverbe"],["Rome ne s'est pas faite en un jour.","Proverbe"],["Petit à petit, l'oiseau fait son nid.","Proverbe"],["C'est en forgeant qu'on devient forgeron.","Proverbe"],["Mieux vaut tard que jamais.","Proverbe"],["L'union fait la force.","Proverbe"],["Qui veut voyager loin ménage sa monture.","Proverbe"],["Un sourire ne coûte rien et donne beaucoup.","Proverbe"],["Seul on va plus vite, ensemble on va plus loin.","Proverbe"],["Un étranger est un ami qu'on ne connaît pas encore.","Proverbe irlandais"],["Il faut tout un village pour élever un enfant.","Proverbe africain"],["Tombe sept fois, relève-toi huit.","Proverbe japonais"],["Ne crains pas d'avancer lentement. Crains seulement de t'arrêter.","Proverbe chinois"],["Toutes les fleurs de demain sont dans les graines d'aujourd'hui.","Proverbe chinois"],["Celui qui n'a jamais commis d'erreur n'a jamais fait de découverte.","Samuel Smiles"],["Mieux vaut allumer une bougie que maudire l'obscurité.","William Watkinson"],["Le courage, c'est de chercher la vérité et de la dire.","Jean Jaurès"]];
+function motDuJour(){
+  var d=new Date(), n=Math.floor((d-new Date(d.getFullYear(),0,0))/86400000);
+  return CITATIONS[n%CITATIONS.length];
+}
+/* les paliers : chaque flamme rapproche du suivant, aucun ne se perd jamais */
+/* nom du rang, emblème, couleur. chaque rang compte 4 paliers. */
+var RANGS=[
+ ['Étincelle','✨','#9B8AA6'],
+ ['Bronze','\u{1F949}','#B87333'],
+ ['Argent','\u{1F948}','#8E9BAA'],
+ ['Or','\u{1F947}','#D99E00'],
+ ['Saphir','\u{1F537}','#2E6FD9'],
+ ['Émeraude','\u{1F49A}','#0F9D58'],
+ ['Rubis','❤️','#D62246'],
+ ['Diamant','\u{1F48E}','#15AABF'],
+ ['Légende','\u{1F451}','#7C3AED'],
+ ['Légende d\'or','\u{1F31F}','#E8A000']
+];
+/* les seuils en étoiles. serrés au début pour accrocher, puis réguliers :
+   une montée de palier toutes les 2 à 4 soirées de révision, toute l'année. */
+var SEUILS=[0,150,350,600, 1000,1500,2200,3000, 4000,5000,6200,7500,
+ 9000,10500,12000,14000, 16000,18000,20000,22000, 24000,26000,28500,31000,
+ 33500,36000,38500,41000, 43500,46000,48500,51000, 53500,56000,58500,61000,
+ 63500,66000,68500,71000];
+var PAS=5000; /* au-delà du dernier palier, une étoile de plus tous les 5000 */
+function palier(e){e=e||0;var i=0;for(var k=0;k<SEUILS.length;k++)if(e>=SEUILS[k])i=k;return i;}
+function rangDe(e){
+  e=e||0;
+  var i=palier(e), r=RANGS[Math.floor(i/4)], suiv=SEUILS[i+1], dernier=(suiv===undefined);
+  var sup=dernier?Math.floor((e-SEUILS[i])/PAS):0;
+  return {i:i, nom:r[0], em:r[1], coul:r[2], pal:(i%4)+1, sup:sup,
+    reste: dernier?(PAS-((e-SEUILS[i])%PAS)):(suiv-e),
+    pc: dernier?(((e-SEUILS[i])%PAS)/PAS):((e-SEUILS[i])/(suiv-SEUILS[i])),
+    suivant: dernier?null:RANGS[Math.floor((i+1)/4)],
+    palSuivant: dernier?null:((i+1)%4)+1};
+}
+function nomComplet(r){return r.nom+' '+r.pal+(r.sup?' +'+r.sup+'⭐':'');}
+/* ================= FÊTES ET ANIMATIONS ================= */
+/* confettis : du pur canvas, rien à charger, et ça s'arrête tout seul */
+function confettis(n){
+  if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  var c=document.createElement('canvas');
+  c.style.cssText='position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:9999';
+  document.body.appendChild(c);
+  var dpr=Math.min(window.devicePixelRatio||1,2), W=c.width=innerWidth*dpr, H=c.height=innerHeight*dpr;
+  var x=null; try{x=c.getContext('2d');}catch(e){}
+  if(!x){if(c.parentNode)c.parentNode.removeChild(c);return;}
+  var COU=['#F2A516','#E8577D','#4C9BE8','#38B06B','#9B5CE0','#FF8A00'], ps=[];
+  for(var i=0;i<(n||80);i++)ps.push({
+    x:Math.random()*W, y:-Math.random()*H*0.4, w:(6+Math.random()*7)*dpr, h:(9+Math.random()*9)*dpr,
+    vy:(2.2+Math.random()*3.4)*dpr, vx:(Math.random()-0.5)*2.4*dpr,
+    a:Math.random()*6.28, va:(Math.random()-0.5)*0.26, c:COU[(Math.random()*COU.length)|0]});
+  var t0=Date.now();
+  (function boucle(){
+    x.clearRect(0,0,W,H);
+    var vivants=0;
+    ps.forEach(function(q){
+      q.y+=q.vy; q.x+=q.vx; q.a+=q.va; q.vy+=0.045*dpr;
+      if(q.y<H+40*dpr)vivants++;
+      x.save(); x.translate(q.x,q.y); x.rotate(q.a); x.fillStyle=q.c;
+      x.fillRect(-q.w/2,-q.h/2,q.w,q.h); x.restore();
+    });
+    if(vivants&&Date.now()-t0<5000)requestAnimationFrame(boucle);
+    else if(c.parentNode)c.parentNode.removeChild(c);
+  })();
+}
+/* ---- la fête. Tout est en canvas, rien à charger, tout s'arrête seul.
+   Les enfants ont un TDAH : une célébration dure deux secondes, pas plus,
+   et elle ne bloque jamais le bouton suivant. ---- */
+function sobre(){return window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;}
+function vibrer(motif){try{if(navigator.vibrate)navigator.vibrate(motif);}catch(e){}}
+
+function toileFete(duree){
+  var c=document.createElement('canvas');
+  c.style.cssText='position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:9999';
+  document.body.appendChild(c);
+  var dpr=Math.min(window.devicePixelRatio||1,2);
+  c.width=innerWidth*dpr; c.height=innerHeight*dpr;
+  var ctx=null; try{ctx=c.getContext('2d');}catch(e){}
+  /* pas de canvas : on renonce à la fête, jamais à la question suivante */
+  if(!ctx){ if(c.parentNode)c.parentNode.removeChild(c); return null; }
+  return {c:c, x:ctx, W:c.width, H:c.height, dpr:dpr, t0:Date.now(), duree:duree||2600};
+}
+function finToile(f){ if(f.c.parentNode)f.c.parentNode.removeChild(f.c); }
+
+/* ---- L'EMBRASEMENT ----
+   Le sans-faute doit se voir depuis l'autre bout de la pièce.
+   Quatre couches : un éclair, une secousse, un vrai mur de feu qui monte
+   du bas de l'écran, et une pluie de braises sur toute la hauteur.
+   Les confettis et les ballons passent par-dessus, ils ne sont pas remplacés. */
+
+function eclair(){
+  if(sobre())return;
+  var d=document.createElement('div');
+  d.style.cssText='position:fixed;inset:0;z-index:9997;pointer-events:none;'
+   +'background:radial-gradient(circle at 50% 80%,rgba(255,240,200,.95),rgba(255,120,0,.6) 45%,rgba(255,60,0,0) 75%);'
+   +'animation:flash .5s ease-out forwards';
+  document.body.appendChild(d);
+  setTimeout(function(){if(d.parentNode)d.parentNode.removeChild(d);},520);
+}
+function secousse(ms){
+  if(sobre())return;
+  /* surtout pas sur <body> : un transform sur body rend les toiles en
+     position:fixed relatives au contenu, et le feu ne touche plus le bas de l'écran. */
+  var z=document.getElementById('app')||document.body.firstElementChild;
+  if(!z)return;
+  z.classList.add('secoue');
+  setTimeout(function(){z.classList.remove('secoue');}, ms||620);
+}
+
+/* le mur de feu : des langues de flamme dessinées colonne par colonne,
+   plus des braises qui montent jusqu'en haut de l'écran */
+function flammes(force){
+  if(sobre())return;
+  var f=toileFete(3400); if(!f)return;
+  var F=(force||1);
+  var W=f.W, H=f.H, dpr=f.dpr, x=f.x;
+  var nbCol=Math.max(11, Math.round(W/(42*dpr)));
+  var cols=[];
+  for(var i=0;i<nbCol;i++)cols.push({ph:Math.random()*6.28, vit:0.9+Math.random()*1.5, amp:0.55+Math.random()*0.75});
+  var braises=[], nb=Math.round(150*F);
+  for(var j=0;j<nb;j++)braises.push({
+    x:Math.random()*W, y:H+Math.random()*H*0.5,
+    r:(1.6+Math.random()*3.4)*dpr, vy:-(3+Math.random()*7.5)*dpr,
+    ph:Math.random()*6.28, vie:0, max:90+Math.random()*90});
+  var t=0;
+  (function b(){
+    t++;
+    x.clearRect(0,0,W,H);
+    x.globalCompositeOperation='lighter';
+
+    /* le mur de feu, qui monte très haut au début puis retombe */
+    var age=(Date.now()-f.t0)/f.duree;
+    var puissance=(age<0.18? age/0.18 : Math.max(0,1-(age-0.18)/0.82));
+    var hautMax=H*(0.42+0.40*F)*puissance;
+    var lg=W/nbCol;
+    /* deux passes : une large et sombre derrière, une étroite et brûlante devant.
+       Les langues se chevauchent, sinon ça fait un peigne et pas un feu. */
+    for(var passe=0;passe<2;passe++){
+      var large=(passe===0);
+      for(var i=0;i<nbCol;i++){
+        var c=cols[i];
+        var ondul=0.62+0.38*Math.sin(t*0.11*c.vit+c.ph)+0.14*Math.sin(t*0.27+c.ph*2.3);
+            var ht=hautMax*(0.66+c.amp*0.34)*ondul*(large?0.82:1);
+        var cx=i*lg+lg/2+Math.sin(t*0.06+c.ph)*lg*0.22;
+        var dx=lg*(large?2.3:1.35)*(0.75+c.amp*0.35);
+        var g=x.createLinearGradient(0,H,0,H-ht);
+        if(large){
+          g.addColorStop(0,'rgba(255,170,40,.55)');
+          g.addColorStop(0.5,'rgba(255,90,0,.34)');
+          g.addColorStop(1,'rgba(180,20,0,0)');
+        } else {
+          g.addColorStop(0,'rgba(255,255,235,.98)');
+          g.addColorStop(0.14,'rgba(255,230,130,.95)');
+          g.addColorStop(0.38,'rgba(255,150,10,.8)');
+          g.addColorStop(0.7,'rgba(255,70,0,.45)');
+          g.addColorStop(1,'rgba(190,15,0,0)');
+        }
+        x.fillStyle=g;
+        x.beginPath();
+        x.moveTo(cx-dx,H+2);
+        x.bezierCurveTo(cx-dx*0.92, H-ht*0.52,
+                        cx-dx*0.62+Math.sin(t*0.17+c.ph)*dx*0.42, H-ht*0.88,
+                        cx+Math.sin(t*0.13+c.ph)*dx*0.3, H-ht);
+        x.bezierCurveTo(cx+dx*0.62+Math.sin(t*0.19+c.ph)*dx*0.38, H-ht*0.88,
+                        cx+dx*0.92, H-ht*0.52,
+                        cx+dx,H+2);
+        x.closePath(); x.fill();
+      }
+    }
+    /* le lit de braises, tout en bas */
+    var lit=x.createLinearGradient(0,H,0,H-hautMax*0.22);
+    lit.addColorStop(0,'rgba(255,255,220,.9)');
+    lit.addColorStop(1,'rgba(255,120,0,0)');
+    x.fillStyle=lit; x.fillRect(0,H-hautMax*0.22,W,hautMax*0.22+2);
+
+    /* les braises */
+    var vivantes=0;
+    braises.forEach(function(q){
+      q.vie++; if(q.vie>q.max)return;
+      vivantes++;
+      q.y+=q.vy; q.x+=Math.sin(q.vie/9+q.ph)*1.5*dpr; q.vy*=0.994;
+      var o=Math.max(0,1-q.vie/q.max)*(0.55+0.45*Math.sin(q.vie*0.5));
+      x.globalAlpha=o;
+      x.fillStyle=(q.vie%7<4)?'#FFD54F':'#FF6A00';
+      x.beginPath(); x.arc(q.x,q.y,q.r,0,6.284); x.fill();
+    });
+    x.globalAlpha=1; x.globalCompositeOperation='source-over';
+
+    if((vivantes||puissance>0.02)&&Date.now()-f.t0<f.duree)requestAnimationFrame(b);
+    else finToile(f);
+  })();
+}
+
+/* la totale : c'est ça, un sans-faute */
+function lueur(ms){
+  if(sobre())return;
+  var d=document.createElement('div');
+  d.style.cssText='position:fixed;inset:0;z-index:9996;pointer-events:none;'
+   +'background:radial-gradient(ellipse at 50% 112%,rgba(255,170,40,.55),rgba(255,90,0,.3) 42%,rgba(255,60,0,.1) 68%,rgba(255,60,0,0) 85%);'
+   +'animation:respire 1.2s ease-in-out infinite';
+  document.body.appendChild(d);
+  setTimeout(function(){if(d.parentNode)d.parentNode.removeChild(d);}, ms||3200);
+}
+function embrasement(){
+  eclair(); secousse(700); lueur(3200); vibrer([0,80,60,80,60,180]);
+  flammes(1.6);
+  setTimeout(function(){confettis(160);},220);
+  setTimeout(function(){ballons(14);},620);
+  setTimeout(function(){confettis(90);},1400);
+}
+
+/* les ballons : la série de 5 */
+function ballons(n){
+  if(sobre())return;
+  var f=toileFete(3400); if(!f)return;
+  var COU=['#E8577D','#4C9BE8','#38B06B','#9B5CE0','#F2A516','#FF8A00'], bs=[];
+  for(var i=0;i<(n||14);i++)bs.push({
+    x:(0.06+Math.random()*0.88)*f.W, y:f.H+Math.random()*f.H*0.5,
+    r:(16+Math.random()*16)*f.dpr, vy:-(1.5+Math.random()*2.1)*f.dpr,
+    ph:Math.random()*6.28, c:COU[(Math.random()*COU.length)|0]});
+  (function b(){
+    f.x.clearRect(0,0,f.W,f.H);
+    var vivants=0;
+    bs.forEach(function(q){
+      q.y+=q.vy; q.ph+=0.045;
+      var x=q.x+Math.sin(q.ph)*9*f.dpr;
+      if(q.y>-q.r*3)vivants++; else return;
+      f.x.strokeStyle='rgba(120,110,100,.45)'; f.x.lineWidth=1.2*f.dpr;
+      f.x.beginPath(); f.x.moveTo(x,q.y+q.r*1.15);
+      f.x.quadraticCurveTo(x+6*f.dpr,q.y+q.r*2,x,q.y+q.r*2.9); f.x.stroke();
+      f.x.fillStyle=q.c;
+      f.x.beginPath(); f.x.ellipse(x,q.y,q.r*0.84,q.r,0,0,6.284); f.x.fill();
+      f.x.fillStyle='rgba(255,255,255,.42)';
+      f.x.beginPath(); f.x.ellipse(x-q.r*0.3,q.y-q.r*0.34,q.r*0.2,q.r*0.3,-0.4,0,6.284); f.x.fill();
+    });
+    if(vivants&&Date.now()-f.t0<f.duree)requestAnimationFrame(b); else finToile(f);
+  })();
+}
+
+/* le petit « +10 ⭐ » qui s'envole de la carte */
+function bulleGain(texte, ancre){
+  var d=document.createElement('div'); d.className='gainvol'; d.textContent=texte;
+  var r=(ancre&&ancre.getBoundingClientRect)?ancre.getBoundingClientRect():{left:innerWidth/2-30,top:innerHeight/2};
+  d.style.left=Math.round(r.left+(r.width||60)/2-24)+'px';
+  d.style.top=Math.round(Math.max(60,r.top-6))+'px';
+  document.body.appendChild(d);
+  setTimeout(function(){if(d.parentNode)d.parentNode.removeChild(d);},1250);
+}
+
+/* le bandeau de palier, au milieu de l'écran */
+function panneau(gros, petit){
+  var d=document.createElement('div'); d.className='palier';
+  d.innerHTML='<b>'+gros+'</b>'+(petit?'<small>'+petit+'</small>':'');
+  document.body.appendChild(d);
+  setTimeout(function(){if(d.parentNode)d.parentNode.removeChild(d);},2000);
+}
+
+/* les paliers de série. Que des récompenses, jamais de punition :
+   une erreur remet le compteur à zéro, elle ne retire rien. */
+var PALIERS_SERIE={
+  3 :{bonus:5,  gros:'🔥 3 d\'affilée !',  petit:'+5 ⭐',  effet:'etincelle'},
+  5 :{bonus:15, gros:'🎈 5 d\'affilée !',  petit:'+15 ⭐', effet:'ballons'},
+  8 :{bonus:25, gros:'⚡ 8 d\'affilée !',  petit:'+25 ⭐', effet:'confettis'},
+  10:{bonus:40, gros:'🚀 10 d\'affilée !', petit:'+40 ⭐', effet:'flammes'},
+  15:{bonus:75, gros:'👑 15 d\'affilée !', petit:'+75 ⭐', effet:'flammes'}
+};
+var BRAVOS=['Bravo, c\'est juste.','Exact !','Tu l\'as eue.','Parfait.','Pile poil.',
+            'Oui, c\'est ça.','Impeccable.','Bien vu.','Nickel.','Tout juste.'];
+var ENCOURAGEMENTS=['Pas encore.','Presque.','Pas celle-là.','Raté de peu.','On retient celle-là.'];
+function auHasard(t){return t[(Math.random()*t.length)|0];}
+
+/* ================= LA MANCHE CHAMPION =================
+   Trois questions plus dures, proposées à la fin d'un test réussi, points doublés.
+   Elles ne sortent pas du chapeau : elles sont fabriquées à partir de la fiche
+   elle-même, donc de ce que l'enfant vient de réviser.
+   Trois sources, de la plus sûre à la moins sûre :
+   1. les tableaux de conjugaison (repères de nature « verbe ») : du par-coeur exact,
+   2. les phrases modèles du cours, à remettre dans l'ordre : de la construction,
+   3. les pièges écrits « faux -> juste » : du choix de forme correcte. */
+
+function motsDe(html){
+  var t=String(html).replace(/<[^>]+>/g,' ').replace(/&[a-z]+;/g,' ');
+  return t.replace(/\s+/g,' ').trim();
+}
+function questionsConjugaison(d){
+  var out=[];
+  melange((d.reperes||[]).slice()).forEach(function(r){
+    if(r[4]!=='verbe' || !Array.isArray(r[1]) || r[1].length<4)return;
+    var titre=motsDe(r[0]).split('·')[0].trim();
+    var lignes=r[1].filter(function(l){return l && l[0] && l[1];});
+    if(lignes.length<4)return;
+    melange(lignes.slice()).slice(0,1).forEach(function(l){
+      var bonne=motsDe(l[1]), pronom=motsDe(l[0]);
+      var autres=lignes.map(function(x){return motsDe(x[1]);})
+                       .filter(function(v){return v!==bonne;});
+      autres=melange(autres).slice(0,3);
+      if(autres.length<3)return;
+      var o=autres.concat([bonne]);
+      out.push({t:'qcm', q:titre+' : quelle forme va avec « '+pronom+' » ?',
+                o:o, r:o.length-1,
+                e:'Avec « '+pronom+' », '+titre+' donne « '+bonne+' ».'});
+    });
+  });
+  return out;
+}
+function questionsOrdre(d){
+  var out=[];
+  (d.cours||[]).forEach(function(pa){
+    (pa.items||[]).forEach(function(it){
+      var m=String(it).match(/<b>([^<]{14,70})<\/b>/);
+      if(!m)return;
+      var phrase=m[1].replace(/\s+/g,' ').trim();
+      /* une phrase, pas un fragment : elle finit par une ponctuation forte */
+      if(phrase.indexOf('=')>=0 || /^[-•]/.test(phrase))return;
+      if(!/[.!?]$/.test(phrase))return;
+      var mots=phrase.replace(/\s+/g,' ').split(' ');
+      if(mots.length<4 || mots.length>9)return;
+      out.push({t:'ordre', q:'Remets la phrase dans l\'ordre.',
+                mots:melange(mots.slice()), r:phrase,
+                e:'La phrase du cours : « '+phrase+' »'});
+    });
+  });
+  return out;
+}
+function questionsPieges(d){
+  var out=[], paires=[];
+  (d.pieges||[]).forEach(function(pi){
+    var m=String(pi).match(/✗\s*([^<]+)<\/b>\s*(?:&rarr;|→)\s*<b>\s*✓\s*([^<]+)</);
+    if(m)paires.push([motsDe(m[1]), motsDe(m[2])]);
+  });
+  if(paires.length<2)return out;
+  melange(paires.slice()).slice(0,2).forEach(function(pr){
+    var faux=paires.filter(function(x){return x[1]!==pr[1];})
+                   .map(function(x){return x[0];});
+    faux=melange(faux).slice(0,2);
+    var o=[pr[0]].concat(faux).concat([pr[1]]);
+    if(o.length<3)return;
+    out.push({t:'qcm', q:'Laquelle de ces phrases est correcte ?',
+              o:o, r:o.length-1, e:'La bonne forme est « '+pr[1]+' ».'});
+  });
+  return out;
+}
+/* la carte mentale, les dates, les règles : du par-coeur exact, sans suggestion facile */
+function questionsReperes(d){
+  var out=[];
+  melange((d.reperes||[]).slice()).forEach(function(r){
+    var nat=r[4]||'regle';
+    if(nat==='verbe' || !Array.isArray(r[1]))return;
+    var lignes=r[1].filter(function(l){return l && l[0] && l[1] && motsDe(l[1]).length>1;});
+    if(lignes.length<3)return;
+    var l=lignes[(Math.random()*lignes.length)|0];
+    var bonne=motsDe(l[1]), gauche=motsDe(l[0]);
+    var autres=lignes.map(function(x){return motsDe(x[1]);})
+                     .filter(function(v){return v!==bonne;});
+    autres=melange(autres).slice(0,3);
+    if(autres.length<2)return;
+    var o=autres.concat([bonne]);
+    out.push({t:'qcm', q:'Dans « '+motsDe(r[0])+' », qu\'est-ce qui va avec « '+gauche+' » ?',
+              o:o, r:o.length-1, e:'« '+gauche+' » va avec « '+bonne+' ».'});
+  });
+  return out;
+}
+/* Une phrase du cours, avec un mot retiré. C'est la question la plus utile en langue :
+   l'enfant voit la construction entière, et doit choisir la forme juste dedans. */
+function phrasesDuCours(d){
+  var out=[];
+  (d.cours||[]).forEach(function(pa){
+    (pa.items||[]).forEach(function(it){
+      var m=String(it).match(/<b>([^<]{12,90})<\/b>/);
+      if(!m)return;
+      var ph=m[1].replace(/\s+/g,' ').trim();
+      if(ph.indexOf('=')>=0)return;
+      var mots=ph.split(' ');
+      if(mots.length<4||mots.length>14)return;
+      out.push({phrase:ph, mots:mots});
+    });
+  });
+  return out;
+}
+function questionsPhraseTrou(d){
+  var ph=phrasesDuCours(d);
+  if(ph.length<2)return [];
+  var vivier=[];
+  ph.forEach(function(x){x.mots.forEach(function(w){
+    var n=w.replace(/[.,;:!?¡¿«»]/g,'');
+    if(n.length>2)vivier.push(n);
+  });});
+  var out=[];
+  melange(ph.slice()).forEach(function(x){
+    /* on retire un mot porteur : ni le premier, ni un mot d'une lettre */
+    var cand=[];
+    x.mots.forEach(function(w,k){
+      var n=w.replace(/[.,;:!?¡¿«»]/g,'');
+      if(k>0 && n.length>2)cand.push(k);
+    });
+    if(!cand.length)return;
+    var k=cand[(Math.random()*cand.length)|0];
+    var juste=x.mots[k].replace(/[.,;:!?¡¿«»]/g,'');
+    var fin=x.mots[k].slice(juste.length);
+    var autres=[], vus={};
+    vus[juste.toLowerCase()]=1;
+    melange(vivier.slice()).forEach(function(w){
+      if(autres.length>=2)return;
+      if(vus[w.toLowerCase()])return;
+      vus[w.toLowerCase()]=1; autres.push(w);
+    });
+    if(autres.length<2)return;
+    var avant=x.mots.slice(0,k).join(' '), apres=x.mots.slice(k+1).join(' ');
+    var o=melange(autres.concat([juste]));
+    out.push({t:'trou', q:'Complète la phrase du cours :',
+      parts:[avant+' ', 0, fin+(apres?' '+apres:'')],
+      sel:[{o:o, r:o.indexOf(juste)}],
+      e:'La phrase complète : « '+x.phrase+' »'});
+  });
+  return out;
+}
+function questionsExpertes(d){
+  var lots=melange([questionsConjugaison(d), questionsOrdre(d), questionsPieges(d), questionsReperes(d)]);
+  var out=[], i=0;
+  /* on pioche en alternant les sources, pour que les trois questions ne se
+     ressemblent pas toutes. */
+  while(out.length<3 && i<12){
+    lots.forEach(function(l){ if(out.length<3 && l.length)out.push(l.shift()); });
+    i++;
+    if(!lots.some(function(l){return l.length;}))break;
+  }
+  return out;
+}
+
+/* une seule pause, à la moitié, et seulement si le test est assez long */
+function miTemps(S){ return S.total>=10 ? Math.floor(S.total/2) : -1; }
+
+/* les petits mots qui tombent pendant le test. Toujours bienveillants,
+   jamais un reproche, jamais une alerte. */
+var MOTS_ELAN=[
+ 'Tu es lancé, continue !','Ça rentre tout seul là.','Joli rythme.','Tu gères.',
+ 'Encore une belle série.','Tu avances bien.','C\'est bon, tu tiens le fil.',
+ 'Tu es dans le bon wagon.','Bien parti !','Ça roule.'];
+var MOTS_RELANCE=[
+ 'Pas grave, on repart.','Celle-là, tu la sauras la prochaine fois.',
+ 'C\'est comme ça qu\'on apprend.','On en fait une autre, allez.',
+ 'Une erreur, c\'est juste une info en plus.','Tu vas la retenir, celle-là.',
+ 'Ça arrive à tout le monde. On continue.'];
+function motEncouragement(S, bon){
+  if(!bon) return auHasard(MOTS_RELANCE);
+  if(S.justes>0 && S.justes%4===0)
+    return 'Génial, ' + S.justes + ' bonnes réponses ! Allez, on fait encore mieux.';
+  if(S.serie>=2) return auHasard(MOTS_ELAN);
+  return '';
+}
+
+/* le total d'étoiles qui défile au lieu d'apparaître d'un coup */
+function defilerEtoiles(){
+  var e=document.querySelector('.pts[data-de]'); if(!e)return;
+  var de=+e.getAttribute('data-de'), a=+e.getAttribute('data-a'), t=e.textContent;
+  if(!(a>de))return;
+  var sous=document.createElement('div');
+  sous.style.cssText='font-size:.86em;font-weight:800;margin-top:4px;opacity:.9';
+  e.parentNode.insertBefore(sous,e.nextSibling);
+  var t0=null, duree=900;
+  function pas(ts){
+    if(!t0)t0=ts;
+    var k=Math.min(1,(ts-t0)/duree), doux=1-Math.pow(1-k,3);
+    sous.textContent=Math.round(de+(a-de)*doux).toLocaleString('fr-FR')+' \u2B50 en tout';
+    if(k<1)requestAnimationFrame(pas);
+  }
+  requestAnimationFrame(pas);
+  void t;
+}
+/* la jauge part de zéro puis se remplit, sinon on ne voit pas qu'elle a bougé */
+function animerJauge(){
+  var j=document.querySelector('.jauge'); if(!j)return;
+  var cible=j.style.width; j.style.width='0%';
+  requestAnimationFrame(function(){requestAnimationFrame(function(){j.style.width=cible;});});
+}
+/* la barre de rang : emblème, rang coloré, jauge vers le palier suivant */
+function blocRang(p){
+  var e=p.pts||0, r=rangDe(e), pc=Math.round(r.pc*100);
+  if(pc<3)pc=3; if(pc>100)pc=100;
+  return '<div style="display:flex;align-items:center;gap:9px;margin:10px 0 0">'
+   +'<span style="font-size:1.5em;line-height:1;flex:0 0 auto">'+r.em+'</span>'
+   +'<span style="flex:1;min-width:0">'
+   +'<span style="display:block;font-weight:900;font-size:.9em;color:'+r.coul+'">'+esc(nomComplet(r))
+   +'<span style="font-weight:700;color:#6B6460"> \u00b7 '+e.toLocaleString('fr-FR')+' ⭐</span></span>'
+   +'<span style="display:block;height:7px;border-radius:5px;background:rgba(0,0,0,.1);margin-top:4px;overflow:hidden">'
+   +'<span class="jauge" style="display:block;height:100%;width:'+pc+'%;border-radius:5px;background:'+r.coul+';transition:width .9s cubic-bezier(.2,.8,.3,1)"></span></span>'
+   +'</span>'
+   +'<span style="flex:0 0 auto;font-size:.74em;font-weight:800;color:#6B6460;text-align:right;line-height:1.25">'
+     +r.reste.toLocaleString('fr-FR')+' ⭐ avant<br>'
+     +(r.suivant?esc(r.suivant[0])+' '+r.palSuivant+' '+r.suivant[1]:'une étoile de plus ⭐')+'</span>'
+   +'</div>';
+}
+function blocMotDuJour(p){
+  var mj=motDuJour();
+  /* une phrase qu'on lit vraiment est une phrase qu'on a dévoilée soi-même.
+     Affichée d'office, elle passait à la trappe. */
+  var ouvert=false;
+  try{ ouvert = localStorage.getItem('classeur5e:phrase:'+QUI)===jour(); }catch(e){}
+  if(ouvert)
+    return '<p class="phrj ouverte">« '+esc(mj[0])+' » <b>'+esc(mj[1])+'</b></p>';
+  return '<button type="button" class="devoile" data-t="'+esc(mj[0])+'" data-a="'+esc(mj[1])+'">'
+   +'<span class="dvi">✨</span><span class="dvt">Dévoile la phrase du jour</span>'
+   +'<span class="dvc">👉</span></button>';
+}
+
+/* le rappel d'interro : une seule fois par jour, et seulement s'il y a
+   vraiment quelque chose demain ou après-demain. */
+function interrosProches(){
+  var out=[];
+  MAN.fiches.forEach(function(f){
+    var k=quandInterro(f.eval); if(!k||k.n>2)return;
+    out.push({n:k.n,q:k.q,f:f});
+  });
+  out.sort(function(a,b){return a.n-b.n;});
+  return out;
+}
+function rappelInterro(){
+  var p=lire();
+  if(p.vuRappel===jour())return;
+  var l=interrosProches(); if(!l.length)return;
+  p.vuRappel=jour(); ecrire(p);
+  var prem=l[0];
+  var m=MAN.matieres.filter(function(x){return x.code===prem.f.matiere;})[0]||{ico:'📌',nom:prem.f.matiere};
+  var titre=(prem.n===0)?'Ton interro est aujourd\'hui'
+          :(prem.n===1)?((prem.f&&prem.f.type==='devoir')?'Pour demain':'Interro demain')
+          :'Interro après-demain';
+  var autres=l.slice(1,4).map(function(x){
+    var mm=MAN.matieres.filter(function(y){return y.code===x.f.matiere;})[0]||{ico:'',nom:x.f.matiere};
+    return '<div style="font-size:.88em;margin-top:5px;opacity:.9">'+mm.ico+' '+esc(mm.nom)+' \u00b7 '+esc(x.q)+'</div>';
+  }).join('');
+  var f=document.createElement('div');
+  f.id='rappel';
+  f.style.cssText='position:fixed;inset:0;background:rgba(40,30,20,.55);z-index:9998;'
+   +'display:flex;align-items:center;justify-content:center;padding:22px;opacity:0;transition:opacity .25s';
+  f.innerHTML='<div style="background:var(--carte);border:3px solid var(--corail);border-radius:20px;'
+   +'padding:20px 19px;max-width:360px;width:100%;box-shadow:0 14px 40px rgba(0,0,0,.3);'
+   +'transform:scale(.9);transition:transform .28s cubic-bezier(.2,.9,.3,1.2)">'
+   +'<div style="font-size:2.1em;text-align:center;line-height:1">📌</div>'
+   +'<div style="font-weight:900;font-size:1.18em;text-align:center;margin:6px 0 3px;color:var(--corail)">'+esc(titre)+'</div>'
+   +'<div style="text-align:center;font-weight:800;margin-bottom:3px">'+m.ico+' '+esc(m.nom)+'</div>'
+   +'<div style="text-align:center;font-size:.92em;line-height:1.5">'+esc(prem.f.titre)+'</div>'
+   +autres
+   +'<button id="rapGo" style="display:block;width:100%;margin:15px 0 8px;border:none;border-radius:13px;'
+   +'padding:13px;font:inherit;font-weight:900;font-size:1em;cursor:pointer;color:#fff;'
+   +'background:linear-gradient(135deg,#FF8A00,#FF2D6F)">On révise ça \u279C</button>'
+   +'<button id="rapNon" style="display:block;width:100%;border:none;background:none;font:inherit;'
+   +'font-size:.88em;color:var(--encre2);cursor:pointer;padding:6px">Plus tard</button>'
+   +'</div>';
+  document.body.appendChild(f);
+  requestAnimationFrame(function(){f.style.opacity='1';f.firstChild.style.transform='scale(1)';});
+  function fermer(){f.style.opacity='0';setTimeout(function(){if(f.parentNode)f.parentNode.removeChild(f);},250);}
+  f.onclick=function(ev){if(ev.target===f)fermer();};
+  document.getElementById('rapNon').onclick=fermer;
+  document.getElementById('rapGo').onclick=function(){fermer();go('#f-'+prem.f.id);};
+}
+
+/* le bilan à envoyer à maman : pas de serveur, c'est l'enfant qui l'envoie
+   depuis le partage de son téléphone, en un appui. */
+function texteBilanCourt(p){
+  var r=rangDe(p.pts||0), l=[];
+  l.push('Bilan de '+(QUI||'moi')+' \u00b7 classeur de révisions');
+  l.push(r.em+' '+nomComplet(r)+'  \u00b7  '+(p.pts||0).toLocaleString('fr-FR')+' \u2B50  \u00b7  '
+        +(p.flammes||0)+' \u{1F525} jours  \u00b7  '+p.badges.length+' \u{1F3C5}');
+  l.push('');
+  var faits=MAN.fiches.filter(function(f){return p.fiches[f.id]&&p.fiches[f.id].total;});
+  if(!faits.length){ l.push('Aucun test terminé pour le moment.'); return l.join('\n'); }
+  faits.sort(function(a,b){var x=p.fiches[a.id],y=p.fiches[b.id];return (y.date||'').localeCompare(x.date||'');});
+  l.push('Ce que j\'ai travaillé :');
+  faits.slice(0,12).forEach(function(f){
+    var e=p.fiches[f.id], m=MAN.matieres.filter(function(x){return x.code===f.matiere;})[0]||{nom:f.matiere};
+    var pc=Math.round(e.dernier/e.total*100);
+    l.push('\u00b7 '+m.nom+' \u2013 '+(f.court||f.titre)+' : '+e.dernier+'/'+e.total+' ('+pc+'%)'
+          +(e.fois>1?', '+e.fois+' fois':''));
+  });
+  var faibles=faits.filter(function(f){var e=p.fiches[f.id];return e.dernier/e.total<0.7;});
+  if(faibles.length){
+    l.push('');
+    l.push('À retravailler :');
+    faibles.slice(0,6).forEach(function(f){
+      var m=MAN.matieres.filter(function(x){return x.code===f.matiere;})[0]||{nom:f.matiere};
+      l.push('\u00b7 '+m.nom+' \u2013 '+(f.court||f.titre));
+    });
+  }
+  return l.join('\n');
+}
+function envoyerBilan(){
+  var t=texteBilanCourt(lire());
+  if(navigator.share){
+    navigator.share({title:'Mon bilan de révisions', text:t}).catch(function(){});
+    return;
+  }
+  var ok=false;
+  try{ if(navigator.clipboard){navigator.clipboard.writeText(t); ok=true;} }catch(e){}
+  var b=document.getElementById('envBilan');
+  if(b)b.textContent=ok?'\u2713 Bilan copié, colle-le dans un message':'\u2709 '+t.slice(0,0)+'Copie impossible ici';
+}
+function blocPartage(p){
+  var faits=MAN.fiches.filter(function(f){return p.fiches[f.id]&&p.fiches[f.id].total;}).length;
+  var pret=(faits>0);
+  return '<div style="margin:4px 0 16px">'
+   +'<button id="envBilan"'+(pret?'':' disabled')+' style="display:flex;align-items:center;gap:10px;'
+   +'width:100%;border:2px solid '+(pret?'var(--vif)':'var(--trait)')+';'
+   +'background:'+(pret?'var(--viff)':'var(--carte)')+';border-radius:14px;'
+   +'padding:12px 14px;cursor:'+(pret?'pointer':'default')+';font:inherit;text-align:left;'
+   +'color:var(--encre);opacity:'+(pret?'1':'.55')+'">'
+   +'<span style="font-size:1.35em;line-height:1;flex:0 0 auto">\u{1F4E4}</span>'
+   +'<span style="flex:1;min-width:0">'
+   +'<span style="display:block;font-weight:900;font-size:.92em">Envoyer mes résultats à mes parents</span>'
+   +'<span style="display:block;font-size:.8em;color:var(--encre2);margin-top:1px">'
+   +(pret?faits+' chapitre'+(faits>1?'s':'')+' travaillé'+(faits>1?'s':'')+' à partager':'Termine un test pour pouvoir l\'envoyer')
+   +'</span></span>'
+   +(pret?'<span style="font-size:1em;flex:0 0 auto">\u279C</span>':'')
+   +'</button></div>';
+}
+
+/* ================= ACCUEIL ================= */
+function vueAccueil(){
+  stopVoix();
+  var p=lire(), due=aReviser(p);
+  var faitAujourdhui = (p.defi===jour());
+  var h=reglages()
+   +'<div style="background:var(--viff);border:3px solid var(--vif);border-left-width:9px;'
+   +'border-radius:16px;padding:11px 14px;margin:0 0 12px">'
+   +'<div class="tete" style="margin:0"><span class="bj">'+(QUI?'Salut '+QUI+' !':'Mon classeur')+'</span>'
+   +'<span class="cpt"><span>⭐ '+p.pts+'</span>'
+   +'<span'+((p.flammes||0)?'':' class="flamme0"')+' title="tes flammes">🔥 '+(p.flammes||0)+'</span>'
+   +'<span>🏅 '+p.badges.length+'/'+BADGES.length+'</span>'
+   +'<span style="opacity:.55;font-weight:700">v'+VERSION+'</span></span></div>'
+   +blocRang(p)
+   +blocMotDuJour(p)
+   +'</div>'
+   +'<button id="cx2" style="display:flex;align-items:center;gap:9px;width:100%;border:none;border-radius:14px;'
+   +'padding:13px 15px;margin:0 0 4px;cursor:pointer;font:inherit;text-align:left;color:#fff;'
+   +'background:linear-gradient(135deg,#FF8A00,#FF2D6F);box-shadow:0 3px 12px rgba(255,45,111,.33)">'
+   +'<span style="width:23px;height:23px;flex:0 0 auto;border-radius:7px;display:flex;align-items:center;'
+   +'justify-content:center;font-size:.9em;font-weight:900;line-height:1;'
+   +((p.x2===jour())?'background:#fff;color:#FF2D6F">✓':'border:2.5px solid rgba(255,255,255,.9)">')+'</span>'
+   +'<span style="flex:1;font-weight:800;font-size:.9em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">'
+   +((p.x2===jour())?'Flash fait · tu peux rejouer':'3 questions flash · points ×2 🔥🔥')+'</span>'
+   +'<span style="font-size:1em">➜</span></button>';
+
+  if((p.jetons||0)>0){
+    h+='<button class="jeton2" id="cjeux"><span style="font-size:1.25em">\u{1F39F}\uFE0F</span>'
+     +'<span style="flex:1">Tu as débloqué '+(p.jetons>1?p.jetons+' parties':'une partie')+' !</span>'
+     +'<span>\u279C</span></button>';
+  }
+  if(due.length){
+    h+='<section style="margin-bottom:15px"><h2><span class="ico">🔔</span>À réviser aujourd\'hui</h2>';
+    due.slice(0,3).forEach(function(f){
+      var m=MAN.matieres.filter(function(x){return x.code===f.matiere;})[0]||{ico:'',nom:f.matiere};
+      var c=m.couleur||'var(--orange)';
+      h+='<div class="chap due" data-f="'+f.id+'" style="border-left-color:'+c+'">'
+       +'<span class="num" style="background:'+c+'">'+m.ico+'</span>'
+       +'<span><span class="t">'+esc(f.titre)+'</span><br><span class="s" style="color:'+c+'">'+esc(m.nom)+'</span></span>'
+       +'<span class="fait">➡️</span></div>';
+    });
+    if(due.length>3)h+='<p class="consigne" style="margin:5px 0 0">et '+(due.length-3)
+      +' autre'+(due.length>4?'s':'')+', dans les matières ci-dessous.</p>';
+    h+='</section>';
+  }
+
+  h+='<section><div class="grille">';
+  var mats=MAN.matieres.map(function(m){
+    return {m:m,
+            n:MAN.fiches.filter(function(f){return f.matiere===m.code;}).length,
+            i:interroMat(m.code),
+            fait:(function(){var b=interroMat(m.code);return b?estFait(p,b.f.id):false;})(),
+            d:dusMat(m.code,p)};
+  });
+  mats.sort(function(a,b){
+    if((a.n>0)!==(b.n>0))return a.n>0?-1:1;
+    if(a.i&&b.i)return a.i.n-b.i.n;
+    if(a.i)return -1;
+    if(b.i)return 1;
+    if(a.d!==b.d)return b.d-a.d;
+    return b.n-a.n;
+  });
+  /* histoire et géographie se suivent toujours, comme au collège */
+  (function(){
+    var c=mats.map(function(x){return x.m.code;});
+    var ih=c.indexOf('HIST'), ig=c.indexOf('GEO');
+    if(ih<0||ig<0)return;
+    var second=(ih<ig)?'GEO':'HIST', premier=(ih<ig)?'HIST':'GEO';
+    var j=mats.map(function(x){return x.m.code;}).indexOf(second);
+    var bloc=mats.splice(j,1)[0];
+    var i=mats.map(function(x){return x.m.code;}).indexOf(premier);
+    mats.splice(i+1,0,bloc);
+  })();
+  mats.forEach(function(x){
+    var m=x.m, n=x.n, c=m.couleur||'var(--trait)';
+    h+='<div class="mat'+(n?'':' vide')+(x.i?' urgent':'')+'"'+(n?' data-m="'+m.code+'"':'')
+     +' style="border-left-color:'+c+'">'
+     +'<span class="e">'+m.ico+'</span>'
+     +'<span class="n" style="color:'+c+'">'+esc(m.nom)+'</span>'
+     +'<span class="c">'+(n?n+(n>1?' chapitres':' chapitre'):'bientôt')+'</span>'
+     +(x.d?'<span class="arevoir">🔔 '+x.d+' à revoir</span>':'')
+     +(x.i?'<span class="interro'+(x.fait?' ok':'')+'">'+(x.fait?'✅ ':'📌 ')
+        +esc(x.fait?('C\'est fait. '+motFait(x.i.f.id)):consigneDe(x.i.f, x.i))+'</span>':'')
+     +'</div>';
+  });
+  h+='</div></section>';
+
+  h+=blocPartage(p);
+  h+='<div class="badgesmini" id="bdgm">';
+  BADGES.forEach(function(b){
+    h+='<span class="'+(p.badges.indexOf(b.id)>=0?'':'off')+'">'+b.em+'</span>';
+  });
+  h+='<span class="bmt">'+p.badges.length+'/'+BADGES.length+' badges</span></div>'
+   +'<div class="bdgnoms" id="bdgnoms">'
+   +BADGES.map(function(b){return b.em+' '+esc(b.nom)+(p.badges.indexOf(b.id)>=0?'':' · pas encore');}).join('<br>')
+   +'</div>';
+  h+='<div style="background:var(--carte);border:2px dashed var(--trait);border-radius:14px;'
+   +'padding:12px 15px;margin:14px 0 0;font-size:.86em;line-height:1.75">'
+   +'<b style="display:block;margin-bottom:7px">Comment on gagne</b>'
+   +'⭐ <b>10 étoiles</b> par bonne réponse<br>'
+   +'⭐ <b>+30</b> si tu as 14 sur 20 ou plus<br>'
+   +'⭐ <b>+60</b> si tu as 17 sur 20 ou plus<br>'
+   +'⭐ <b>+100</b> si tu fais un sans-faute<br>'
+   +'🔁 <b>+10</b> par erreur que tu corriges, jusqu\'à 50<br>'
+   +'⚡ <b>×2</b> au défi flash, sur les bonnes réponses<br>'
+   +'🔥 <b>+1 flamme</b> chaque jour où tu ouvres le classeur<br>'
+   +'🏅 les badges arrivent tout seuls, en jouant<br>'
+   +'💎 tes étoiles te font monter de rang, et un rang ne se perd jamais'
+   +'</div>';
+  h+='<div style="background:var(--carte);border:2px dashed var(--trait);border-radius:14px;'
+   +'padding:12px 13px;margin:12px 0 0;font-size:.86em">'
+   +'<b style="display:block;margin-bottom:9px;padding:0 3px">Les rangs</b>'
+   +RANGS.map(function(x,k){
+      var ici=rangDe(p.pts||0), on=(k===Math.floor(ici.i/4)), seuil=SEUILS[k*4];
+      return '<div style="display:flex;align-items:center;gap:9px;padding:5px 8px;border-radius:9px;'
+       +(on?'background:'+x[2]+'22;font-weight:900':'opacity:.7')+'">'
+       +'<span style="font-size:1.2em;line-height:1">'+x[1]+'</span>'
+       +'<span style="flex:1;color:'+x[2]+';font-weight:800">'+esc(x[0])
+       +(on?' <span style="font-weight:700;color:var(--encre2)">\u00b7 palier '+ici.pal+' sur 4</span>':'')+'</span>'
+       +'<span style="font-size:.86em;color:var(--encre2);font-weight:700">'+seuil.toLocaleString('fr-FR')+' ⭐</span></div>';
+    }).join('')
+   +'</div>';
+
+  h+='<div style="margin:16px 0 0;text-align:center">'
+   +'<div style="font-size:.8em;font-weight:700;color:var(--encre2);margin-bottom:9px">🎨 Ma couleur</div>'
+   +'<div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap">';
+  THEMES.forEach(function(t){
+    var on=((p.theme||'creme')===t[0]);
+    h+='<button class="coul" data-t="'+t[0]+'" title="'+t[1]+'" aria-label="'+t[1]+'" style="width:36px;height:36px;'
+     +'border-radius:50%;cursor:pointer;padding:0;background:'+t[2]+';'
+     +'border:'+(on?'4px solid var(--violet)':'2px solid '+t[4])+'"></button>';
+  });
+  h+='</div></div>';
+  h+='<footer id="pied" style="cursor:pointer">Mon classeur &bull; 5e</footer>';
+
+  APP.innerHTML=h; brancherReglages();
+  animerJauge();
+  /* le rappel d'interro ne doit pas être la toute première chose qu'ils voient :
+     on les laisse d'abord voir leur prénom, leurs étoiles et leur rang. */
+  setTimeout(rappelInterro, 1100);
+  var bp=document.getElementById('envBilan'); if(bp)bp.onclick=envoyerBilan;
+  var cj=document.getElementById('cjeux'); if(cj)cj.onclick=function(){go('#jeux');};
+  var bx2=document.getElementById('cx2'); if(bx2)bx2.onclick=function(){go('#x2');};
+  APP.querySelectorAll('.coul[data-t]').forEach(function(b){b.onclick=function(){choisirTheme(b.dataset.t);};});
+  var bgm=document.getElementById('bdgm');
+  if(bgm)bgm.onclick=function(){
+    var l=document.getElementById('bdgnoms'); if(l)l.classList.toggle('on');};
+  var pd=document.getElementById('pied'); if(pd)pd.onclick=function(){go('#qui');};
+  APP.querySelectorAll('.mat[data-m]').forEach(function(d){d.onclick=function(){go('#m-'+d.dataset.m);};});
+  APP.querySelectorAll('.chap[data-f]').forEach(function(d){d.onclick=function(){go('#f-'+d.dataset.f);};});
+}
+
+/* ================= LISTE CHAPITRES ================= */
+function recentes(l){return l.slice().sort(function(a,b){
+  var x=(b.ajout||'')+'',y=(a.ajout||'')+'';
+  if(x!==y)return x<y?-1:1;
+  return MAN.fiches.indexOf(a)-MAN.fiches.indexOf(b);});}
+
+function vueMatiere(code){
+  stopVoix();
+  var m=MAN.matieres.filter(function(x){return x.code===code;})[0];
+  if(!m)return go('');
+  var p=lire(), l=recentes(MAN.fiches.filter(function(f){return f.matiere===code;}));
+  /* un chapitre évalué bientôt passe devant, du plus proche au plus lointain.
+     Une fois la date passée, quandInterro rend null et l'ordre habituel revient tout seul. */
+  l.sort(function(a,b){
+    var ka=quandInterro(a.eval), kb=quandInterro(b.eval);
+    if(ka&&kb)return ka.n-kb.n;
+    if(ka)return -1;
+    if(kb)return 1;
+    return 0;
+  });
+  var estLangue=(langue(code)!=='fr-FR');
+  var h=reglages()+'<button class="retour" id="rt">&larr; Toutes les matières</button>'
+   +'<div class="teteM"><span class="tm">'+m.ico+' '+esc(m.nom)+'</span>'
+   +'<span class="tc">'+l.length+(l.length>1?' chapitres':' chapitre')+'</span>'
+   +(l.length&&estLangue?'<button class="bm2 premier" id="allerDico">📖 Dico</button>':'')
+   +(l.length?'<button class="bm2'+(estLangue?'':' premier')+'" id="allerDefiMat">🎯 Défi</button>':'')
+   +'</div>';
+  var coul=m.couleur||'var(--encre)';
+  var ordre=MAN.fiches.filter(function(f){return f.matiere===code;});
+  l.forEach(function(f){
+    var e=etat(p,f.id), bq='', sup='';
+    if(e.code==='du'){bq='<span class="fait">🔔</span>';sup=' · à réviser';}
+    else if(e.code==='ok'){bq='<span class="fait">'+(e.f.meilleur===e.f.total?'🎯':'✅')+'</span>';
+      sup=' · meilleur score '+e.f.meilleur+'/'+e.f.total;}
+    var num=ordre.indexOf(f)+1;
+    var k=quandInterro(f.eval);           /* null une fois l'interro passée */
+    var bord = k ? 'var(--corail)' : coul;
+    var fait=estFait(p,f.id);
+    h+='<div class="chapbloc'+(k?' interro':'')+(fait?' fini':'')+'">'
+     +'<div class="chap'+(e.code==='du'?' due':'')+'" data-f="'+f.id+'" style="border-left-color:'+bord+'">'
+     +'<span class="num" style="background:'+bord+'">'+num+'</span>'
+     +'<span><span class="t">'+esc(f.titre)+'</span><br><span class="s">'+esc(f.sous||'')+sup+'</span></span>'
+     +caseFaite(f.id,fait)+bq+'</div>'
+     +(fait?'<div class="faitbar">✅ C\'est fait. '+esc(motFait(f.id))+'</div>':'')
+     +((k&&!fait)?'<div class="interbar"><span>🚨 '+esc(consigneDe(f,k))+'</span>'
+        +'<button class="bjs" data-t="'+f.id+'">Je connais ma leçon, je me teste</button></div>':'')
+     +'</div>';
+  });
+  h+='<footer>Mon classeur &bull; 5e</footer>';
+  APP.innerHTML=h; brancherReglages();
+  document.getElementById('rt').onclick=function(){go('');};
+  var bd=document.getElementById('allerDico');
+  if(bd)bd.onclick=function(){go('#dico-'+code);};
+  var bm=document.getElementById('allerDefiMat');
+  if(bm)bm.onclick=function(){go('#defimat-'+code);};
+  APP.querySelectorAll('.chap').forEach(function(d){d.onclick=function(){go('#f-'+d.dataset.f);};});
+  brancherCases();
+  APP.querySelectorAll('.bjs').forEach(function(b){b.onclick=function(ev){
+    ev.stopPropagation(); go('#e-'+b.dataset.t);};});
+}
+
+/* une case cochée se voit tout de suite, sans recharger la page */
+function brancherCases(){
+  APP.querySelectorAll('.kase').forEach(function(b){
+    b.onclick=function(ev){
+      ev.stopPropagation(); ev.preventDefault();
+      var fait=basculerFait(b.dataset.k);
+      b.classList.toggle('ok',fait);
+      b.textContent=fait?'✓':'';
+      if(fait){
+        vibrer(20); confettis(22);
+        panneau('✅ C\'est fait !', motFait(b.dataset.k));
+      }
+      var bloc=b.closest('.chapbloc');
+      if(bloc){
+        bloc.classList.toggle('fini',fait);
+        var anc=bloc.querySelector('.faitbar'); if(anc)anc.parentNode.removeChild(anc);
+        var bar=bloc.querySelector('.interbar');
+        if(bar)bar.style.display=fait?'none':'';
+        if(fait){
+          var d=document.createElement('div');
+          d.className='faitbar';
+          d.innerHTML='✅ C\'est fait. '+esc(motFait(b.dataset.k));
+          bloc.querySelector('.chap').insertAdjacentElement('afterend',d);
+        }
+      }
+    };
+  });
+}
+
+/* ================= DICTIONNAIRE D'UNE LANGUE ================= */
+function vueDico(code){
+  stopVoix();
+  var m=(MAN.matieres||[]).filter(function(x){return x.code===code;})[0];
+  if(!m)return go('');
+  var fiches=MAN.fiches.filter(function(f){return f.matiere===code;});
+  APP.innerHTML='<p>Chargement du dictionnaire...</p>';
+  Promise.all(fiches.map(function(f){return charger(f.id).then(function(d){return {f:f,d:d};}).catch(function(){return null;});}))
+  .then(function(res){
+    /* on fusionne les groupes de meme titre, en gardant l'origine de chaque mot */
+    var groupes=[], index={};
+    res.forEach(function(r){
+      if(!r)return;
+      var src=Array.isArray(r.d.vocab)?r.d.vocab:[];
+      if(!src.length && Array.isArray(r.d.lexique) && r.d.lexique.length)
+        src=[[r.d.titre, '', r.d.lexique.map(function(e){return [e[0],e[1]];})]];
+      src.forEach(function(gr){
+        var cle=(gr[0]||'Divers').toLowerCase();
+        if(!index[cle]){index[cle]={titre:gr[0]||'Divers', sous:gr[1]||'', mots:[], vus:{}}; groupes.push(index[cle]);}
+        var G=index[cle];
+        if(gr[1] && !G.sous)G.sous=gr[1];
+        (gr[2]||[]).forEach(function(pa){
+          var k=(pa[0]||'').toLowerCase();
+          if(G.vus[k])return;
+          G.vus[k]=1; G.mots.push([pa[0],pa[1],r.f.chapitre,r.f.id]);
+        });
+      });
+    });
+    var total=groupes.reduce(function(t,g){return t+g.mots.length;},0);
+    var h=reglages()+'<button class="retour" id="rt">&larr; '+esc(m.nom)+'</button>'
+     +'<div class="teteM"><span class="tm">📖 Mon dictionnaire</span><span class="tc">'+total+' mots</span></div>'
+     +'<input class="rech" id="rech" type="search" placeholder="Cherche un mot, en '+esc(m.nom.toLowerCase())+' ou en français...">'
+     +'<div id="themes"></div>'
+     +'<button class="bascule" id="bascule">👀 Cacher les traductions</button>'
+     +'<div class="vgroupes" id="zlex"></div><div class="vide2" id="rien" style="display:none">Aucun mot ne correspond.</div>'
+     +'<footer>Dictionnaire &bull; '+esc(m.nom)+'</footer>';
+    APP.innerHTML=h; window.scrollTo(0,0); brancherReglages();
+    document.getElementById('rt').onclick=function(){go('#m-'+code);};
+
+    var VT=['v-bleu','v-vert','v-orange','v-violet','v-corail'];
+    var zl=document.getElementById('zlex'), rien=document.getElementById('rien');
+    /* le sommaire se fait par chapitre, pas par thème : vingt-deux thèmes font un mur,
+       quatre chapitres se lisent d'un coup d'œil. Les thèmes restent affichés,
+       en encadrés colorés, à l'intérieur du chapitre choisi. */
+    var FSEL='', TSEL=-1, zth=document.getElementById('themes');
+    function compteFiche(id){
+      var n=0; groupes.forEach(function(g){g.mots.forEach(function(w){if(w[3]===id)n++;});});
+      return n;
+    }
+    function raz(){
+      var r=document.getElementById('rech'); if(r)r.value='';
+      chips(); dessiner('');
+      zth.scrollIntoView({block:'start',behavior:'smooth'});
+    }
+    /* deux niveaux : les chapitres, puis les thèmes du chapitre choisi.
+       Jamais plus d'une dizaine de pastilles à l'écran. */
+    function chips(){
+      var out='<div class="themes"><button data-f="" class="'+(FSEL?'':'on')+'">Tout voir<i>'+total+'</i></button>';
+      fiches.forEach(function(fc){
+        var n=compteFiche(fc.id); if(!n)return;
+        out+='<button data-f="'+fc.id+'" class="'+(FSEL===fc.id?'on':'')+'">'+esc(fc.court||fc.titre)+'<i>'+n+'</i></button>';});
+      out+='</div>';
+      if(FSEL){
+        var dedans=[];
+        groupes.forEach(function(g,i){
+          var n=g.mots.filter(function(w){return w[3]===FSEL;}).length;
+          if(n)dedans.push([i,g.titre,n]);});
+        if(dedans.length>1){
+          /* pas de deuxième bouton « tout » : le chapitre entier s'affiche déjà quand
+             aucun thème n'est choisi, et retaper le thème actif le désélectionne. */
+          out+='<div class="themes niv2"><span class="lbl">Thèmes</span>';
+          dedans.forEach(function(x){
+            out+='<button data-t="'+x[0]+'" class="'+(TSEL===x[0]?'on':'')+'">'+esc(x[1])+'<i>'+x[2]+'</i></button>';});
+          out+='</div>';
+        }
+      }
+      zth.innerHTML=out;
+      zth.querySelectorAll('button[data-f]').forEach(function(b){b.onclick=function(){
+        FSEL=b.dataset.f; TSEL=-1; raz();};});
+      zth.querySelectorAll('button[data-t]').forEach(function(b){b.onclick=function(){
+        var t=+b.dataset.t; TSEL=(TSEL===t)?-1:t; raz();};});
+    }
+    function dessiner(filtre){
+      var f=(filtre||'').trim().toLowerCase(), out='', vus=0;
+      groupes.forEach(function(g,i){
+        if(!f && FSEL && TSEL>=0 && TSEL!==i)return;
+        var mots=g.mots;
+        if(!f && FSEL) mots=mots.filter(function(w){return w[3]===FSEL;});
+        if(f) mots=mots.filter(function(w){
+          return (w[0]||'').toLowerCase().indexOf(f)>=0 || (w[1]||'').toLowerCase().indexOf(f)>=0;});
+        if(!mots.length)return;
+        vus+=mots.length;
+        out+='<div class="vgroupe '+VT[i%VT.length]+'"><div class="vtitre">'+esc(g.titre)
+          +(g.sous?'<small>'+esc(g.sous)+'</small>':'')+'</div><table class="vtbl">';
+        mots.forEach(function(w){
+          out+='<tr><td class="es">'+esc(w[0])+'</td><td class="fr">'+esc(w[1])+'<span class="orig">'+esc(w[2])+'</span></td></tr>';});
+        out+='</table></div>';
+      });
+      zl.innerHTML=out; rien.style.display=vus?'none':'block';
+      zl.querySelectorAll('.vtbl tr').forEach(function(r){r.onclick=function(){
+        if(zl.classList.contains('test'))r.classList.toggle('vu');};});
+    }
+    chips(); dessiner('');
+    document.getElementById('rech').oninput=function(){
+      if(this.value.trim() && FSEL){FSEL='';TSEL=-1;chips();}
+      dessiner(this.value);};
+    var bb=document.getElementById('bascule');
+    bb.onclick=function(){
+      var t=zl.classList.toggle('test');
+      if(!t)zl.querySelectorAll('.vtbl tr').forEach(function(r){r.classList.remove('vu');});
+      bb.innerHTML=(t?'👁️ Revoir ':'👀 Cacher ')+'les traductions';};
+  });
+}
+
+/* ---- on affecte chaque question du QCM au bloc dont elle parle ---- */
+function motsCles(t){
+  return (String(t||'').replace(/<[^>]*>/g,' ').toLowerCase()
+    .replace(/[^a-zà-ÿ0-9]+/g,' ').split(' ')
+    .filter(function(w){return w.length>4;}));
+}
+function repartirQuestions(d){
+  var blocs=[];
+  blocs.push({id:'lexique', txt:(d.lexique||[]).map(function(e){return e[0]+' '+e[1];}).join(' ')
+    +' '+(d.vocab||[]).map(function(g){return (g[2]||[]).map(function(x){return x[0]+' '+x[1];}).join(' ');}).join(' ')});
+  blocs.push({id:'reperes', txt:(d.reperes||[]).map(function(e){
+    return e[0]+' '+(Array.isArray(e[1])?e[1].map(function(l){return l[0]+' '+l[1];}).join(' '):e[1])+' '+(e[2]||'');}).join(' ')});
+  (d.extras||[]).forEach(function(x,i){blocs.push({id:'extra'+i, txt:x.titre+' '+(x.items||[]).join(' ')});});
+  (d.cours||[]).forEach(function(pa,i){blocs.push({id:'partie'+i, txt:pa.titre+' '+(pa.items||[]).join(' ')});});
+  var sacs={}; blocs.forEach(function(b){b.mots={}; motsCles(b.txt).forEach(function(w){b.mots[w]=1;}); sacs[b.id]=[];});
+  (d.qcm||[]).forEach(function(q,qi){
+    /* les associations se relient à la souris : injouables dans un mini-test.
+       On les laisse au test complet plutôt que d'afficher un bloc mort. */
+    if(q.t==='assoc')return;
+    var mq=motsCles(q.q+' '+(q.e||'')+' '+(q.o||[]).join(' '));
+    var best=null, score=-1;
+    blocs.forEach(function(b){
+      var sc=0; mq.forEach(function(w){if(b.mots[w])sc++;});
+      sc = sc / Math.max(1, Math.sqrt(Object.keys(b.mots).length)); // on ne favorise pas le bloc le plus long
+      if(sc>score){score=sc;best=b.id;}
+    });
+    if(best)sacs[best].push(qi);
+  });
+  /* 3 questions par bloc au maximum */
+  Object.keys(sacs).forEach(function(k){sacs[k]=sacs[k].slice(0,3);});
+  return sacs;
+}
+
+function htmlMiniTest(sacs, id){
+  var idx=sacs[id]||[];
+  if(idx.length<2)return '';
+  return '<div class="minitest" data-mt="'+id+'">'
+   +'<div class="mt"><span>\u2705</span>Vérifie que tu as compris</div>'
+   +'<div class="ms">'+idx.length+' questions sur ce que tu viens de lire.</div>'
+   +idx.map(function(qi){return '<div class="mq" data-q="'+qi+'"></div>';}).join('')
+   +'</div>';
+}
+
+function brancherMiniTests(d, fid, meta){
+  APP.querySelectorAll('.minitest').forEach(function(bloc){
+    bloc.querySelectorAll('.mq').forEach(function(zone){
+      var qi=+zone.dataset.q, q=d.qcm[qi];
+      if(!q){zone.remove();return;}
+      var h='<p class="e">'+esc(q.q)+'</p>';
+      if(q.t==='qcm'||q.t==='vf'){
+        var paires=(q.t==='vf')?[['Vrai',0],['Faux',1]]:melange(q.o.map(function(o,k){return [o,k];}));
+        h+='<div class="opts">';
+        paires.forEach(function(pr){h+='<label class="opt" data-k="'+pr[1]+'"><input type="radio" name="m'+fid+qi+'" value="'+pr[1]+'"><span>'+esc(pr[0])+'</span></label>';});
+        h+='</div>';
+      } else if(q.t==='trou'){
+        var sel=q.sel||[];
+        h+='<p class="trou" style="font-size:1em;line-height:2.3">';
+        (q.parts||[]).forEach(function(pp){
+          if(typeof pp==='number'){
+            var s=sel[pp]||{o:[]};
+            h+='<select data-i="'+pp+'"><option value="">...</option>'
+             +melange((s.o||[]).map(function(o,k){return [o,k];})).map(function(pr){
+                return '<option value="'+pr[1]+'">'+esc(pr[0])+'</option>';}).join('')
+             +'</select>';
+          } else h+=esc(pp);
+        });
+        h+='</p><div class="expl"></div>';
+        zone.innerHTML=h;
+        zone.addEventListener('change',function(){
+          if(zone.dataset.fait)return;
+          var ss=zone.querySelectorAll('select'), tous=true, bon=true;
+          for(var i=0;i<ss.length;i++){ if(ss[i].value===''){tous=false;break;} }
+          if(!tous)return;
+          zone.dataset.fait='1';
+          for(var j=0;j<ss.length;j++){
+            var s2=ss[j], idx=+s2.dataset.i, att=(sel[idx]&&sel[idx].r)||0;
+            var ok=(+s2.value===att);
+            if(!ok)bon=false;
+            s2.className=ok?'juste':'faux'; s2.disabled=true;
+          }
+          var ex2=zone.querySelector('.expl');
+          /* en cas d'erreur, on montre la bonne réponse : sans ça l'enfant voit son
+             mot en rouge et repart sans savoir lequel il fallait mettre. */
+          var sol2='';
+          if(!bon)sol2='<br><b style="display:inline">La bonne réponse : </b>'
+            +Array.prototype.map.call(ss,function(s3){
+               var i3=+s3.dataset.i, so=sel[i3]||{o:[]};
+               return esc((so.o||[])[so.r||0]||'');}).join(' &bull; ')+'<br>';
+          ex2.className='expl '+(bon?'ok':'ko');
+          ex2.innerHTML='<b>'+(bon?'✅ Bravo.':'❌ Pas encore.')+'</b>'+sol2+esc(q.e);
+          zone.classList.add(bon?'ok':'ko');
+          majQ(fid, qi, bon);
+        });
+        return;
+      } else { zone.remove(); return; }
+      h+='<div class="expl"></div>';
+      zone.innerHTML=h;
+      zone.addEventListener('change',function(){
+        if(zone.dataset.fait)return;
+        var ch=zone.querySelector('input:checked'); if(!ch)return;
+        zone.dataset.fait='1';
+        var bon=(+ch.value===q.r);
+        zone.querySelectorAll('.opt').forEach(function(l){
+          if(+l.dataset.k===q.r)l.classList.add('juste');
+          l.querySelector('input').disabled=true;});
+        if(!bon)ch.closest('.opt').classList.add('faux');
+        var ex=zone.querySelector('.expl');
+        ex.className='expl '+(bon?'ok':'ko');
+        ex.innerHTML='<b>'+(bon?'\u2705 Bravo.':'\u274C Pas encore.')+'</b>'+esc(q.e);
+        zone.classList.add(bon?'ok':'ko');
+        majQ(fid, qi, bon);
+      });
+    });
+  });
+}
+
+/* ================= FICHE ================= */
+function vueFiche(id){
+  stopVoix();
+  var meta=MAN.fiches.filter(function(f){return f.id===id;})[0];
+  if(!meta)return go('');
+  if(CACHE[id])return rendreFiche(meta,CACHE[id]);
+  APP.innerHTML='<p>Chargement de la fiche...</p>';
+  fetch('data/'+id+'.json').then(function(r){return r.json();}).then(function(d){CACHE[id]=d;rendreFiche(meta,d);})
+  .catch(function(){APP.innerHTML='<div class="hero"><h1>Fiche indisponible</h1><p>Reviens à l\'accueil et réessaie.</p>'
+   +'<button class="go" id="rtAcc" style="margin-top:14px">&larr; Retour à l\'accueil</button></div>';
+   document.getElementById('rtAcc').onclick=function(){go('');};});
+}
+
+function ouvrirSection(sec){
+  if(!sec||!sec.classList.contains('ferme'))return;
+  sec.classList.remove('ferme');
+  var c=sec.querySelector(':scope > h2 > .chev'); if(c)c.textContent='▾';
+}
+function replier(ids){
+  ids.forEach(function(sid){
+    var sec=document.getElementById(sid); if(!sec)return;
+    var h2=sec.querySelector(':scope > h2'); if(!h2)return;
+    var corps=document.createElement('div'); corps.className='corpsec';
+    var n=h2.nextSibling;
+    while(n){var s=n.nextSibling; corps.appendChild(n); n=s;}
+    sec.appendChild(corps);
+    sec.classList.add('pli','ferme');
+    var ch=document.createElement('span'); ch.className='chev'; ch.textContent='▸';
+    h2.appendChild(ch);
+    h2.addEventListener('click',function(ev){
+      if(ev.target.closest && ev.target.closest('.lire'))return;
+      var ferme=sec.classList.toggle('ferme');
+      ch.textContent=ferme?'▸':'▾';
+      if(ferme){ sec.scrollIntoView({block:'nearest'}); return; }
+      /* accordéon exclusif : une seule porte ouverte à la fois, donc jamais de mur de texte */
+      ids.forEach(function(autre){
+        if(autre===sid)return;
+        var s2=document.getElementById(autre);
+        if(!s2||!s2.classList.contains('pli')||s2.classList.contains('ferme'))return;
+        s2.classList.add('ferme');
+        var c2=s2.querySelector(':scope > h2 > .chev'); if(c2)c2.textContent='▸';
+      });
+      sec.scrollIntoView({block:'start',behavior:'smooth'});
+    });
+  });
+}
+
+function rendreFiche(meta,d){
+  LANGUE_COURANTE=langue(meta.matiere);
+  ['lexique','reperes','cours','memos','pieges','qcm'].forEach(function(k){if(!Array.isArray(d[k]))d[k]=[];});
+  if(typeof d.essentiel!=='string')d.essentiel='';
+  var aRefl=Array.isArray(d.reflexe)&&d.reflexe.length>0;
+
+  var h=reglages()+'<button class="retour" id="rt">&larr; '+esc(nomMat(meta.matiere))+'</button>'
+  +'<header class="f" style="border-left:9px solid '+couleurMat(meta.matiere)+'"><div class="fil" style="color:'+couleurMat(meta.matiere)+'">'
+  +esc((d.sous||'').toLowerCase().indexOf(nomMat(meta.matiere).toLowerCase())>=0 ? (d.sous||'') : (nomMat(meta.matiere)+(d.sous?' \u2022 '+d.sous:'')))+'</div><h1>'+esc(d.titre)+'</h1>'
+  +'</header>';
+
+  /* l'essentiel : un seul titre, pas deux. Et pas de sommaire : les portes
+     repliées disent déjà la même chose, dix pixels plus bas. */
+  /* quand il y a un texte à apprendre par cœur, c'est lui qu'on vient chercher :
+     il passe avant tout le reste, et sa porte s'ouvre toute seule. */
+  var aMem=d.aMemoriser && Array.isArray(d.aMemoriser.items) && d.aMemoriser.items.length;
+  if(aMem){
+    h+='<section id="memotexte"><h2><span class="ico">'+(d.aMemoriser.ico||'🎤')+'</span>'
+     +esc(d.aMemoriser.titre||'À apprendre par cœur')+boutonLire()+'</h2>'
+     +(d.aMemoriser.sous?'<p class="consigne">'+esc(d.aMemoriser.sous)+'</p>':'')
+     +'<div class="amem">';
+    d.aMemoriser.items.forEach(function(it){ h+='<div class="aml">'+it+'</div>'; });
+    h+='</div></section>';
+  }
+
+  if(d.essentiel)
+    h+='<section id="essentiel"><div class="bloc b-vert"><div class="titre"><span>⭐</span>'
+     +esc(d.essentielTitre||'À savoir par cœur')+boutonLire()+'</div>'
+     +'<p class="gros">'+d.essentiel+'</p></div></section>';
+
+  var SACS=repartirQuestions(d);
+  var lgF=langue(meta.matiere), estL=(lgF!=='fr-FR');
+  var grVoc=Array.isArray(d.vocab)?d.vocab:[];
+
+  /* le bloc reflexe, quand il existe, prend la place du lexique en haut de fiche */
+  if(aRefl){
+    h+='<section id="reflexe"><h2><span class="ico">⚡</span>Le réflexe'+boutonLire()+'</h2>'
+     +'<p class="consigne">'+esc(d.reflexeSous||'Ce qui te fait trouver la bonne réponse en deux secondes.')+'</p>'
+     +'<div class="reflex">';
+    d.reflexe.forEach(function(r){
+      h+='<div class="rl"><span class="rg">'+r[0]+'</span><span class="rd">➜ '+r[1]+'</span></div>';});
+    h+='</div></section>';
+  }
+
+  var secLex='<section id="lexique"><h2><span class="ico">📘</span>'+'Les mots à connaître'+(estL?'':boutonLire())+'</h2>'
+   +'<p class="consigne">'+(aRefl?'Si tu bloques sur un mot, il est ici. ':'')+'Quand tu connais '+(grVoc.length||estL?'les traductions':'les définitions')+', cache-les et teste-toi.</p>'
+   +'<button class="bascule" id="bascule">👀 Cacher '+(grVoc.length||estL?'les traductions':'les définitions')+'</button>';
+  if(grVoc.length){
+    var VT=['v-bleu','v-vert','v-orange','v-violet','v-corail'];
+    secLex+='<div class="vgroupes" id="zlex">';
+    grVoc.forEach(function(gr,i){
+      secLex+='<div class="vgroupe '+VT[i%VT.length]+'"><div class="vtitre">'+esc(gr[0])+'<small>'+esc(gr[1]||'')+'</small></div><table class="vtbl">';
+      (gr[2]||[]).forEach(function(pa){
+        secLex+='<tr><td class="es">'+esc(pa[0])+'</td><td class="fr">'+esc(pa[1])+'</td></tr>';});
+      secLex+='</table></div>';
+    });
+    secLex+='</div>';
+  } else {
+    secLex+='<div class="cartes" id="zlex">';
+    d.lexique.forEach(function(e){
+      secLex+='<div class="carte"><div class="mot"><span>'+esc(e[0])+'</span></div><div class="def">'+esc(e[1])+'</div><div class="aide">Clique pour vérifier</div></div>';});
+    secLex+='</div>';
+  }
+  secLex+=htmlMiniTest(SACS,'lexique')+'</section>';
+
+  /* ---- porte 2 : le cours, qui absorbe les repères, les astuces et les encadrés.
+     Un repère peut être épinglé à une partie du cours : 4e élément = son index.
+     Un mémo aussi : 3e élément. Un encadré aussi : clé "p".
+     Sans épingle, placement générique : repères en tête, astuces et encadrés en fin. ---- */
+  function blocColonnes(liste){
+    var out='', cols=liste.filter(function(e){return Array.isArray(e[1]);});
+    var lignes=liste.filter(function(e){return !Array.isArray(e[1]);});
+    if(cols.length){
+      out+='<div class="colonnes">';
+      cols.forEach(function(e){
+        out+='<div class="colonne"><div class="ctitre">'+esc(e[0])+'</div><table class="tbl">';
+        e[1].forEach(function(l){out+='<tr><td class="g">'+l[0]+'</td><td class="d">'+l[1]+'</td></tr>';});
+        out+='</table>'+(e[2]?'<div class="pied">'+e[2]+'</div>':'')+'</div>';
+      });
+      out+='</div>';
+    }
+    if(lignes.length){
+      out+='<div class="frise">';
+      lignes.forEach(function(e){out+='<div class="date"><b>'+esc(e[0])+'</b><span>'+e[1]+'</span></div>';});
+      out+='</div>';
+    }
+    return out;
+  }
+  function blocMemos(liste){
+    if(!liste.length)return '';
+    var out='<div class="cartes">';
+    liste.forEach(function(m){out+='<div class="bloc b-violet" style="margin:0"><div class="titre"><span>💡</span>'+esc(m[0])+'</div><p>'+m[1]+'</p></div>';});
+    return out+'</div>';
+  }
+  function blocExtra(x){
+    var out='<div class="encadre"><div class="entete">'+(x.ico||'📌')+' '+esc(x.titre)+'</div>'
+      +(x.sous?'<p class="consigne">'+esc(x.sous)+'</p>':'')+'<div class="tuiles">';
+    (x.items||[]).forEach(function(it,k){
+      out+='<div class="tuile t-'+(x.ton||'bleu')+'"><span class="pastille">'+(k+1)+'</span>'+it+'</div>';});
+    return out+'</div></div>';
+  }
+
+  /* une épingle qui pointe sur une partie inexistante ne doit pas faire disparaître
+     l'élément en silence : il repasse alors dans les libres. */
+  var repLibres=d.reperes.filter(function(e){return typeof e[3]!=='number' || !d.cours[e[3]];});
+  var memLibres=d.memos.filter(function(e){return typeof e[2]!=='number' || !d.cours[e[2]];});
+
+  /* « Ce que je dois retenir » : le savoir, une seule fois, en blocs reconnaissables
+     à leur couleur. Le 5e element d'un repere dit sa nature : verbe, reciter, date, regle.
+     Rien de ce qui est ici ne sera redit plus bas. */
+  var TONS_R={verbe:['\u{1F524}','Les verbes','r-verbe'],
+              reciter:['\u{1F3AF}','\u00C0 r\u00e9citer par c\u0153ur','r-reciter'],
+              date:['\u{1F4C5}','Les dates et les chiffres','r-date'],
+              regle:['\u2705','Les r\u00e8gles','r-regle']};
+  var ORDRE_R=['reciter','verbe','date','regle'];
+  if(repLibres.length){
+    var paquets={};
+    repLibres.forEach(function(e){
+      var t=(typeof e[4]==='string'&&TONS_R[e[4]])?e[4]:'regle';
+      (paquets[t]=paquets[t]||[]).push(e);});
+    h+='<section id="retenir"><h2><span class="ico">\u{1F3AF}</span>'+esc(d.retenirTitre||'Ce que je dois retenir')+boutonLire()+'</h2>';
+    ORDRE_R.forEach(function(t){
+      var lot=paquets[t]; if(!lot||!lot.length)return;
+      var cfg=TONS_R[t], nom=cfg[1];
+      h+='<div class="aretenir '+cfg[2]+'"><div class="entete">'+cfg[0]+' '+esc(nom)+'</div>'+blocColonnes(lot)+'</div>';});
+    h+=htmlMiniTest(SACS,'reperes')+'</section>';
+  }
+
+  h+=secLex;
+
+  if(d.pieges.length){
+    h+='<section id="pieges"><h2><span class="ico">\u26A0\uFE0F</span>Les pi\u00e8ges'+boutonLire()+'</h2>'
+     +'<p class="consigne">Attention, c\'est l\u00e0 qu\'on perd des points.</p><div class="tuiles">';
+    d.pieges.forEach(function(pi){h+='<div class="tuile t-corail"><span class="pastille">\u2717</span>'+pi+'</div>';});
+    h+='</div></section>';
+  }
+
+  /* la porte du detail : on n'y va que si on veut y aller. */
+  if(d.cours.length||memLibres.length||(d.extras||[]).length){
+  h+='<section id="cours"><h2><span class="ico">\u{1F50E}</span>'+esc(d.coursTitre||'Si je veux aller plus loin')+boutonLire()+'</h2>';
+  var TONS=['t-bleu','t-vert','t-orange','t-violet'];
+  d.cours.forEach(function(pa,i){
+    h+='<div class="etape"><h3><span class="num2">'+(i+1)+'</span>'+esc(pa.titre)+'</h3>';
+    var rp=d.reperes.filter(function(e){return e[3]===i;});
+    if(rp.length)h+=blocColonnes(rp);
+    h+='<div class="corps"><div class="tuiles">';
+    pa.items.forEach(function(it,k){
+      h+='<div class="tuile '+TONS[i%TONS.length]+'"><span class="pastille">'+(k+1)+'</span>'+it+'</div>';});
+    h+='</div></div>';
+    var mp=d.memos.filter(function(e){return e[2]===i;});
+    if(mp.length)h+=blocMemos(mp);
+    (d.extras||[]).forEach(function(x,j){ if(x.p===i)h+=blocExtra(x)+htmlMiniTest(SACS,'extra'+j); });
+    h+='<button class="cache">👀 Je cache et je récite</button>'+htmlMiniTest(SACS,'partie'+i)+'</div>';
+  });
+  if(memLibres.length)
+    h+='<div class="aretenir"><div class="entete">🧠 Les astuces pour retenir</div>'+blocMemos(memLibres)+'</div>';
+  (d.extras||[]).forEach(function(x,j){
+    if(typeof x.p==='number' && d.cours[x.p])return;
+    h+=blocExtra(x)+htmlMiniTest(SACS,'extra'+j);
+  });
+  h+='</section>';
+  }
+
+  /* une seule entrée vers le test, dans une barre fixe : jamais à chercher,
+     jamais dans le fil de lecture. */
+  h+='<div class="barretest"><button id="testBas">✏️ Je me teste</button></div>'
+   +'<footer>'+esc(d.titre)+'</footer>';
+
+  APP.innerHTML=h; window.scrollTo(0,0); brancherReglages(); brancherLecture(langue(meta.matiere));
+  document.getElementById('rt').onclick=function(){go('#m-'+meta.matiere);};
+  var zl=document.getElementById('zlex'), bb=document.getElementById('bascule');
+  var motTrad = zl.classList.contains('vgroupes')?'les traductions':'les définitions';
+  bb.onclick=function(){
+    var t=zl.classList.toggle('test');
+    if(!t){zl.querySelectorAll('.carte').forEach(function(c){c.classList.remove('ouverte');});
+           zl.querySelectorAll('.vtbl tr').forEach(function(r){r.classList.remove('vu');});}
+    bb.innerHTML=(t?'👁️ Revoir ':'👀 Cacher ')+motTrad;};
+  zl.querySelectorAll('.vtbl tr').forEach(function(r){r.onclick=function(){
+    if(zl.classList.contains('test'))r.classList.toggle('vu');};});
+  APP.querySelectorAll('.carte').forEach(function(c){c.onclick=function(){
+    if(zl.classList.contains('test'))c.classList.toggle('ouverte');};});
+  APP.querySelectorAll('.cache').forEach(function(b){b.onclick=function(){
+    var c=b.parentElement.querySelector('.corps');c.classList.toggle('masque');
+    b.textContent=c.classList.contains('masque')?'👁️ Je réaffiche':'👀 Je cache et je récite';};});
+
+  /* on replie tout sauf l'essentiel et le réflexe : la fiche tient sur un écran,
+     et on ouvre seulement ce qu'on veut approfondir. */
+  replier(d.vocabBox?['memotexte','reflexe','cours','pieges']:['memotexte','reflexe','cours','pieges','lexique']);
+  /* « ce que je dois retenir » ne se replie jamais : c'est la fiche. */
+  var mt=document.getElementById('memotexte'); if(mt)ouvrirSection(mt);
+  var tb2=document.getElementById('testBas');
+  if(tb2)tb2.onclick=function(){go('#e-'+meta.id);};
+  brancherMiniTests(d, meta.id, meta);
+}
+
+/* ================= QCM : UNE QUESTION A LA FOIS ================= */
+var SESSION=null;
+
+/* en langue, on revise le vocabulaire. Ailleurs, les questions du chapitre. */
+function poolFiche(f, d, p){
+  var m=(MAN.matieres||[]).filter(function(x){return x.code===f.matiere;})[0]||{};
+  if(langue(f.matiere)!=='fr-FR'){
+    var v=questionsVocab(d, f.id, f, (m.nom||'').toLowerCase());
+    if(v.length){
+      var base=v.map(function(x){
+        return {fid:f.id, d:d, qi:-1, meta:f, q:x.q, vkey:x.vkey, n:niveauV(p, f.id, x.vkey)};});
+      /* du vocabulaire seul, ça n'apprend pas à faire une phrase. On mélange donc
+         de la conjugaison, des phrases à trou et des phrases à remettre dans l'ordre :
+         l'enfant voit la construction entière, pas juste un mot isolé. */
+      var gram=[];
+      try{
+        gram=questionsPhraseTrou(d)
+             .concat(questionsConjugaison(d))
+             .concat(questionsOrdre(d))
+             .concat(questionsPieges(d));
+      }catch(e){ gram=[]; }
+      /* environ une question sur trois porte sur une phrase ou une conjugaison */
+      var vise=Math.max(3, Math.round(base.length*0.45));
+      gram=melange(gram).slice(0,vise).map(function(q,i){
+        return {fid:f.id, d:d, qi:-1, meta:f, q:q, vkey:'gram:'+f.id+':'+i,
+                n:niveauV(p, f.id, 'gram:'+f.id+':'+i)};});
+      return melange(base.concat(gram));
+    }
+  }
+  if(!Array.isArray(d.qcm))return [];
+  return d.qcm.map(function(q,i){return {fid:f.id, d:d, qi:i, meta:f, n:niveauQ(p, f.id, i)};});
+}
+
+function charger(id){
+  if(CACHE[id])return Promise.resolve(CACHE[id]);
+  return fetch('data/'+id+'.json').then(function(r){return r.json();}).then(function(d){CACHE[id]=d;return d;});
+}
+
+/* --- session sur un chapitre --- */
+function vueQcm(id){
+  stopVoix();
+  var meta=MAN.fiches.filter(function(f){return f.id===id;})[0];
+  if(!meta)return go('');
+  APP.innerHTML='<p>Chargement...</p>';
+  charger(id).then(function(d){
+    if(!Array.isArray(d.qcm)||!d.qcm.length){
+      APP.innerHTML='<div class="hero"><h1>Pas encore de QCM</h1><p>Ce chapitre n\'a pas de questions.</p></div>';return;}
+    var items=d.qcm.map(function(q,i){return {fid:id,d:d,qi:i,meta:meta};});
+    lancer({titre:d.titre, items:items, mode:'chapitre', meta:meta, d:d});
+  }).catch(function(){go('');});
+}
+
+/* --- « je me teste » sur un chapitre --- */
+/* combien de questions : assez pour couvrir le chapitre, assez court pour tenir en une fois.
+   En langue, le vivier est le vocabulaire, donc un peu plus. */
+function combienTest(meta, total){
+  var vise = (langue(meta.matiere)!=='fr-FR') ? 15 : 12;
+  return Math.max(5, Math.min(vise, total));
+}
+/* on pioche en tournant sur les parties du chapitre, pour que le test porte sur
+   tout le cours et pas trois fois sur le même paragraphe. */
+function choisirCouvrant(items, d, combien){
+  if(!items.length || items[0].qi<0) return items.slice(0, combien);
+  var sacs=repartirQuestions(d), par={}, ordre=[];
+  Object.keys(sacs).forEach(function(k){ if(sacs[k].length){par[k]=[]; ordre.push(k);} });
+  var reste=[];
+  items.forEach(function(it){
+    var mis=false;
+    for(var i=0;i<ordre.length;i++){
+      if(sacs[ordre[i]].indexOf(it.qi)>=0){par[ordre[i]].push(it);mis=true;break;}
+    }
+    if(!mis)reste.push(it);
+  });
+  var out=[], tour=0;
+  while(out.length<combien){
+    var ajoute=false;
+    for(var j=0;j<ordre.length && out.length<combien;j++){
+      var l=par[ordre[j]];
+      if(l.length>tour){out.push(l[tour]);ajoute=true;}
+    }
+    if(!ajoute)break;
+    tour++;
+  }
+  for(var k=0;k<reste.length && out.length<combien;k++)out.push(reste[k]);
+  for(var m=0;m<items.length && out.length<combien;m++)
+    if(out.indexOf(items[m])<0)out.push(items[m]);
+  return out;
+}
+
+function vueEclair(id){
+  stopVoix();
+  var meta=MAN.fiches.filter(function(f){return f.id===id;})[0];
+  if(!meta)return go('');
+  APP.innerHTML='<p>Préparation...</p>';
+  charger(id).then(function(d){
+    var p=lire();
+    var items=poolFiche(meta, d, p);
+    if(!items.length){APP.innerHTML='<div class="hero"><h1>Pas encore de questions</h1></div>';return;}
+    /* d'abord ce qui a été raté, puis ce qui n'a jamais été vu, puis le reste */
+    items.sort(function(a,b){return prioriteQ(a.n)-prioriteQ(b.n) || Math.random()-0.5;});
+    var choix=choisirCouvrant(items, d, combienTest(meta, items.length));
+    lancer({titre:'Je me teste', items:melange(choix), mode:'chapitre', meta:meta, d:d});
+  }).catch(function(){go('');});
+}
+
+/* --- le defi d'une matiere : tout le programme depuis le debut de l'annee --- */
+function vueDefiMat(code){
+  stopVoix();
+  var m=(MAN.matieres||[]).filter(function(x){return x.code===code;})[0];
+  if(!m)return go('');
+  var fiches=MAN.fiches.filter(function(f){return f.matiere===code;});
+  if(!fiches.length)return go('#m-'+code);
+  APP.innerHTML='<p>Préparation du défi...</p>';
+  var p=lire();
+  Promise.all(fiches.map(function(f){return charger(f.id).then(function(d){return {f:f,d:d};}).catch(function(){return null;});}))
+  .then(function(res){
+    var pool=[];
+    res.forEach(function(r){ if(r)pool=pool.concat(poolFiche(r.f, r.d, p)); });
+    if(!pool.length){APP.innerHTML='<div class="hero"><h1>Rien à réviser</h1></div>';return;}
+    pool.sort(function(a,b){return prioriteQ(a.n)-prioriteQ(b.n) || Math.random()-0.5;});
+    var combien=Math.min(10,pool.length);
+    lancer({titre:'Défi '+m.nom, items:melange(pool.slice(0,combien)), mode:'defimat', meta:null, d:null, retour:'#m-'+code});
+  });
+}
+
+/* --- le defi du jour : questions melangees de tous les chapitres --- */
+function vueDefi(){
+  stopVoix();
+  APP.innerHTML='<p>Préparation du défi...</p>';
+  var p=lire();
+  var vus=MAN.fiches.filter(function(f){return p.fiches[f.id];});
+  var source = vus.length>=2 ? vus : MAN.fiches;
+  Promise.all(source.map(function(f){return charger(f.id).then(function(d){return {f:f,d:d};}).catch(function(){return null;});}))
+  .then(function(res){
+    var pool=[];
+    res.forEach(function(r){ if(r)pool=pool.concat(poolFiche(r.f, r.d, p)); });
+    if(!pool.length){APP.innerHTML='<div class="hero"><h1>Rien à réviser</h1><p>Ouvre d\'abord un chapitre.</p></div>';return;}
+    var tri=function(a,b){return prioriteQ(a.n)-prioriteQ(b.n) || Math.random()-0.5;};
+    /* matieres cumulatives : toujours. Les autres : seulement si le chapitre est recent. */
+    var cum=pool.filter(function(x){return estCumul(x.meta.matiere);}).sort(tri);
+    var ponc=pool.filter(function(x){
+      if(estCumul(x.meta.matiere))return false;
+      var f=p.fiches[x.fid];
+      return f && joursDepuis(f.date)<=21;
+    }).sort(tri);
+    var choix=cum.slice(0,6).concat(ponc.slice(0,2));
+    if(choix.length<8)choix=choix.concat(pool.filter(function(x){return choix.indexOf(x)<0;}).sort(tri).slice(0,8-choix.length));
+    lancer({titre:'Le défi du jour', items:melange(choix), mode:'defi', meta:null, d:null});
+  });
+}
+
+/* defi eclair : 3 questions d'anglais et d'espagnol, points doubles */
+function vueEclairLangues(){
+  stopVoix();
+  APP.innerHTML='<p>Préparation du défi éclair...</p>';
+  var p=lire();
+  var fiches=MAN.fiches.filter(function(f){return f.matiere==='ANG'||f.matiere==='ESP';});
+  if(!fiches.length)return go('');
+  Promise.all(fiches.map(function(f){return charger(f.id).then(function(d){return {f:f,d:d};}).catch(function(){return null;});}))
+  .then(function(res){
+    var pool=[];
+    res.forEach(function(r){ if(r)pool=pool.concat(poolFiche(r.f, r.d, p)); });
+    if(!pool.length){APP.innerHTML='<div class="hero"><h1>Rien à réviser</h1><p>Ouvre d\'abord un chapitre d\'anglais ou d\'espagnol.</p></div>';return;}
+    pool.sort(function(a,b){return prioriteQ(a.n)-prioriteQ(b.n) || Math.random()-0.5;});
+    lancer({titre:'Défi éclair', items:melange(pool.slice(0,3)), mode:'x2', meta:null, d:null});
+  }).catch(function(){go('');});
+}
+
+function lancer(cfg){
+  SESSION={titre:cfg.titre, items:cfg.items, pos:0, justes:0, erreurs:[],
+           serie:0, serieMax:0, bonusSerie:0, paliersVus:{},
+           total:cfg.items.length, mode:cfg.mode, meta:cfg.meta, d:cfg.d, retour:cfg.retour||''};
+  afficherQuestion();
+}
+function itemCourant(){var it=SESSION.items[SESSION.pos];return {it:it, q:it.q || it.d.qcm[it.qi]};}
+
+function afficherQuestion(){
+  var S=SESSION, c=itemCourant(), q=c.q, it=c.it;
+  var sousTitre = (S.mode==='defi' || S.mode==='defimat')
+    ? '<b style="color:'+couleurMat(it.meta.matiere)+'">'+esc(nomMat(it.meta.matiere))+'</b>' : '';
+  var h=reglages()+'<button class="retour" id="rt">&larr; Quitter</button>'
+   +'<div class="prog"><i style="width:'+Math.round((S.pos+1)/S.total*100)+'%"></i></div>'
+   +'<div class="progtxt"><span>Question '+(S.pos+1)+' sur '+S.total+(sousTitre?' &bull; '+sousTitre:'')+'</span>'
+   +'<span>'+(S.serie>=2?'<span class="serie'+(S.serie>=5?' chaude':'')+'" id="chipSerie">\u{1F525} '+S.serie+'</span> ':'')
+     +'✅ '+S.justes+'</span></div>'
+   +'<div class="carteq" id="cq">';
+  var lbl=q.t==='vf'?'Vrai ou faux':(q.t==='trou'?'Texte à trous':(q.t==='assoc'?'À relier':(q.t==='ordre'?'Phrase à construire':'Choix unique')));
+  h+='<span class="qtype">'+lbl+'</span><p class="qtxt">'+esc(q.q)+'</p>';
+  if(q.t==='qcm'||q.t==='vf'){
+    var paires=(q.t==='vf')?[['Vrai',0],['Faux',1]]:melange(q.o.map(function(o,k){return [o,k];}));
+    h+='<div class="opts">';
+    paires.forEach(function(pr){h+='<label class="opt" data-k="'+pr[1]+'"><input type="radio" name="rep" value="'+pr[1]+'"><span>'+esc(pr[0])+'</span></label>';});
+    h+='</div>';
+  } else if(q.t==='trou'){
+    h+='<p class="trou">';
+    q.parts.forEach(function(pa){
+      if(typeof pa==='string'){h+=esc(pa);}
+      else{var sl=q.sel[pa],op='<option value="-1">choisis...</option>';
+        melange(sl.o.map(function(v,k){return [v,k];})).forEach(function(pr){op+='<option value="'+pr[1]+'">'+esc(pr[0])+'</option>';});
+        h+='<select data-s="'+pa+'">'+op+'</select>';}
+    });
+    h+='</p>';
+  } else if(q.t==='assoc'){
+    var dr=q.g.map(function(pa){return pa[1];});
+    h+='<div class="paires">';
+    q.g.forEach(function(pa,k){
+      var op='<option value="-1">choisis...</option>';
+      melange(dr.map(function(v,n){return [v,n];})).forEach(function(pr){op+='<option value="'+pr[1]+'">'+esc(pr[0])+'</option>';});
+      h+='<div class="paire"><span>'+esc(pa[0])+'</span><select data-s="'+k+'">'+op+'</select></div>';
+    });
+    h+='</div>';
+  }
+  else if(q.t==='ordre'){
+    h+='<div class="ordre" id="zo"></div><div class="opts" id="zj" style="flex-direction:row;flex-wrap:wrap;gap:7px;display:flex">';
+    q.mots.forEach(function(m,k){h+='<button type="button" class="jeton" data-j="'+k+'">'+esc(m)+'</button>';});
+    h+='</div>';
+  }
+  h+='<div class="expl"></div><div class="suite" id="suite"></div></div>';
+  APP.innerHTML=h; window.scrollTo(0,0); brancherReglages();
+  document.getElementById('rt').onclick=function(){go(S.retour || (S.meta?'#f-'+S.meta.id:''));};
+  var cq=document.getElementById('cq');
+  function proposerValidation(){
+    var z=document.getElementById('suite');
+    if(complet(cq,q) && !z.innerHTML){
+      z.innerHTML='<button class="go" id="valide">Je valide ma réponse</button>';
+      document.getElementById('valide').onclick=function(){corriger(cq,q,it);};
+    } else if(!complet(cq,q) && z.innerHTML && z.querySelector('#valide')){
+      z.innerHTML='';
+    }
+  }
+  cq.addEventListener('change',proposerValidation);
+  if(q.t==='ordre'){
+    var zo=document.getElementById('zo'), zj=document.getElementById('zj');
+    cq.addEventListener('click',function(ev){
+      var b=ev.target.closest&&ev.target.closest('.jeton');
+      if(!b||b.disabled)return;
+      if(b.parentNode===zj){
+        var copie=b.cloneNode(true); copie.classList.add('pose');
+        copie.setAttribute('data-src',b.dataset.j);
+        zo.appendChild(copie); b.disabled=true;
+      } else {
+        var src=zj.querySelector('.jeton[data-j="'+b.getAttribute('data-src')+'"]');
+        if(src)src.disabled=false;
+        b.parentNode.removeChild(b);
+      }
+      proposerValidation();
+    });
+  }
+}
+
+function complet(cq,q){
+  if(q.t==='qcm'||q.t==='vf')return !!cq.querySelector('input:checked');
+  if(q.t==='ordre'){var z=cq.querySelector('#zo');return !!z && z.children.length===q.mots.length;}
+  return Array.prototype.every.call(cq.querySelectorAll('select'),function(s){return s.value!=='-1';});
+}
+
+function corriger(cq,q,it){
+  var S=SESSION, bon=true;
+  if(q.t==='qcm'||q.t==='vf'){
+    var ch=cq.querySelector('input:checked');
+    cq.querySelectorAll('.opt').forEach(function(l){
+      if(+l.dataset.k===q.r)l.classList.add('juste');
+      l.querySelector('input').disabled=true;});
+    if(+ch.value!==q.r){bon=false;ch.closest('.opt').classList.add('faux');}
+  } else {
+    cq.querySelectorAll('select').forEach(function(sl){
+      var k=+sl.dataset.s, ok;
+      if(q.t==='trou'){ ok = (+sl.value===q.sel[k].r); }
+      else { /* on compare le TEXTE : deux libellés identiques sont tous deux justes */
+        ok = (q.g[+sl.value] && q.g[+sl.value][1]===q.g[k][1]); }
+      if(ok){sl.classList.add('juste');}else{sl.classList.add('faux');bon=false;}
+      sl.disabled=true;});
+  }
+  if(q.t==='ordre'){
+    var zo=cq.querySelector('#zo');
+    var prop=Array.prototype.map.call(zo.children,function(b){return b.textContent;}).join(' ');
+    bon=(prop.replace(/\s+/g,' ').trim()===String(q.r).replace(/\s+/g,' ').trim());
+    Array.prototype.forEach.call(zo.children,function(b){b.disabled=true;});
+    cq.querySelectorAll('#zj .jeton').forEach(function(b){b.disabled=true;});
+  }
+  var sol='';
+  if(!bon&&q.t==='ordre')sol='<br><b style="display:inline">La bonne phrase :</b> '+esc(q.r)+'<br>';
+  if(!bon&&q.t==='assoc')sol='<br><b style="display:inline">La bonne réponse :</b> '+q.g.map(function(pa){return esc(pa[0])+' → '+esc(pa[1]);}).join(' &bull; ')+'<br>';
+  if(!bon&&q.t==='trou')sol='<br><b style="display:inline">La bonne réponse :</b> '+q.sel.map(function(sl){return esc(sl.o[sl.r]);}).join(' &bull; ')+'<br>';
+  var ex=cq.querySelector('.expl');
+  ex.className='expl '+(bon?'ok':'ko');
+  var mot=motEncouragement(S, bon);
+  ex.innerHTML='<b>'+(bon?'✅ '+auHasard(BRAVOS):'❌ '+auHasard(ENCOURAGEMENTS))+'</b>'+sol+esc(q.e)
+   +(mot?'<div class="elan">'+esc(mot)+'</div>':'');
+  cq.classList.add(bon?'ok':'ko');
+  if(it.vkey)majV(it.fid, it.vkey, bon); else majQ(it.fid, it.qi, bon);
+  if(bon)S.justes++; else S.erreurs.push(it);
+
+  /* la série : elle monte à chaque bonne réponse, elle retombe à zéro sur une erreur.
+     Une erreur ne retire jamais d'étoiles : on célèbre, on ne punit pas. */
+  if(bon){
+    S.serie++;
+    if(S.serie>S.serieMax)S.serieMax=S.serie;
+    vibrer(18);
+    bulleGain('+'+(S.mode==='x2'?20:10)+' \u2B50', cq);
+    var pal=PALIERS_SERIE[S.serie];
+    if(pal && !S.paliersVus[S.serie]){
+      S.paliersVus[S.serie]=1;
+      S.bonusSerie+=pal.bonus;
+      panneau(pal.gros, pal.petit);
+      vibrer([0,40,60,40]);
+      if(pal.effet==='ballons'){ballons(16);confettis(40);}
+      else if(pal.effet==='flammes'){flammes(1.2);confettis(60);secousse(500);}
+      else if(pal.effet==='confettis')confettis(70);
+      else confettis(30);
+      var ch=document.getElementById('chipSerie');
+      if(ch){ch.classList.add('pop');setTimeout(function(){ch.classList.remove('pop');},220);}
+    }
+  } else { S.serie=0; }
+
+  var mi=miTemps(S);
+  var dernier=(S.pos+1>=S.total), pause=!dernier && (S.pos+1)===mi;
+  var b='';
+  if(VOIX && langue(it.meta.matiere)==='fr-FR')b+='<button class="go gris" id="ecoute">🔊 Écouter</button>';
+  b+='<button class="go" id="suivant">'+(dernier?'Voir mon résultat':(pause?'Continuer':'Question suivante →'))+'</button>';
+  document.getElementById('suite').innerHTML=b;
+  var e=document.getElementById('ecoute');
+  if(e)e.onclick=function(){dire(txt(q.q)+'. '+(bon?'Bravo, c\'est juste.':'Pas encore.')+' '+txt(q.e), e, 'fr-FR');};
+  document.getElementById('suivant').onclick=function(){
+    stopVoix(); S.pos++;
+    if(S.pos>=S.total)bilan();
+    else if(S.pos===mi)vuePause();
+    else afficherQuestion();
+  };
+}
+
+function vuePause(){
+  var S=SESSION;
+  var part=S.pos?S.justes/S.pos:0;
+  var titre = part>=0.8 ? '\u{1F929} Tu assures !' : (part>=0.5 ? '\u{1F44F} Tu tiens bien' : '\u{1F4AA} On continue');
+  var ligne = part>=0.8 ? 'Franchement, c\'est du beau travail.'
+            : (part>=0.5 ? 'La moitié est passée, et tu t\'en sors bien.'
+                         : 'La moitié est passée. Le plus dur est derrière.');
+  APP.innerHTML=reglages()+'<div class="pause"><h3>'+titre+'</h3>'
+   +'<p><b>'+S.justes+'</b> bonnes réponses sur '+S.pos+'.<br>'+esc(ligne)
+   +'<br>Il reste '+(S.total-S.pos)+' questions.</p>'
+   +'<button class="go" id="cont">Je continue</button> '
+   +'<button class="go gris" id="stop">Je m\'arrête ici</button></div>';
+  window.scrollTo(0,0); brancherReglages();
+  document.getElementById('cont').onclick=function(){afficherQuestion();};
+  document.getElementById('stop').onclick=function(){bilan(true);};
+}
+
+function bilan(arret){
+  var S=SESSION, n=arret?S.pos:S.total, part=n?S.justes/n:0, m;
+  if(part===1)m="Parfait. Tu sais ta leçon.";
+  else if(part>=.8)m="Très bien. Reprends juste tes erreurs.";
+  else if(part>=.6)m="C'est en bonne voie. Relis le cours, puis refais le QCM.";
+  else m="Pas de panique. Relis le cours partie par partie, puis recommence.";
+  if(arret)m="Tu t'arrêtes ici, c'est noté. Tu pourras reprendre quand tu veux.";
+  var h=reglages()+'<div class="bilan"><div class="note">'+S.justes+' / '+n+'</div><p>'+m+'</p>';
+  var GAIN=null;
+  if(S.mode==='reprise'){
+    var tout=(S.justes===S.total);
+    var gr=enregistrerReprise(S.justes);
+    GAIN=gr;
+    h+='<div class="gain"><div style="font-size:1.15em;font-weight:900;margin-bottom:7px">'
+     +(tout?'🎉 Toutes tes erreurs corrigées !':'Bien joué, tu en as corrigé '+S.justes+' !')+'</div>'
+     +(gr.gagne?'<span class="pts" data-de="'+gr.avant+'" data-a="'+(gr.p.pts||0)+'">+'+gr.gagne+' étoiles</span>':'')
+     +'<div style="font-size:.92em;margin-top:5px">'
+     +(tout?'C\'est l\'étape qui fait le plus progresser.':'Il en reste '+(S.total-S.justes)+' à revoir. Relis le cours sur ces points.')
+     +'</div></div>';
+    if(tout&&S.meta)majApresReprise(S.meta.id);
+  } else if(!arret){
+    var champ=(S.mode==='champion');
+    var g=enregistrer(S.meta?S.meta.id:null, S.justes, S.total, S.mode==='defi',
+                      (S.mode==='x2'||champ)?2:1,
+                      {bonus:S.bonusSerie||0, max:S.serieMax||0}, champ);
+    GAIN=g;
+    var r=rangDe(g.p.pts||0);
+    var BR=(part>=0.7)
+      ? ['Génial !','T\'es au top !','Champion !','Trop fort !','Impeccable !','Bravo à toi !','Excellent !','Tu gères !','Classe !']
+      : ['Bravo d\'avoir essayé !','Tu progresses !','C\'est en se trompant qu\'on apprend !','Courage, ça rentre !','Continue comme ça !','Chaque essai compte !','Tu y arrives !'];
+    h+='<div class="gain"><div style="font-size:1.2em;font-weight:900;margin-bottom:7px">'
+     +BR[Math.floor(Math.random()*BR.length)]+'</div>'
+     +'<span class="pts" data-de="'+g.avant+'" data-a="'+(g.p.pts||0)+'">+'+g.gagne+' étoile'+(g.gagne>1?'s':'')+'</span>'
+     +(g.bonus?'<div style="font-size:.92em;margin-top:3px">dont <b>'+g.bonus+'</b> de bonus '
+        +(champ?'champion':(S.justes===S.total?'sans-faute':'pour ton niveau'))+'</div>':'')
+     +(champ?'<div style="font-size:.92em;margin-top:3px">\u{1F4AA} manche champion : <b>points doublés</b></div>':'')
+     +(g.moitie?'<div style="font-size:.84em;margin-top:5px;opacity:.85">'
+        +(S.mode==='x2'?'Le flash du jour est déjà fait. Tu peux rejouer pour t\'entraîner, mais les étoiles ne comptent plus qu\'un peu.'
+                       :'4e test du jour, étoiles divisées par deux. Reviens demain !')+'</div>':'')
+     +(g.bonusSerie?'<div style="font-size:.92em;margin-top:3px">dont <b>'+g.bonusSerie+'</b> pour ta série de '+S.serieMax+' \u{1F525}</div>':'')
+     +'<div style="margin-top:9px;font-size:1.05em">'+r.em+' <b>'+esc(nomComplet(r))+'</b></div>'
+     +'<div style="margin-top:4px;font-size:.9em">'
+     +(r.suivant?'Encore '+r.reste.toLocaleString('fr-FR')+' \u2B50 avant '+esc(r.suivant[0])+' '+r.palSuivant+' '+r.suivant[1]
+              :'Encore '+r.reste.toLocaleString('fr-FR')+' \u2B50 pour une étoile de plus')+'</div>'
+     +'</div>';
+    if(g.palierNeuf)h+='<div class="neuf" style="font-size:1.05em">'+r.em
+     +' Tu montes au rang <b>'+esc(nomComplet(r))+'</b> !</div>';
+    if(g.jeton)h+='<div class="neuf" style="font-size:1.05em">\u{1F39F}\uFE0F Tu as gagné un jeton de jeu !'
+     +' <button class="go" id="allerJeux" style="margin-top:7px">\u{1F3AE} La salle de jeux</button></div>';
+    if(g.record)h+='<div class="neuf" style="font-size:1.05em">\u{1F3C6} Nouveau record : <b>'+S.serieMax+' bonnes réponses d\'affilée</b> !</div>';
+    g.neufs.forEach(function(b){h+='<div class="neuf">'+b.em+' Nouveau badge : '+esc(b.nom)+' !</div>';});
+    if(S.total>=5 && S.justes===S.total-1)h+='<div class="neuf">\u{1F60C} À une question près du sans-faute. La prochaine est pour toi.</div>';
+  }
+  /* la manche champion : proposée, jamais imposée. On ne la propose qu'après
+     un test honnête, et jamais après une reprise d'erreurs ou une manche champion. */
+  var EXP=[];
+  if(!arret && S.d && S.mode!=='champion' && S.mode!=='reprise' && part>=0.6){
+    try{ EXP=questionsExpertes(S.d); }catch(e){ EXP=[]; }
+  }
+  if(EXP.length>=2){
+    h+='<div class="champ"><h3>\u{1F4AA} Manche champion</h3>'
+     +'<p>'+EXP.length+' questions plus dures, et les points comptent <b>double</b>.<br>'
+     +'Tu les tentes ?</p>'
+     +'<button class="go bqchamp" id="goChamp">Allez, je tente !</button> '
+     +'<button class="go gris" id="pasChamp">Pas cette fois</button></div>';
+  }
+  h+='</div><div class="suite" style="justify-content:center;margin-top:18px">';
+  if(S.erreurs.length)h+='<button class="go bleu" id="refErr">🔁 Refaire mes '+S.erreurs.length+' erreur'+(S.erreurs.length>1?'s':'')+'</button>';
+  if(S.meta)h+='<button class="go gris" id="retFiche">Revoir la fiche</button>';
+  if(S.retour)h+='<button class="go gris" id="retMat">Retour à la matière</button>';
+  h+='</div><div style="text-align:center;margin-top:16px"><button class="retour" id="rtAcc">&larr; Retour à l\'accueil</button></div>';
+  APP.innerHTML=h; window.scrollTo(0,0); brancherReglages();
+  defilerEtoiles();
+  /* Ce qu'on célèbre à fond : le sans-faute, et surtout le rattrapage complet
+     de ses erreurs. Se tromper puis tout corriger, c'est ça qui fait progresser,
+     donc ça mérite exactement la même fête. */
+  var tout=(S.total&&S.justes===S.total&&!arret);
+  if(tout && S.mode==='reprise'){
+    embrasement();
+    setTimeout(function(){panneau('\u{1F4AA} TOUT RATTRAPÉ \u{1F4AA}', S.total+' erreur'+(S.total>1?'s':'')+' sur '+S.total+' corrigée'+(S.total>1?'s':''));},260);
+  }
+  else if(tout){
+    embrasement();
+    setTimeout(function(){panneau('\u{1F525} SANS FAUTE \u{1F525}', S.total+' sur '+S.total);},260);
+  }
+  /* presque parfait : le feu quand même, sans l'éclair ni la secousse */
+  else if(!arret && part>=0.85){
+    flammes(1); confettis(120); ballons(10); vibrer([0,60,70,110]);
+    setTimeout(function(){panneau('⭐ Tout juste ou presque', S.justes+' sur '+S.total);},200);
+  }
+  else if(GAIN&&GAIN.palierNeuf){confettis(140); ballons(12); vibrer([0,60,80,120]);}
+  else if(part>=0.7){confettis(70); vibrer(35);}
+  else if(part>=0.4)confettis(30);
+  var aj=document.getElementById('allerJeux');
+  if(aj)aj.onclick=function(){go('#jeux');};
+  var gc=document.getElementById('goChamp');
+  if(gc)gc.onclick=function(){
+    lancer({titre:'Manche champion', items:EXP.map(function(q){return {fid:S.meta?S.meta.id:null, d:S.d, qi:-1, meta:S.meta, q:q};}),
+            mode:'champion', meta:S.meta, d:S.d, retour:S.retour});
+  };
+  var pc=document.getElementById('pasChamp');
+  if(pc)pc.onclick=function(){var b=pc.closest('.champ'); if(b)b.parentNode.removeChild(b);};
+  var a=document.getElementById('refErr');
+  if(a)a.onclick=function(){lancer({titre:'Mes erreurs', items:S.erreurs.slice(), mode:'reprise', meta:S.meta, d:S.d});};
+  var r=document.getElementById('retFiche');
+  if(r)r.onclick=function(){go('#f-'+S.meta.id);};
+  var rm=document.getElementById('retMat');
+  if(rm)rm.onclick=function(){go(S.retour);};
+  document.getElementById('rtAcc').onclick=function(){go('');};
+}
+
+/* ================= LES JETONS ET LES JEUX =================
+   Un jeton se gagne, il ne s'achète pas : une manche champion terminée,
+   ou deux tests dans la même journée. Un jeton = une partie.
+   Le but n'est pas de distraire : c'est d'avoir une raison d'en faire un de plus. */
+
+function gagnerJeton(p, raison){
+  p.jetons=(p.jetons||0)+1;
+  p.jetonRaison=raison||'';
+  return p.jetons;
+}
+function depenserJeton(){
+  var p=lire();
+  if((p.jetons||0)<1)return false;
+  p.jetons--; ecrire(p); return true;
+}
+
+/* le vivier de mots : tout le vocabulaire des fiches de langue */
+function chargerVocabulaire(){
+  var langs=MAN.fiches.filter(function(f){return langue(f.matiere)!=='fr-FR';});
+  return Promise.all(langs.map(function(f){
+    return charger(f.id).then(function(d){return {f:f,d:d};}).catch(function(){return null;});
+  })).then(function(lots){
+    var mots=[];
+    lots.forEach(function(l){
+      if(!l||!Array.isArray(l.d.vocab))return;
+      var nom=(MAN.matieres.filter(function(x){return x.code===l.f.matiere;})[0]||{}).nom||'';
+      l.d.vocab.forEach(function(gr){
+        (gr[2]||[]).forEach(function(pa){
+          if(pa&&pa[0]&&pa[1]&&String(pa[0]).length<34)
+            mots.push({mot:pa[0], trad:pa[1], mat:l.f.matiere, nom:nom});
+        });
+      });
+    });
+    return mots;
+  });
+}
+function questionEclair(mots){
+  var c=mots[(Math.random()*mots.length)|0];
+  var versFr=Math.random()<0.5;
+  var champ=versFr?'trad':'mot';
+  var vus={}, autres=[];
+  melange(mots.filter(function(x){return x.mat===c.mat && x[champ]!==c[champ];})).forEach(function(x){
+    if(autres.length>=3||vus[x[champ]])return; vus[x[champ]]=1; autres.push(x[champ]);
+  });
+  if(autres.length<3)return null;
+  var o=melange(autres.concat([c[champ]]));
+  return {enonce:versFr?c.mot:c.trad, sens:versFr?(c.nom+' ➔ français'):('français ➔ '+c.nom),
+          o:o, bonne:c[champ]};
+}
+
+var JEU=null;
+function vueMotEclair(){
+  stopVoix();
+  APP.innerHTML='<p>Chargement...</p>';
+  chargerVocabulaire().then(function(mots){
+    if(mots.length<12){APP.innerHTML='<div class="hero"><h1>Pas encore assez de mots</h1>'
+      +'<p>Il faut quelques fiches de langue pour jouer.</p></div>';return;}
+    JEU={mots:mots, score:0, serie:0, fin:Date.now()+30000, stop:false};
+    tourEclair();
+  }).catch(function(){go('');});
+}
+function tourEclair(){
+  if(!JEU||JEU.stop)return;
+  if(Date.now()>=JEU.fin){finEclair();return;}
+  var q=questionEclair(JEU.mots);
+  if(!q){finEclair();return;}
+  var reste=Math.max(0,JEU.fin-Date.now());
+  var h=reglages()+'<button class="retour" id="rt">&larr; Quitter</button>'
+   +'<div class="jscore"><span>⚡ Mot éclair</span><span>✅ '+JEU.score
+   +(JEU.serie>=3?' &bull; \u{1F525} '+JEU.serie:'')+'</span></div>'
+   +'<div class="jchrono"><i id="jbar" style="width:'+Math.round(reste/30000*100)+'%"></i></div>'
+   +'<div class="jmot">'+esc(q.enonce)+'</div>'
+   +'<div class="jsens">'+esc(q.sens)+'</div>'
+   +'<div class="jopts" id="jo">';
+  q.o.forEach(function(v,k){h+='<button type="button" class="jopt" data-v="'+k+'">'+esc(v)+'</button>';});
+  h+='</div>';
+  APP.innerHTML=h; brancherReglages();
+  document.getElementById('rt').onclick=function(){JEU.stop=true;go('');};
+  var bar=document.getElementById('jbar');
+  JEU.tic=setInterval(function(){
+    if(!JEU||JEU.stop){clearInterval(JEU&&JEU.tic);return;}
+    var r=Math.max(0,JEU.fin-Date.now());
+    if(bar)bar.style.width=Math.round(r/30000*100)+'%';
+    if(r<=0){clearInterval(JEU.tic);finEclair();}
+  },200);
+  document.getElementById('jo').addEventListener('click',function(ev){
+    var b=ev.target.closest&&ev.target.closest('.jopt');
+    if(!b||b.disabled)return;
+    clearInterval(JEU.tic);
+    var bon=(q.o[+b.dataset.v]===q.bonne);
+    APP.querySelectorAll('.jopt').forEach(function(x){
+      x.disabled=true;
+      if(q.o[+x.dataset.v]===q.bonne)x.classList.add('juste');
+    });
+    if(bon){
+      b.classList.add('juste'); JEU.score++; JEU.serie++;
+      vibrer(14);
+      var d=document.createElement('div'); d.className='jbulle'; d.textContent='+1';
+      document.body.appendChild(d);
+      setTimeout(function(){if(d.parentNode)d.parentNode.removeChild(d);},520);
+      if(JEU.serie===5){confettis(40);panneau('\u{1F525} 5 d\'affilée !','dans le jeu, en plus');}
+      if(JEU.serie===10){flammes(1);confettis(70);panneau('\u{1F680} 10 d\'affilée !','tu es en feu');}
+    } else { b.classList.add('faux'); JEU.serie=0; vibrer([0,30,40,30]); }
+    setTimeout(tourEclair, bon?260:800);
+  });
+}
+function finEclair(){
+  if(!JEU)return;
+  if(JEU.tic)clearInterval(JEU.tic);
+  var score=JEU.score, p=lire();
+  var record=false;
+  if(score>(p.recordEclair||0)){ record=(p.recordEclair||0)>0; p.recordEclair=score; }
+  var gagne=score*3;
+  p.pts=(p.pts||0)+gagne;
+  marquerVisite(p); ecrire(p);
+  JEU=null;
+  var m = score>=15?'Impressionnant.' : (score>=10?'Très joli score.' : (score>=5?'Pas mal du tout.':'C\'est un début, recommence !'));
+  APP.innerHTML=reglages()+'<div class="bilan"><div class="note">'+score+'</div>'
+   +'<p>'+esc(m)+'</p>'
+   +'<div class="gain"><span class="pts">+'+gagne+' étoile'+(gagne>1?'s':'')+'</span>'
+   +'<div style="margin-top:6px;font-size:.92em">Ton record : <b>'+(p.recordEclair||score)+'</b> mots en 30 secondes</div></div>'
+   +(record?'<div class="neuf" style="font-size:1.05em">\u{1F3C6} Nouveau record !</div>':'')
+   +'</div><div class="suite" style="justify-content:center;margin-top:18px">'
+   +((p.jetons||0)>0?'<button class="go" id="rejouer">\u{1F3DF}️ Rejouer (1 jeton)</button> ':'')
+   +'<button class="go gris" id="rtAcc">Retour à l\'accueil</button></div>';
+  window.scrollTo(0,0); brancherReglages();
+  if(record){confettis(110);ballons(10);vibrer([0,60,70,120]);}
+  else if(score>=10)confettis(60);
+  var r=document.getElementById('rejouer');
+  if(r)r.onclick=function(){ if(depenserJeton())vueMotEclair(); else go(''); };
+  document.getElementById('rtAcc').onclick=function(){go('');};
+}
+
+/* Éclate les ballons : aucune leçon, de la rapidité et du geste.
+   Des ballons montent, on tape dessus. Une bombe de temps en temps,
+   qui coûte deux secondes : juste assez pour qu'il faille regarder. */
+var BZ=null;
+function vueBallon(){
+  stopVoix();
+  var COU=['#E8577D','#4C9BE8','#38B06B','#9B5CE0','#F2A516','#FF8A00','#15AABF'];
+  APP.innerHTML=reglages()+'<button class="retour" id="rt">&larr; Quitter</button>'
+   +'<div class="jscore"><span>\u{1F388} Éclate les ballons</span>'
+   +'<span id="bsc">\u{1F4A5} 0</span></div>'
+   +'<div class="jchrono"><i id="bbar" style="width:100%"></i></div>'
+   +'<div id="bzone" style="position:relative;height:62vh;border:3px dashed var(--trait);'
+   +'border-radius:16px;overflow:hidden;touch-action:manipulation"></div>'
+   +'<p class="consigne" style="text-align:center;margin-top:8px">Tape les ballons. Évite les bombes.</p>';
+  brancherReglages();
+  var zone=document.getElementById('bzone'), sc=document.getElementById('bsc'), bar=document.getElementById('bbar');
+  BZ={score:0, serie:0, fin:Date.now()+30000, stop:false, objets:[]};
+  document.getElementById('rt').onclick=function(){BZ.stop=true;go('');};
+
+  function naitre(){
+    if(!BZ||BZ.stop)return;
+    var bombe=Math.random()<0.16;
+    var e=document.createElement('div');
+    e.className='ballonj';
+    e.textContent=bombe?'\u{1F4A3}':'\u{1F388}';
+    e.style.position='absolute';
+    e.style.fontSize=(bombe?2.5:2.4+Math.random()*1.3)+'em';
+    if(!bombe)e.style.filter='hue-rotate('+((Math.random()*360)|0)+'deg)';
+    var W=Math.max(60,zone.clientWidth-62);
+    var o={el:e, x:Math.random()*W, y:zone.clientHeight+10,
+           v:(bombe?2.3:1.3+Math.random()*2.1), ph:Math.random()*6.28, bombe:bombe, mort:false};
+    e.style.left=o.x+'px'; e.style.top=o.y+'px';
+    e.addEventListener('click',function(ev){
+      ev.stopPropagation();
+      if(o.mort||!BZ||BZ.stop)return;
+      o.mort=true;
+      if(o.bombe){
+        BZ.fin-=2000; BZ.serie=0;
+        e.textContent='\u{1F4A5}'; vibrer([0,40,50,40]);
+      } else {
+        BZ.score++; BZ.serie++;
+        sc.textContent='\u{1F4A5} '+BZ.score+(BZ.serie>=3?'  \u{1F525} '+BZ.serie:'');
+        e.textContent='✨'; vibrer(12);
+        if(BZ.serie===5){confettis(34);panneau('\u{1F525} 5 d\'affilée !','continue');}
+        if(BZ.serie===12){confettis(70);flammes(0.8);panneau('\u{1F680} 12 d\'affilée !','en feu');}
+      }
+      e.style.transition='transform .22s, opacity .22s';
+      e.style.transform='scale(1.7)'; e.style.opacity='0';
+      setTimeout(function(){if(e.parentNode)e.parentNode.removeChild(e);},230);
+    });
+    zone.appendChild(e);
+    BZ.objets.push(o);
+    if(!BZ.stop)setTimeout(naitre, 380+Math.random()*420);
+  }
+  naitre();
+
+  (function boucle(){
+    if(!BZ||BZ.stop||!document.getElementById('bzone'))return;
+    var reste=BZ.fin-Date.now();
+    if(bar)bar.style.width=Math.max(0,Math.round(reste/30000*100))+'%';
+    if(reste<=0){BZ.stop=true;finBallon(BZ.score);return;}
+    var W=Math.max(60,zone.clientWidth-62);
+    BZ.objets.forEach(function(o){
+      if(o.mort||!o.el.parentNode)return;
+      o.y-=o.v; o.ph+=0.05;
+      var x=o.x+Math.sin(o.ph)*11;
+      if(x<0)x=0; if(x>W)x=W;
+      o.el.style.top=o.y+'px'; o.el.style.left=x+'px';
+      if(o.y<-70){o.mort=true;if(o.el.parentNode)o.el.parentNode.removeChild(o.el);}
+    });
+    BZ.objets=BZ.objets.filter(function(o){return !o.mort;});
+    requestAnimationFrame(boucle);
+  })();
+}
+function finBallon(touches){
+  BZ=null;
+  var p=lire(), record=false;
+  if(touches>(p.recordBallon||0)){record=(p.recordBallon||0)>0;p.recordBallon=touches;}
+  var gagne=Math.min(40, touches*2);
+  p.pts=(p.pts||0)+gagne; marquerVisite(p); ecrire(p);
+  APP.innerHTML=reglages()+'<div class="bilan"><div class="note">'+touches+'</div>'
+   +'<p>'+(touches>=25?'Des réflexes de chat.':(touches>=15?'Joli doigté !':(touches>=8?'Pas mal !':'On recommence ?')))+'</p>'
+   +'<div class="gain"><span class="pts">+'+gagne+' étoile'+(gagne>1?'s':'')+'</span>'
+   +'<div style="margin-top:6px;font-size:.92em">Ton record : <b>'+(p.recordBallon||touches)+'</b> ballons</div></div>'
+   +(record?'<div class="neuf">\u{1F3C6} Nouveau record !</div>':'')
+   +'</div><div class="suite" style="justify-content:center;margin-top:18px">'
+   +((p.jetons||0)>0?'<button class="go" id="rejouerB">\u{1F388} Rejouer (1 jeton)</button> ':'')
+   +'<button class="go gris" id="rtAcc">Retour à l\'accueil</button></div>';
+  window.scrollTo(0,0); brancherReglages();
+  if(record){confettis(100);ballons(8);vibrer([0,60,70,120]);}
+  else if(touches>=15)confettis(55);
+  var r=document.getElementById('rejouerB');
+  if(r)r.onclick=function(){ if(depenserJeton())vueBallon(); else go(''); };
+  document.getElementById('rtAcc').onclick=function(){go('');};
+}
+
+function vueJeux(){
+  stopVoix();
+  var p=lire(), j=p.jetons||0;
+  var h=reglages()+'<button class="retour" id="rt">&larr; Retour</button>'
+   +'<div class="hero"><h1>\u{1F3AE} La salle de jeux</h1>'
+   +'<p>'+(j>0?('Tu as <b>'+j+'</b> jeton'+(j>1?'s':'')+'. Une partie coûte 1 jeton.')
+             :'Tu n\'as pas de jeton. Termine une manche champion, ou fais deux tests dans la journée.')+'</p></div>'
+   +'<div class="chap" id="jE" style="border-left-color:#7C3AED;'+(j>0?'':'opacity:.45')+'">'
+   +'<span class="num" style="background:#7C3AED">⚡</span>'
+   +'<span class="info"><b>Mot éclair</b><small>30 secondes sur ton vocabulaire'
+   +((p.recordEclair||0)?' · record : '+p.recordEclair:'')+'</small></span></div>'
+   +'<div class="chap" id="jB" style="border-left-color:#E8577D;'+(j>0?'':'opacity:.45')+'">'
+   +'<span class="num" style="background:#E8577D">\u{1F388}</span>'
+   +'<span class="info"><b>Éclate les ballons</b><small>30 secondes de rapidité'
+   +((p.recordBallon||0)?' · record : '+p.recordBallon:'')+'</small></span></div>';
+  APP.innerHTML=h; window.scrollTo(0,0); brancherReglages();
+  document.getElementById('rt').onclick=function(){go('');};
+  function lancerJeu(quoi){
+    if(!depenserJeton()){panneau('\u{1F512} Pas de jeton','termine une manche champion');return;}
+    quoi();
+  }
+  document.getElementById('jE').onclick=function(){lancerJeu(vueMotEclair);};
+  document.getElementById('jB').onclick=function(){lancerJeu(vueBallon);};
+}
+
+/* ================= ROUTEUR ================= */
+function router(){
+  /* un rappel resté ouvert ne doit pas se poser par-dessus l'écran suivant */
+  var vieux=document.getElementById('rappel'); if(vieux&&vieux.parentNode)vieux.parentNode.removeChild(vieux);
+  var h=(location.hash||'').replace(/^#/,'');
+  if(!QUI && h!=='qui'){vueQui();return;}
+  if(h==='qui'){vueQui('Qui utilise le classeur ?');return;}
+  if(h==='suivi'){vueSuivi();return;}
+  if(h==='bilan'){vueBilan();return;}
+  if(h==='x2'){vueEclairLangues();return;}
+  if(h==='jeux'){vueJeux();return;}
+  if(h==='defi')vueDefi();
+  else if(h.indexOf('dico-')===0)vueDico(h.slice(5));
+  else if(h.indexOf('defimat-')===0)vueDefiMat(h.slice(8));
+  else if(h.indexOf('e-')===0)vueEclair(h.slice(2));
+  else if(h.indexOf('q-')===0)vueQcm(h.slice(2));
+  else if(h.indexOf('f-')===0)vueFiche(h.slice(2));
+  else if(h.indexOf('m-')===0)vueMatiere(h.slice(2));
+  else vueAccueil();
+}
+document.addEventListener('click',function(ev){
+  var b=ev.target.closest && ev.target.closest('.devoile');
+  if(!b)return;
+  var p2=document.createElement('p');
+  p2.className='phrj ouverte neuve';
+  p2.innerHTML='« '+esc(b.getAttribute('data-t'))+' » <b>'+esc(b.getAttribute('data-a'))+'</b>';
+  b.parentNode.replaceChild(p2,b);
+  try{ localStorage.setItem('classeur5e:phrase:'+QUI, jour()); }catch(e){}
+  confettis(26); vibrer(22);
+});
+window.addEventListener('hashchange',router);
+/* mode hors ligne : une fois installé, le classeur s'ouvre sans réseau */
+if('serviceWorker' in navigator){
+  /* Une nouvelle version mise en ligne doit se voir dès la PREMIÈRE ouverture.
+     Sans ça, la page déjà affichée vient de l'ancien service worker, et il faut
+     fermer puis rouvrir pour voir le changement. */
+  var dejaRecharge=false;
+  function bandeauMaj(){
+    if(document.getElementById('bmaj'))return;
+    var d=document.createElement('button');
+    d.id='bmaj'; d.type='button';
+    d.style.cssText='position:fixed;left:12px;right:12px;bottom:14px;z-index:9995;border:none;'
+     +'border-radius:14px;padding:13px 15px;font:inherit;font-weight:800;color:#fff;cursor:pointer;'
+     +'background:linear-gradient(135deg,#38B06B,#0F9D58);box-shadow:0 6px 20px rgba(0,0,0,.25)';
+    d.textContent='✨ Nouvelle version prête. Touche ici.';
+    d.onclick=function(){location.reload(true);};
+    document.body.appendChild(d);
+  }
+  /* certains navigateurs embarqués n'exposent pas addEventListener ici :
+     une erreur à cet endroit tuerait toute l'application. */
+  if(typeof navigator.serviceWorker.addEventListener==='function'){
+    navigator.serviceWorker.addEventListener('controllerchange',function(){
+      if(dejaRecharge)return;
+      dejaRecharge=true;
+      location.reload();
+    });
+  }
+  window.addEventListener('load',function(){
+    navigator.serviceWorker.register('sw.js').then(function(reg){
+      if(!reg)return;
+      reg.update();
+      if(reg.waiting)bandeauMaj();
+      reg.addEventListener('updatefound',function(){
+        var nv=reg.installing;
+        if(!nv)return;
+        nv.addEventListener('statechange',function(){
+          if(nv.state==='installed' && navigator.serviceWorker.controller)bandeauMaj();
+        });
+      });
+      setInterval(function(){ try{reg.update();}catch(e){} }, 60000);
+    }).catch(function(){});
+  });
+}
+appliquerEch();
+appliquerTheme();
+marquerVisite();
+fetch('data/manifest.json').then(function(r){return r.json();}).then(function(d){MAN=d;router();})
+.catch(function(){APP.innerHTML='<div class="hero"><h1>Oups</h1><p>Le classeur n\'a pas pu se charger. Recharge la page.</p></div>';});
+</script>
+</body>
+</html>
