@@ -3,12 +3,30 @@
  "sous": "Anglais • 5e • Civilisation et vocabulaire de la ville",
  "reflexeSous": "La question posée, et la réponse attendue.",
  "reflexe": [
-  ["On me demande la <b>capitale du Royaume-Uni</b>", "<b>London is the capital of the UK.</b>"],
-  ["On me demande ce qu'est <b>Big Ben</b>", "la <b>cloche</b>, pas la tour : the Elizabeth Tower"],
-  ["On me demande les <b>nations du Royaume-Uni</b>", "<b>quatre</b> : England, Scotland, Wales, Northern Ireland"],
-  ["On me parle des <b>taxis</b>", "<b>black cabs</b> à Londres, <b>yellow taxis</b> à New York"],
-  ["On me demande la <b>statue de la Liberté</b>", "un cadeau de la <b>France</b>, inauguré en <b>1886</b>"],
-  ["Je dis ce qu'il y a dans la ville", "<b>there is</b> + singulier, <b>there are</b> + pluriel"]
+  [
+   "On me demande la <b>capitale du Royaume-Uni</b>",
+   "<b>London is the capital of the UK.</b>"
+  ],
+  [
+   "On me demande ce qu'est <b>Big Ben</b>",
+   "la <b>cloche</b>, pas la tour : the Elizabeth Tower"
+  ],
+  [
+   "On me demande les <b>nations du Royaume-Uni</b>",
+   "<b>quatre</b> : England, Scotland, Wales, Northern Ireland"
+  ],
+  [
+   "On me parle des <b>taxis</b>",
+   "<b>black cabs</b> à Londres, <b>yellow taxis</b> à New York"
+  ],
+  [
+   "On me demande la <b>statue de la Liberté</b>",
+   "un cadeau de la <b>France</b>, inauguré en <b>1886</b>"
+  ],
+  [
+   "Je dis ce qu'il y a dans la ville",
+   "<b>there is</b> + singulier, <b>there are</b> + pluriel"
+  ]
  ],
  "essentiel": "Je sais présenter <mark>Londres</mark> et <mark>New York</mark>. Je dis ce qu'il y a dans une ville avec <mark>there is</mark> et <mark>there are</mark>.",
  "vocab": [
@@ -223,43 +241,73 @@
  "reperes": [
   [
    "Le Royaume-Uni",
-   "Quatre nations : <b>England, Scotland, Wales, Northern Ireland</b>."
+   "Quatre nations : <b>England, Scotland, Wales, Northern Ireland</b>.",
+   null,
+   null,
+   "regle"
   ],
   [
    "La capitale",
-   "<b>London is the capital of the United Kingdom.</b>"
+   "<b>London is the capital of the United Kingdom.</b>",
+   null,
+   null,
+   "regle"
   ],
   [
    "Le drapeau",
-   "Le drapeau britannique s'appelle <b>the Union Jack</b>."
+   "Le drapeau britannique s'appelle <b>the Union Jack</b>.",
+   null,
+   null,
+   "regle"
   ],
   [
    "Big Ben",
-   "Big Ben est le nom de la <b>grande cloche</b>, pas de la tour."
+   "Big Ben est le nom de la <b>grande cloche</b>, pas de la tour.",
+   null,
+   null,
+   "regle"
   ],
   [
    "La tour",
-   "La tour s'appelle <b>the Elizabeth Tower</b> depuis <b>2012</b>."
+   "La tour s'appelle <b>the Elizabeth Tower</b> depuis <b>2012</b>.",
+   null,
+   null,
+   "regle"
   ],
   [
    "Buckingham Palace",
-   "C'est la <b>résidence royale</b> à Londres."
+   "C'est la <b>résidence royale</b> à Londres.",
+   null,
+   null,
+   "regle"
   ],
   [
    "Les transports de Londres",
-   "<b>Red double-decker buses</b> et <b>black cabs</b>."
+   "<b>Red double-decker buses</b> et <b>black cabs</b>.",
+   null,
+   null,
+   "regle"
   ],
   [
    "New York",
-   "<b>New York is in the USA.</b> Les taxis y sont <b>jaunes</b>."
+   "<b>New York is in the USA.</b> Les taxis y sont <b>jaunes</b>.",
+   null,
+   null,
+   "regle"
   ],
   [
    "La statue de la Liberté",
-   "Un cadeau de la <b>France</b>, inauguré en <b>1886</b>."
+   "Un cadeau de la <b>France</b>, inauguré en <b>1886</b>.",
+   null,
+   null,
+   "regle"
   ],
   [
    "There is / There are",
-   "<b>There is</b> + singulier. <b>There are</b> + pluriel."
+   "<b>There is</b> + singulier. <b>There are</b> + pluriel.",
+   null,
+   null,
+   "regle"
   ]
  ],
  "cours": [

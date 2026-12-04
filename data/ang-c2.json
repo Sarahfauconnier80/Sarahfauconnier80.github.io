@@ -3,12 +3,30 @@
  "sous": "Anglais • 5e • Physique, caractère et portrait",
  "reflexeSous": "Avant d'écrire, je regarde le mot qui suit.",
  "reflexe": [
-  ["C'est un <b>adjectif</b> : shy, funny, kind", "<b>BE</b> : she is shy"],
-  ["C'est une <b>partie du corps</b> : hair, eyes, freckles", "<b>HAVE</b> : she has blue eyes"],
-  ["C'est un objet <b>porté</b> : glasses, a skirt", "<b>WEAR</b> : she wears glasses"],
-  ["Je nie un <b>adjectif</b>", "<b>isn't</b>, sans do : she isn't shy"],
-  ["Je nie le <b>physique</b>", "<b>doesn't have</b> : she doesn't have freckles"],
-  ["Plusieurs adjectifs devant <b>hair</b>", "longueur, forme, couleur : long curly brown hair"]
+  [
+   "C'est un <b>adjectif</b> : shy, funny, kind",
+   "<b>BE</b> : she is shy"
+  ],
+  [
+   "C'est une <b>partie du corps</b> : hair, eyes, freckles",
+   "<b>HAVE</b> : she has blue eyes"
+  ],
+  [
+   "C'est un objet <b>porté</b> : glasses, a skirt",
+   "<b>WEAR</b> : she wears glasses"
+  ],
+  [
+   "Je nie un <b>adjectif</b>",
+   "<b>isn't</b>, sans do : she isn't shy"
+  ],
+  [
+   "Je nie le <b>physique</b>",
+   "<b>doesn't have</b> : she doesn't have freckles"
+  ],
+  [
+   "Plusieurs adjectifs devant <b>hair</b>",
+   "longueur, forme, couleur : long curly brown hair"
+  ]
  ],
  "essentiel": "Pour le <mark>physique</mark>, j'utilise <mark>HAVE</mark>. Pour le <mark>caractère</mark>, j'utilise <mark>BE</mark>.",
  "vocab": [
@@ -261,43 +279,73 @@
  "reperes": [
   [
    "BE + adjectif",
-   "<b>She is shy.</b> Elle est timide."
+   "<b>She is shy.</b> Elle est timide.",
+   null,
+   null,
+   "verbe"
   ],
   [
    "HAVE + partie du corps",
-   "<b>She has brown hair.</b> Elle a les cheveux bruns."
+   "<b>She has brown hair.</b> Elle a les cheveux bruns.",
+   null,
+   null,
+   "verbe"
   ],
   [
    "La négation de BE",
-   "<b>She isn't shy.</b> Elle n'est pas timide."
+   "<b>She isn't shy.</b> Elle n'est pas timide.",
+   null,
+   null,
+   "verbe"
   ],
   [
    "La négation de HAVE",
-   "<b>She doesn't have freckles.</b>"
+   "<b>She doesn't have freckles.</b>",
+   null,
+   null,
+   "verbe"
   ],
   [
    "La question avec BE",
-   "<b>Is she shy?</b> Est-elle timide ?"
+   "<b>Is she shy?</b> Est-elle timide ?",
+   null,
+   null,
+   "verbe"
   ],
   [
    "Les yeux",
-   "<b>He has blue eyes.</b> Toujours au pluriel."
+   "<b>He has blue eyes.</b> Toujours au pluriel.",
+   null,
+   null,
+   "regle"
   ],
   [
    "Les cheveux",
-   "<b>She has long hair.</b> Jamais de -s à hair."
+   "<b>She has long hair.</b> Jamais de -s à hair.",
+   null,
+   null,
+   "regle"
   ],
   [
    "Porter",
-   "<b>to wear</b> pour les vêtements et les lunettes."
+   "<b>to wear</b> pour les vêtements et les lunettes.",
+   null,
+   null,
+   "regle"
   ],
   [
    "L'ordre des adjectifs",
-   "longueur, puis forme, puis couleur : <b>long curly brown hair</b>."
+   "longueur, puis forme, puis couleur : <b>long curly brown hair</b>.",
+   null,
+   null,
+   "regle"
   ],
   [
    "L'adjectif ne change pas",
-   "<b>a kind boy</b>, <b>two kind boys</b>. Jamais de -s."
+   "<b>a kind boy</b>, <b>two kind boys</b>. Jamais de -s.",
+   null,
+   null,
+   "regle"
   ]
  ],
  "cours": [

@@ -90,7 +90,9 @@
      "la phrase reste en suspens"
     ]
    ],
-   "Après un signe fort qui termine la phrase, le mot suivant prend une majuscule."
+   "Après un signe fort qui termine la phrase, le mot suivant prend une majuscule.",
+   null,
+   "regle"
   ],
   [
    "La ponctuation faible",
@@ -108,7 +110,9 @@
      "ils annoncent"
     ]
    ],
-   "Elle ne ferme pas la phrase. Pas de majuscule après."
+   "Elle ne ferme pas la phrase. Pas de majuscule après.",
+   null,
+   "regle"
   ],
   [
    "Les autres signes",
@@ -125,7 +129,10 @@
      "<b>( )</b> les parenthèses",
      "une précision en plus"
     ]
-   ]
+   ],
+   null,
+   null,
+   "regle"
   ],
   [
    "Les quatre emplois de la virgule",
@@ -146,7 +153,10 @@
      "un mot mis en apostrophe",
      "Monsieur, écoutez-moi."
     ]
-   ]
+   ],
+   null,
+   null,
+   "regle"
   ],
   [
    "Les espaces en français",
@@ -168,7 +178,9 @@
      "une espace de chaque côté"
     ]
    ],
-   "C'est une règle propre au français. L'anglais ne la suit pas."
+   "C'est une règle propre au français. L'anglais ne la suit pas.",
+   null,
+   "regle"
   ],
   [
    "Ce qu'annoncent les deux-points",
@@ -185,7 +197,10 @@
      "une parole rapportée",
      "Il dit : « Je viens. »"
     ]
-   ]
+   ],
+   null,
+   null,
+   "regle"
   ]
  ],
  "cours": [

@@ -89,7 +89,10 @@
      "La scène étudiée",
      "acte <b>II</b>, scène <b>7</b>"
     ]
-   ]
+   ],
+   null,
+   null,
+   "regle"
   ],
   [
    "Qui est qui",
@@ -115,7 +118,9 @@
      "l'autre valet"
     ]
    ],
-   "Scapin est au service de Léandre. Il trompe Géronte, le père."
+   "Scapin est au service de Léandre. Il trompe Géronte, le père.",
+   null,
+   "regle"
   ],
   [
    "Les étapes du récit de Scapin",
@@ -145,7 +150,9 @@
      "panique"
     ]
    ],
-   "Scapin monte l'inquiétude marche après marche, avant de demander l'argent."
+   "Scapin monte l'inquiétude marche après marche, avant de demander l'argent.",
+   null,
+   "regle"
   ],
   [
    "Les formes du comique",
@@ -171,7 +178,9 @@
      "coups, grimaces, mouvements du corps"
     ]
    ],
-   "Le cours en donne quatre. Le cinquième, le geste, est au programme aussi."
+   "Le cours en donne quatre. Le cinquième, le geste, est au programme aussi.",
+   null,
+   "regle"
   ],
   [
    "La mise en scène de Podalydès",
@@ -193,7 +202,9 @@
      "montrer l'avarice de Géronte"
     ]
    ],
-   "Mise en scène créée en 2017 à la Comédie-Française."
+   "Mise en scène créée en 2017 à la Comédie-Française.",
+   null,
+   "regle"
   ]
  ],
  "cours": [

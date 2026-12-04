@@ -3,12 +3,30 @@
  "sous": "Anglais • 5e • BE, HAVE, THERE IS / ARE et le présent simple",
  "reflexeSous": "La question à te poser avant d'écrire une phrase.",
  "reflexe": [
-  ["C'est un <b>âge</b> ou un <b>caractère</b>", "<b>BE</b> : I am 12, he is funny"],
-  ["C'est le <b>corps</b> ou un objet <b>possédé</b>", "<b>HAVE</b> : she has blue eyes"],
-  ["C'est ce qu'il y a dans un <b>lieu</b>", "<b>THERE IS</b> ou <b>THERE ARE</b> : there is a cat"],
-  ["Je mets <b>BE</b> à la forme négative", "<b>isn't</b>, sans do : she isn't English"],
-  ["Je mets un <b>autre verbe</b> à la forme négative", "<b>don't</b> ou <b>doesn't</b> : she doesn't play"],
-  ["Je réponds <b>Yes</b> ou <b>No</b>", "je reprends l'auxiliaire : Yes, I <b>do</b>."]
+  [
+   "C'est un <b>âge</b> ou un <b>caractère</b>",
+   "<b>BE</b> : I am 12, he is funny"
+  ],
+  [
+   "C'est le <b>corps</b> ou un objet <b>possédé</b>",
+   "<b>HAVE</b> : she has blue eyes"
+  ],
+  [
+   "C'est ce qu'il y a dans un <b>lieu</b>",
+   "<b>THERE IS</b> ou <b>THERE ARE</b> : there is a cat"
+  ],
+  [
+   "Je mets <b>BE</b> à la forme négative",
+   "<b>isn't</b>, sans do : she isn't English"
+  ],
+  [
+   "Je mets un <b>autre verbe</b> à la forme négative",
+   "<b>don't</b> ou <b>doesn't</b> : she doesn't play"
+  ],
+  [
+   "Je réponds <b>Yes</b> ou <b>No</b>",
+   "je reprends l'auxiliaire : Yes, I <b>do</b>."
+  ]
  ],
  "essentiel": "Quatre outils suffisent : <mark>BE</mark>, <mark>HAVE</mark>, <mark>THERE IS / ARE</mark> et le <mark>présent simple</mark>.",
  "vocab": [
@@ -223,43 +241,73 @@
  "reperes": [
   [
    "BE au présent",
-   "<b>I am</b>, you are, <b>he / she / it is</b>, we are, they are."
+   "<b>I am</b>, you are, <b>he / she / it is</b>, we are, they are.",
+   null,
+   null,
+   "verbe"
   ],
   [
    "BE à la forme négative",
-   "I'm not, you aren't, <b>he isn't</b>, we aren't, they aren't."
+   "I'm not, you aren't, <b>he isn't</b>, we aren't, they aren't.",
+   null,
+   null,
+   "verbe"
   ],
   [
    "HAVE au présent",
-   "<b>I / you / we / they have</b>, <b>he / she / it has</b>."
+   "<b>I / you / we / they have</b>, <b>he / she / it has</b>.",
+   null,
+   null,
+   "verbe"
   ],
   [
    "HAVE à la forme négative",
-   "I <b>don't have</b>, he <b>doesn't have</b>."
+   "I <b>don't have</b>, he <b>doesn't have</b>.",
+   null,
+   null,
+   "verbe"
   ],
   [
    "There is / There are",
-   "<b>There is</b> + singulier. <b>There are</b> + pluriel."
+   "<b>There is</b> + singulier. <b>There are</b> + pluriel.",
+   null,
+   null,
+   "regle"
   ],
   [
    "Présent simple",
-   "I play, <b>he plays</b>. Le -s n'arrive qu'à la 3e personne."
+   "I play, <b>he plays</b>. Le -s n'arrive qu'à la 3e personne.",
+   null,
+   null,
+   "verbe"
   ],
   [
    "Le -s qui devient -es",
-   "après ch, sh, x, s, o : watch<b>es</b>, go<b>es</b>."
+   "après ch, sh, x, s, o : watch<b>es</b>, go<b>es</b>.",
+   null,
+   null,
+   "regle"
   ],
   [
    "Le -y qui devient -ies",
-   "consonne + y : stud<b>ies</b>, cr<b>ies</b>."
+   "consonne + y : stud<b>ies</b>, cr<b>ies</b>.",
+   null,
+   null,
+   "regle"
   ],
   [
    "Les questions",
-   "<b>Do</b> + I / you / we / they. <b>Does</b> + he / she / it."
+   "<b>Do</b> + I / you / we / they. <b>Does</b> + he / she / it.",
+   null,
+   null,
+   "verbe"
   ],
   [
    "Les réponses courtes",
-   "Yes, I <b>do</b>. No, she <b>doesn't</b>. Yes, she <b>is</b>."
+   "Yes, I <b>do</b>. No, she <b>doesn't</b>. Yes, she <b>is</b>.",
+   null,
+   null,
+   "verbe"
   ]
  ],
  "cours": [

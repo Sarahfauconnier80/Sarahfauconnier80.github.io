@@ -3,12 +3,30 @@
  "sous": "Physique-chimie • 5e • Fiches 3 et 4",
  "reflexeSous": "Ce que tu vois dans l'expérience, et ce que ça prouve.",
  "reflexe": [
-  ["La poudre blanche devient <b>bleue</b>", "il y a de l'<b>eau</b>"],
-  ["L'eau de chaux se <b>trouble</b>", "c'est du <b>dioxyde de carbone</b>"],
-  ["Je vois <b>deux couches</b> après le repos", "mélange hétérogène, liquides <b>non miscibles</b>"],
-  ["L'énoncé parle de deux <b>liquides</b>", "je dis miscibles, jamais solubles"],
-  ["On me demande la masse de la solution", "j'additionne la masse du soluté et celle du solvant"],
-  ["On me demande de récupérer le sel dissous", "je fais <b>évaporer</b> l'eau, le filtre ne suffit pas"]
+  [
+   "La poudre blanche devient <b>bleue</b>",
+   "il y a de l'<b>eau</b>"
+  ],
+  [
+   "L'eau de chaux se <b>trouble</b>",
+   "c'est du <b>dioxyde de carbone</b>"
+  ],
+  [
+   "Je vois <b>deux couches</b> après le repos",
+   "mélange hétérogène, liquides <b>non miscibles</b>"
+  ],
+  [
+   "L'énoncé parle de deux <b>liquides</b>",
+   "je dis miscibles, jamais solubles"
+  ],
+  [
+   "On me demande la masse de la solution",
+   "j'additionne la masse du soluté et celle du solvant"
+  ],
+  [
+   "On me demande de récupérer le sel dissous",
+   "je fais <b>évaporer</b> l'eau, le filtre ne suffit pas"
+  ]
  ],
  "essentiel": "Un mélange a <mark>une seule phase</mark> ou <mark>plusieurs phases</mark>. Deux liquides qui donnent une seule phase sont <mark>miscibles</mark>. Un solide qui semble disparaître dans l'eau est <mark>dissous</mark>. Deux tests sont à connaître : le <mark>sulfate de cuivre anhydre</mark> pour l'eau, l'<mark>eau de chaux</mark> pour le CO₂.",
  "lexique": [
@@ -77,43 +95,73 @@
  "reperes": [
   [
    "Test de l'eau",
-   "<b>Sulfate de cuivre anhydre.</b> Blanc &rarr; bleu : il y a de l'eau."
+   "<b>Sulfate de cuivre anhydre.</b> Blanc &rarr; bleu : il y a de l'eau.",
+   null,
+   null,
+   "regle"
   ],
   [
    "Test du gaz",
-   "<b>Eau de chaux.</b> Claire &rarr; trouble : c'est du dioxyde de carbone (CO₂)."
+   "<b>Eau de chaux.</b> Claire &rarr; trouble : c'est du dioxyde de carbone (CO₂).",
+   null,
+   null,
+   "regle"
   ],
   [
    "1 phase",
-   "<b>Mélange homogène.</b> Pour deux liquides : ils sont <b>miscibles</b>."
+   "<b>Mélange homogène.</b> Pour deux liquides : ils sont <b>miscibles</b>.",
+   null,
+   null,
+   "regle"
   ],
   [
    "2 phases",
-   "<b>Mélange hétérogène.</b> Pour deux liquides : ils sont <b>non miscibles</b>."
+   "<b>Mélange hétérogène.</b> Pour deux liquides : ils sont <b>non miscibles</b>.",
+   null,
+   null,
+   "regle"
   ],
   [
    "Masse",
-   "<b>m solution = m soluté + m solvant.</b> La masse se conserve."
+   "<b>m solution = m soluté + m solvant.</b> La masse se conserve.",
+   null,
+   null,
+   "regle"
   ],
   [
    "Volume",
-   "<b>Le volume ne se conserve pas</b> lors d'une dissolution."
+   "<b>Le volume ne se conserve pas</b> lors d'une dissolution.",
+   null,
+   null,
+   "regle"
   ],
   [
    "Solubilité",
-   "En <b>grammes par litre (g/L)</b>, pour une <b>température donnée</b>."
+   "En <b>grammes par litre (g/L)</b>, pour une <b>température donnée</b>.",
+   null,
+   null,
+   "regle"
   ],
   [
    "Masses",
-   "<b>1 kg = 1 000 g.</b> Donc 250 g = 0,250 kg."
+   "<b>1 kg = 1 000 g.</b> Donc 250 g = 0,250 kg.",
+   null,
+   null,
+   "date"
   ],
   [
    "Volumes",
-   "<b>1 L = 100 cL = 1 000 mL.</b> Et 1 mL = 1 cm³."
+   "<b>1 L = 100 cL = 1 000 mL.</b> Et 1 mL = 1 cm³.",
+   null,
+   null,
+   "date"
   ],
   [
    "Pourcentage",
-   "<b>10 % de 65 L</b> = 65 × 10 ÷ 100 = 6,5 L."
+   "<b>10 % de 65 L</b> = 65 × 10 ÷ 100 = 6,5 L.",
+   null,
+   null,
+   "regle"
   ]
  ],
  "cours": [

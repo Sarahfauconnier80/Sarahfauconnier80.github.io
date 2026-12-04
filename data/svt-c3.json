@@ -3,12 +3,30 @@
  "sous": "Et comment analyser une expérience",
  "reflexeSous": "Ce que le document te montre, et ce qu'il prouve.",
  "reflexe": [
-  ["L'eau de chaux se <b>trouble</b>", "le muscle rejette du <b>dioxyde de carbone</b>"],
-  ["La réserve de glucose <b>baisse</b>", "le muscle consomme du glucose pendant l'effort"],
-  ["Les cellules sont <b>pâles</b>", "il reste peu de glucose"],
-  ["Deux montages, un seul avec le muscle", "celui <b>sans</b> muscle est le témoin"],
-  ["On me demande ce que je vois", "je décris sans expliquer, c'est l'observation"],
-  ["On me demande qui transporte", "c'est le <b>sang</b>, à l'aller comme au retour"]
+  [
+   "L'eau de chaux se <b>trouble</b>",
+   "le muscle rejette du <b>dioxyde de carbone</b>"
+  ],
+  [
+   "La réserve de glucose <b>baisse</b>",
+   "le muscle consomme du glucose pendant l'effort"
+  ],
+  [
+   "Les cellules sont <b>pâles</b>",
+   "il reste peu de glucose"
+  ],
+  [
+   "Deux montages, un seul avec le muscle",
+   "celui <b>sans</b> muscle est le témoin"
+  ],
+  [
+   "On me demande ce que je vois",
+   "je décris sans expliquer, c'est l'observation"
+  ],
+  [
+   "On me demande qui transporte",
+   "c'est le <b>sang</b>, à l'aller comme au retour"
+  ]
  ],
  "essentiel": "Le muscle consomme du glucose et du dioxygène. Il rejette du dioxyde de carbone.",
  "lexique": [
@@ -87,7 +105,9 @@
      "j'explique, puis je réponds"
     ]
    ],
-   "C'est la trame de ton prof. Elle ne change jamais."
+   "C'est la trame de ton prof. Elle ne change jamais.",
+   null,
+   "reciter"
   ],
   [
    "Ce qui entre, ce qui sort",
@@ -104,7 +124,10 @@
      "Transporteur",
      "le sang"
     ]
-   ]
+   ],
+   null,
+   null,
+   "regle"
   ],
   [
    "Le test du dioxyde de carbone",
@@ -117,7 +140,10 @@
      "Eau de chaux trouble",
      "dioxyde de carbone présent"
     ]
-   ]
+   ],
+   null,
+   null,
+   "regle"
   ],
   [
    "L'expérience du glucose",
@@ -138,7 +164,10 @@
      "Résultat",
      "la réserve passe d'environ 22 à 4 g/kg"
     ]
-   ]
+   ],
+   null,
+   null,
+   "regle"
   ],
   [
    "Le glucose pendant l'effort",
@@ -156,7 +185,9 @@
      "la réserve remonte"
     ]
    ],
-   "Sur la coloration : rose intense = beaucoup de glucose, pâle = peu."
+   "Sur la coloration : rose intense = beaucoup de glucose, pâle = peu.",
+   null,
+   "regle"
   ],
   [
    "Les mots pour conclure",
@@ -173,7 +204,10 @@
      "Donc je conclus que",
      "la réponse"
     ]
-   ]
+   ],
+   null,
+   null,
+   "regle"
   ]
  ],
  "cours": [

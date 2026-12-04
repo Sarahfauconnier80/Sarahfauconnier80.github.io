@@ -3,12 +3,30 @@
  "sous": "Histoire • 5e • Chapitre H2 • VIIe au XIIIe siècle",
  "reflexeSous": "Un mot dans la question, une réponse immédiate.",
  "reflexe": [
-  ["La question parle du <b>chef de tout l'empire</b>", "le calife, le successeur de Muhammad"],
-  ["La question parle d'un <b>juge</b> ou d'une <b>province</b>", "le cadi juge, l'émir dirige la province"],
-  ["On me donne la date <b>622</b>", "l'Hégire : on quitte La Mecque pour Médine"],
-  ["On cite <b>Bagdad</b>, <b>Le Caire</b> ou <b>Cordoue</b>", "Abbassides, Fatimides, Omeyyades"],
-  ["La question dit <b>Muhammad</b>", "un prophète, jamais un dieu"],
-  ["On me demande de <b>présenter</b> un document", "nature, auteur, date, sujet"]
+  [
+   "La question parle du <b>chef de tout l'empire</b>",
+   "le calife, le successeur de Muhammad"
+  ],
+  [
+   "La question parle d'un <b>juge</b> ou d'une <b>province</b>",
+   "le cadi juge, l'émir dirige la province"
+  ],
+  [
+   "On me donne la date <b>622</b>",
+   "l'Hégire : on quitte La Mecque pour Médine"
+  ],
+  [
+   "On cite <b>Bagdad</b>, <b>Le Caire</b> ou <b>Cordoue</b>",
+   "Abbassides, Fatimides, Omeyyades"
+  ],
+  [
+   "La question dit <b>Muhammad</b>",
+   "un prophète, jamais un dieu"
+  ],
+  [
+   "On me demande de <b>présenter</b> un document",
+   "nature, auteur, date, sujet"
+  ]
  ],
  "essentiel": "Au <mark>VIIe siècle</mark>, Muhammad prêche l'islam. Après lui, les <mark>califes</mark> conquièrent un empire sur trois continents.",
  "lexique": [
@@ -77,15 +95,24 @@
  "reperes": [
   [
    "VIIe s.",
-   "Naissance de l'islam en Arabie."
+   "Naissance de l'islam en Arabie.",
+   null,
+   null,
+   "date"
   ],
   [
    "622",
-   "<b>L'Hégire.</b> Muhammad quitte La Mecque pour Médine. Début du calendrier musulman."
+   "<b>L'Hégire.</b> Muhammad quitte La Mecque pour Médine. Début du calendrier musulman.",
+   null,
+   null,
+   "date"
   ],
   [
    "630",
-   "Muhammad prend La Mecque avec son armée."
+   "Muhammad prend La Mecque avec son armée.",
+   null,
+   null,
+   "date"
   ],
   [
    "Qui règne, et depuis où",
@@ -107,19 +134,30 @@
      "les Fatimides, au Caire"
     ]
    ],
-   "Les Omeyyades commencent à Damas. Cordoue vient après leur chute."
+   "Les Omeyyades commencent à Damas. Cordoue vient après leur chute.",
+   null,
+   "date"
   ],
   [
    "632",
-   "Mort de Muhammad. Les califes lui succèdent."
+   "Mort de Muhammad. Les califes lui succèdent.",
+   null,
+   null,
+   "date"
   ],
   [
    "969",
-   "<b>Fondation du Caire</b> par les Fatimides."
+   "<b>Fondation du Caire</b> par les Fatimides.",
+   null,
+   null,
+   "date"
   ],
   [
    "1258",
-   "Les Mongols prennent Bagdad. Fin du califat abbasside."
+   "Les Mongols prennent Bagdad. Fin du califat abbasside.",
+   null,
+   null,
+   "date"
   ]
  ],
  "cours": [

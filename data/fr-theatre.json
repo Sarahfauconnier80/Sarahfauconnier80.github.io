@@ -149,7 +149,9 @@
      "ce que dit un personnage"
     ]
    ],
-   "La scène change dès qu'un personnage entre ou sort."
+   "La scène change dès qu'un personnage entre ou sort.",
+   null,
+   "regle"
   ],
   [
    "Qui parle, et à qui",
@@ -174,7 +176,10 @@
      "Une didascalie",
      "à personne : c'est écrit"
     ]
-   ]
+   ],
+   null,
+   null,
+   "regle"
   ],
   [
    "Les cinq formes du comique",
@@ -200,7 +205,9 @@
      "coups, chutes, grimaces"
     ]
    ],
-   "Souvent, le public en sait plus que le personnage."
+   "Souvent, le public en sait plus que le personnage.",
+   null,
+   "regle"
   ],
   [
    "Les deux grands genres",
@@ -213,7 +220,10 @@
      "La tragédie",
      "on pleure, la fin est malheureuse"
     ]
-   ]
+   ],
+   null,
+   null,
+   "regle"
   ]
  ],
  "extras": [

@@ -3,12 +3,30 @@
  "sous": "EMC • 5e • Chapitre 1",
  "reflexeSous": "Le sujet de la loi te donne sa colonne.",
  "reflexe": [
-  ["La loi parle d'une <b>élection</b>", "droits politiques : 1944, 2000"],
-  ["La loi parle de <b>famille</b>, de nom ou du corps", "vie privée et familiale : 1970, 1975, 2002"],
-  ["La loi parle de <b>travail</b> ou d'<b>argent</b>", "droits économiques : 1965, 1972, 1983"],
-  ["La question dit <b>IVG</b>", "la loi Veil, portée par Simone Veil, en 1975"],
-  ["On me demande si l'égalité est <b>réelle</b>", "non : il reste des écarts de salaire"],
-  ["On me demande mon <b>avis</b>", "ma réponse, puis parce que, puis un exemple"]
+  [
+   "La loi parle d'une <b>élection</b>",
+   "droits politiques : 1944, 2000"
+  ],
+  [
+   "La loi parle de <b>famille</b>, de nom ou du corps",
+   "vie privée et familiale : 1970, 1975, 2002"
+  ],
+  [
+   "La loi parle de <b>travail</b> ou d'<b>argent</b>",
+   "droits économiques : 1965, 1972, 1983"
+  ],
+  [
+   "La question dit <b>IVG</b>",
+   "la loi Veil, portée par Simone Veil, en 1975"
+  ],
+  [
+   "On me demande si l'égalité est <b>réelle</b>",
+   "non : il reste des écarts de salaire"
+  ],
+  [
+   "On me demande mon <b>avis</b>",
+   "ma réponse, puis parce que, puis un exemple"
+  ]
  ],
  "essentiel": "L'égalité femmes-hommes est un <mark>principe de la République</mark>. Elle est écrite dans la Constitution. Elle n'a pas été donnée : elle a été <mark>gagnée loi après loi</mark>. Aujourd'hui elle est dans la loi, mais pas encore dans la vraie vie.",
  "lexique": [
@@ -65,47 +83,80 @@
  "reperes": [
   [
    "1944",
-   "<b>Droit de vote et d'éligibilité.</b> Les femmes peuvent voter. Elles peuvent aussi être élues."
+   "<b>Droit de vote et d'éligibilité.</b> Les femmes peuvent voter. Elles peuvent aussi être élues.",
+   null,
+   null,
+   "date"
   ],
   [
    "1946",
-   "<b>Le Préambule de la Constitution.</b> Il écrit que la loi garantit aux femmes les mêmes droits qu'aux hommes."
+   "<b>Le Préambule de la Constitution.</b> Il écrit que la loi garantit aux femmes les mêmes droits qu'aux hommes.",
+   null,
+   null,
+   "date"
   ],
   [
    "1965",
-   "<b>Travail et banque.</b> Une femme mariée peut travailler et ouvrir un compte sans l'accord de son mari."
+   "<b>Travail et banque.</b> Une femme mariée peut travailler et ouvrir un compte sans l'accord de son mari.",
+   null,
+   null,
+   "date"
   ],
   [
    "1970",
-   "<b>Autorité parentale conjointe.</b> Les deux parents sont responsables de l'enfant, à égalité."
+   "<b>Autorité parentale conjointe.</b> Les deux parents sont responsables de l'enfant, à égalité.",
+   null,
+   null,
+   "date"
   ],
   [
    "1972",
-   "<b>Égalité de rémunération.</b> Le principe « même salaire pour le même travail » entre dans la loi."
+   "<b>Égalité de rémunération.</b> Le principe « même salaire pour le même travail » entre dans la loi.",
+   null,
+   null,
+   "date"
   ],
   [
    "1975",
-   "<b>Loi Veil sur l'IVG.</b> Portée par la ministre Simone Veil."
+   "<b>Loi Veil sur l'IVG.</b> Portée par la ministre Simone Veil.",
+   null,
+   null,
+   "date"
   ],
   [
    "1983",
-   "<b>Égalité professionnelle.</b> La discrimination au travail est interdite."
+   "<b>Égalité professionnelle.</b> La discrimination au travail est interdite.",
+   null,
+   null,
+   "date"
   ],
   [
    "2000",
-   "<b>Loi sur la parité.</b> Autant de femmes que d'hommes sur les listes électorales."
+   "<b>Loi sur la parité.</b> Autant de femmes que d'hommes sur les listes électorales.",
+   null,
+   null,
+   "date"
   ],
   [
    "2002",
-   "<b>Nom de famille.</b> L'enfant peut porter le nom du père, de la mère, ou les deux."
+   "<b>Nom de famille.</b> L'enfant peut porter le nom du père, de la mère, ou les deux.",
+   null,
+   null,
+   "date"
   ],
   [
    "2006",
-   "<b>Égalité salariale.</b> Une nouvelle loi oblige les entreprises à réduire les écarts de salaire."
+   "<b>Égalité salariale.</b> Une nouvelle loi oblige les entreprises à réduire les écarts de salaire.",
+   null,
+   null,
+   "date"
   ],
   [
    "8 mars",
-   "<b>Journée internationale des droits des femmes.</b> Ce n'est pas une loi."
+   "<b>Journée internationale des droits des femmes.</b> Ce n'est pas une loi.",
+   null,
+   null,
+   "date"
   ]
  ],
  "cours": [

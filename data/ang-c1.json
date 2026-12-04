@@ -3,12 +3,30 @@
  "sous": "Anglais • 5e • Vocabulaire de début d'année",
  "reflexeSous": "Avant d'écrire, je repère ce que je dis.",
  "reflexe": [
-  ["Je donne mon <b>âge</b>", "<b>BE</b> : I am 12 years old"],
-  ["Je dis ma <b>ville</b>", "<b>in</b> : I live in Amiens"],
-  ["Le mot est un <b>loisir</b> : boxe, patinage", "<b>-ing</b> : I like boxing"],
-  ["Le sujet est <b>he</b>, <b>she</b> ou <b>it</b>", "verbe + <b>-s</b> : he likes pizza"],
-  ["J'écris un <b>rang</b> : 1, 2, 3", "l'<b>ordinal</b> : first, second, third"],
-  ["J'écris un <b>jour</b> ou un <b>mois</b>", "<b>majuscule</b> : Monday, November"]
+  [
+   "Je donne mon <b>âge</b>",
+   "<b>BE</b> : I am 12 years old"
+  ],
+  [
+   "Je dis ma <b>ville</b>",
+   "<b>in</b> : I live in Amiens"
+  ],
+  [
+   "Le mot est un <b>loisir</b> : boxe, patinage",
+   "<b>-ing</b> : I like boxing"
+  ],
+  [
+   "Le sujet est <b>he</b>, <b>she</b> ou <b>it</b>",
+   "verbe + <b>-s</b> : he likes pizza"
+  ],
+  [
+   "J'écris un <b>rang</b> : 1, 2, 3",
+   "l'<b>ordinal</b> : first, second, third"
+  ],
+  [
+   "J'écris un <b>jour</b> ou un <b>mois</b>",
+   "<b>majuscule</b> : Monday, November"
+  ]
  ],
  "essentiel": "Je dis mon <mark>nom</mark>, mon <mark>âge</mark> et ce que j'<mark>aime</mark>. Pour l'âge, j'utilise <mark>I am</mark>, jamais I have.",
  "vocab": [
@@ -297,43 +315,73 @@
  "reperes": [
   [
    "Mon nom",
-   "<b>What is your name?</b> &rarr; <b>My name is Louka.</b>"
+   "<b>What is your name?</b> &rarr; <b>My name is Louka.</b>",
+   null,
+   null,
+   "reciter"
   ],
   [
    "Mon âge",
-   "<b>How old are you?</b> &rarr; <b>I am 12 years old.</b>"
+   "<b>How old are you?</b> &rarr; <b>I am 12 years old.</b>",
+   null,
+   null,
+   "reciter"
   ],
   [
    "Ma ville",
-   "<b>Where do you live?</b> &rarr; <b>I live in Amiens.</b>"
+   "<b>Where do you live?</b> &rarr; <b>I live in Amiens.</b>",
+   null,
+   null,
+   "reciter"
   ],
   [
    "Ma famille",
-   "<b>Do you have brothers or sisters?</b> &rarr; <b>I have one brother.</b>"
+   "<b>Do you have brothers or sisters?</b> &rarr; <b>I have one brother.</b>",
+   null,
+   null,
+   "reciter"
   ],
   [
    "Mon animal",
-   "<b>Do you have a pet?</b> &rarr; <b>Yes, I do.</b>"
+   "<b>Do you have a pet?</b> &rarr; <b>Yes, I do.</b>",
+   null,
+   null,
+   "reciter"
   ],
   [
    "Mes goûts",
-   "<b>What do you like?</b> &rarr; <b>I like pizza.</b>"
+   "<b>What do you like?</b> &rarr; <b>I like pizza.</b>",
+   null,
+   null,
+   "reciter"
   ],
   [
    "Mon loisir préféré",
-   "<b>My favourite hobby is boxing.</b>"
+   "<b>My favourite hobby is boxing.</b>",
+   null,
+   null,
+   "reciter"
   ],
   [
    "Ma boisson préférée",
-   "<b>My favourite drink is iced tea.</b>"
+   "<b>My favourite drink is iced tea.</b>",
+   null,
+   null,
+   "reciter"
   ],
   [
    "Les ordinaux",
-   "1<b>st</b>, 2<b>nd</b>, 3<b>rd</b>, puis <b>-th</b> pour presque tous les autres."
+   "1<b>st</b>, 2<b>nd</b>, 3<b>rd</b>, puis <b>-th</b> pour presque tous les autres.",
+   null,
+   null,
+   "regle"
   ],
   [
    "La date",
-   "<b>Monday, 2nd November.</b> Le jour prend une majuscule."
+   "<b>Monday, 2nd November.</b> Le jour prend une majuscule.",
+   null,
+   null,
+   "regle"
   ]
  ],
  "cours": [

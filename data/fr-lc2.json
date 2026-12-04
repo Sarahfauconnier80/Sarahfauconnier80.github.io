@@ -3,12 +3,30 @@
  "sous": "Annie Jay • roman historique",
  "reflexeSous": "Un geste du récit, un nom à donner.",
  "reflexe": [
-  ["Un adulte <b>exploite</b> les enfants de sa troupe", "Marguerite Raisin, la cheffe de troupe"],
-  ["Un personnage donne un <b>soufflet</b>", "Armande Béjart, la femme de Molière"],
-  ["La question donne <b>deux noms</b> pour un homme", "Molière = Poquelin, Baron = Boyron"],
-  ["On me demande quand Michel <b>s'enfuit</b>", "après la gifle. Il revient en 1670"],
-  ["On parle du genre qui fait <b>rire</b>", "la comédie, celle de Molière"],
-  ["On me demande ce qui est <b>historique</b>", "Molière, Michel Baron, 1673. Les dialogues sont inventés"]
+  [
+   "Un adulte <b>exploite</b> les enfants de sa troupe",
+   "Marguerite Raisin, la cheffe de troupe"
+  ],
+  [
+   "Un personnage donne un <b>soufflet</b>",
+   "Armande Béjart, la femme de Molière"
+  ],
+  [
+   "La question donne <b>deux noms</b> pour un homme",
+   "Molière = Poquelin, Baron = Boyron"
+  ],
+  [
+   "On me demande quand Michel <b>s'enfuit</b>",
+   "après la gifle. Il revient en 1670"
+  ],
+  [
+   "On parle du genre qui fait <b>rire</b>",
+   "la comédie, celle de Molière"
+  ],
+  [
+   "On me demande ce qui est <b>historique</b>",
+   "Molière, Michel Baron, 1673. Les dialogues sont inventés"
+  ]
  ],
  "essentiel": "<mark>Michel Baron</mark>, orphelin très doué, devient le <mark>fils de théâtre</mark> de <mark>Molière</mark>.",
  "lexique": [
@@ -77,39 +95,66 @@
  "reperes": [
   [
    "1622-1673",
-   "La vie de <b>Molière</b>, de son vrai nom <b>Jean-Baptiste Poquelin</b>."
+   "La vie de <b>Molière</b>, de son vrai nom <b>Jean-Baptiste Poquelin</b>.",
+   null,
+   null,
+   "date"
   ],
   [
    "1653",
-   "Naissance de <b>Michel Boyron</b>, dit <b>Michel Baron</b>."
+   "Naissance de <b>Michel Boyron</b>, dit <b>Michel Baron</b>.",
+   null,
+   null,
+   "date"
   ],
   [
    "Février 1665",
-   "Début du roman, à la foire Saint-Germain. Michel a <b>11 ans</b>."
+   "Début du roman, à la foire Saint-Germain. Michel a <b>11 ans</b>.",
+   null,
+   null,
+   "date"
   ],
   [
    "1666",
-   "Molière tombe <b>gravement malade</b>."
+   "Molière tombe <b>gravement malade</b>.",
+   null,
+   null,
+   "date"
   ],
   [
    "1670",
-   "Michel <b>revient</b> dans la troupe après sa fuite."
+   "Michel <b>revient</b> dans la troupe après sa fuite.",
+   null,
+   null,
+   "date"
   ],
   [
    "17 février 1673",
-   "<b>Mort de Molière</b>, à Paris."
+   "<b>Mort de Molière</b>, à Paris.",
+   null,
+   null,
+   "date"
   ],
   [
    "Palais-Royal",
-   "Le <b>théâtre</b> de la troupe, à Paris."
+   "Le <b>théâtre</b> de la troupe, à Paris.",
+   null,
+   null,
+   "regle"
   ],
   [
    "Troupe du Roi",
-   "Le <b>nom officiel</b> de la troupe de Molière."
+   "Le <b>nom officiel</b> de la troupe de Molière.",
+   null,
+   null,
+   "regle"
   ],
   [
    "Louis XIV",
-   "Le <b>roi protecteur</b>. Il adore le théâtre."
+   "Le <b>roi protecteur</b>. Il adore le théâtre.",
+   null,
+   null,
+   "regle"
   ]
  ],
  "cours": [

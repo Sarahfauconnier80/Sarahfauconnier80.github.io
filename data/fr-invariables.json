@@ -90,7 +90,9 @@
      "la cause"
     ]
    ],
-   "Pour les retenir : <b>Mais où est donc Ornicar ?</b>"
+   "Pour les retenir : <b>Mais où est donc Ornicar ?</b>",
+   null,
+   "regle"
   ],
   [
    "Les conjonctions de subordination",
@@ -116,7 +118,9 @@
      "le but"
     ]
    ],
-   "Elles sont presque toutes bâties avec <b>que</b>."
+   "Elles sont presque toutes bâties avec <b>que</b>.",
+   null,
+   "regle"
   ],
   [
    "Les quatre circonstances de l'adverbe",
@@ -137,7 +141,10 @@
      "la quantité",
      "peu, assez, beaucoup, très"
     ]
-   ]
+   ],
+   null,
+   null,
+   "regle"
   ],
   [
    "Les adverbes qui relient",
@@ -159,7 +166,9 @@
      "on termine"
     ]
    ],
-   "Ils marquent la progression d'un récit."
+   "Ils marquent la progression d'un récit.",
+   null,
+   "regle"
   ],
   [
    "Les prépositions les plus courantes",
@@ -180,7 +189,10 @@
      "par, pour, vers",
      "le but, le passage"
     ]
-   ]
+   ],
+   null,
+   null,
+   "regle"
   ],
   [
    "Les prépositions en plusieurs mots",
@@ -206,7 +218,9 @@
      "le but"
     ]
    ],
-   "On les appelle des locutions prépositionnelles."
+   "On les appelle des locutions prépositionnelles.",
+   null,
+   "regle"
   ],
   [
    "Fabriquer un adverbe en -ment",
@@ -252,7 +266,9 @@
      "vraiment &nbsp;(exception)"
     ]
    ],
-   "Je mets l'adjectif au féminin, puis j'ajoute <b>-ment</b>."
+   "Je mets l'adjectif au féminin, puis j'ajoute <b>-ment</b>.",
+   null,
+   "regle"
   ]
  ],
  "cours": [

@@ -3,12 +3,30 @@
  "sous": "Maths • 5e • Géométrie",
  "reflexeSous": "Ce que l'énoncé demande, et le geste de géométrie qui suit.",
  "reflexe": [
-  ["On me demande de vérifier que A' est le symétrique de A", "je vérifie l'alignement A, O, A' et <b>OA = OA'</b>"],
-  ["Je dois construire le symétrique d'une figure", "je construis chaque <b>sommet</b>, puis je relie dans le même ordre"],
-  ["Je travaille sur un <b>quadrillage</b>", "je compte les carreaux de A à O, puis je recommence"],
-  ["On me demande si la figure a un <b>centre</b>", "je fais tourner la feuille d'un <b>demi-tour</b>"],
-  ["L'énoncé parle d'une <b>demi-droite</b>", "parallèle, mais de <b>sens contraire</b>"],
-  ["On me demande une longueur ou un angle après symétrie", "rien ne change, je recopie la valeur"]
+  [
+   "On me demande de vérifier que A' est le symétrique de A",
+   "je vérifie l'alignement A, O, A' et <b>OA = OA'</b>"
+  ],
+  [
+   "Je dois construire le symétrique d'une figure",
+   "je construis chaque <b>sommet</b>, puis je relie dans le même ordre"
+  ],
+  [
+   "Je travaille sur un <b>quadrillage</b>",
+   "je compte les carreaux de A à O, puis je recommence"
+  ],
+  [
+   "On me demande si la figure a un <b>centre</b>",
+   "je fais tourner la feuille d'un <b>demi-tour</b>"
+  ],
+  [
+   "L'énoncé parle d'une <b>demi-droite</b>",
+   "parallèle, mais de <b>sens contraire</b>"
+  ],
+  [
+   "On me demande une longueur ou un angle après symétrie",
+   "rien ne change, je recopie la valeur"
+  ]
  ],
  "essentiel": "La symétrie centrale, c'est un <mark>demi-tour autour d'un point O</mark> : le symétrique de A est le point A' tel que <mark>O soit le milieu de [AA']</mark>, et la figure obtenue est exactement la même, tournée d'un demi-tour.",
  "lexique": [
@@ -61,36 +79,59 @@
  "reperes": [
   [
    "La règle de base",
-   "A' est le symétrique de A par rapport à O <b>si et seulement si O est le milieu de [AA']</b>. Donc A, O et A' sont <b>alignés</b>, et <b>OA = OA'</b>."
+   "A' est le symétrique de A par rapport à O <b>si et seulement si O est le milieu de [AA']</b>. Donc A, O et A' sont <b>alignés</b>, et <b>OA = OA'</b>.",
+   null,
+   null,
+   "regle"
   ],
   [
    "Un point",
-   "devient un point. Et le symétrique de <b>O</b> est <b>O lui-même</b>."
+   "devient un point. Et le symétrique de <b>O</b> est <b>O lui-même</b>.",
+   null,
+   null,
+   "regle"
   ],
   [
    "Un segment",
-   "devient un segment de <b>même longueur</b>."
+   "devient un segment de <b>même longueur</b>.",
+   null,
+   null,
+   "regle"
   ],
   [
    "Une droite",
    "devient une droite <b>parallèle</b> à la première.",
-   "Si la droite passe par O, son symétrique est elle-même."
+   "Si la droite passe par O, son symétrique est elle-même.",
+   null,
+   "regle"
   ],
   [
    "Une demi-droite",
-   "devient une demi-droite <b>parallèle</b>, mais de <b>sens contraire</b>."
+   "devient une demi-droite <b>parallèle</b>, mais de <b>sens contraire</b>.",
+   null,
+   null,
+   "regle"
   ],
   [
    "Un angle",
-   "devient un angle de <b>même mesure</b>."
+   "devient un angle de <b>même mesure</b>.",
+   null,
+   null,
+   "regle"
   ],
   [
    "Un cercle",
-   "devient un cercle de <b>même rayon</b>. Son centre est le symétrique du centre."
+   "devient un cercle de <b>même rayon</b>. Son centre est le symétrique du centre.",
+   null,
+   null,
+   "regle"
   ],
   [
    "Une figure",
-   "devient une figure <b>superposable</b> : même aire, même périmètre, mêmes angles."
+   "devient une figure <b>superposable</b> : même aire, même périmètre, mêmes angles.",
+   null,
+   null,
+   "regle"
   ],
   [
    "Centre, axe, ou les deux ?",
@@ -124,7 +165,9 @@
      "un centre : son milieu"
     ]
    ],
-   "Le parallélogramme est l'exemple à citer : un centre, pas d'axe."
+   "Le parallélogramme est l'exemple à citer : un centre, pas d'axe.",
+   null,
+   "regle"
   ]
  ],
  "extras": [

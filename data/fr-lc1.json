@@ -3,12 +3,30 @@
  "sous": "Les comédiennes de monsieur Racine • Anne-Marie Desplat-Duc",
  "reflexeSous": "Reconnais le personnage à ce qu'il fait.",
  "reflexe": [
-  ["Un personnage <b>chante</b> et cache un secret", "Louise de Maisonblanche, la fille cachée du roi"],
-  ["Un personnage <b>se révolte</b> et prépare sa fuite", "Charlotte de Lestrange, la huguenote"],
-  ["Un personnage veut <b>enseigner</b>, un autre veut <b>prier</b>", "Isabeau enseigne, Hortense prie"],
-  ["La question parle du <b>spectacle</b> devant le roi", "la pièce Esther, écrite par Racine"],
-  ["On me demande <b>qui fonde</b> l'école", "Maintenon fonde, Brinon dirige"],
-  ["On me demande ce qui est <b>historique</b>", "Saint-Cyr, Louis XIV, Racine. L'intrigue est inventée"]
+  [
+   "Un personnage <b>chante</b> et cache un secret",
+   "Louise de Maisonblanche, la fille cachée du roi"
+  ],
+  [
+   "Un personnage <b>se révolte</b> et prépare sa fuite",
+   "Charlotte de Lestrange, la huguenote"
+  ],
+  [
+   "Un personnage veut <b>enseigner</b>, un autre veut <b>prier</b>",
+   "Isabeau enseigne, Hortense prie"
+  ],
+  [
+   "La question parle du <b>spectacle</b> devant le roi",
+   "la pièce Esther, écrite par Racine"
+  ],
+  [
+   "On me demande <b>qui fonde</b> l'école",
+   "Maintenon fonde, Brinon dirige"
+  ],
+  [
+   "On me demande ce qui est <b>historique</b>",
+   "Saint-Cyr, Louis XIV, Racine. L'intrigue est inventée"
+  ]
  ],
  "essentiel": "Quatre pensionnaires de <mark>Saint-Cyr</mark> jouent <mark>Esther</mark>, la pièce de <mark>Racine</mark>, devant <mark>Louis XIV</mark>.",
  "lexique": [
@@ -65,39 +83,66 @@
  "reperes": [
   [
    "1643-1715",
-   "Le règne de <b>Louis XIV</b>, le Roi-Soleil."
+   "Le règne de <b>Louis XIV</b>, le Roi-Soleil.",
+   null,
+   null,
+   "date"
   ],
   [
    "1686",
-   "Ouverture de la <b>Maison royale de Saint-Louis</b>, à Saint-Cyr."
+   "Ouverture de la <b>Maison royale de Saint-Louis</b>, à Saint-Cyr.",
+   null,
+   null,
+   "date"
   ],
   [
    "1689",
-   "<b>Esther</b> est jouée pour la première fois à Saint-Cyr."
+   "<b>Esther</b> est jouée pour la première fois à Saint-Cyr.",
+   null,
+   null,
+   "date"
   ],
   [
    "250",
-   "Le nombre de <b>pensionnaires</b> accueillies."
+   "Le nombre de <b>pensionnaires</b> accueillies.",
+   null,
+   null,
+   "date"
   ],
   [
    "7 à 20 ans",
-   "L'âge des élèves. Elles entrent enfants, elles sortent jeunes femmes."
+   "L'âge des élèves. Elles entrent enfants, elles sortent jeunes femmes.",
+   null,
+   null,
+   "date"
   ],
   [
    "15 ans",
-   "L'âge des quatre héroïnes. Elles sont en <b>classe jaune</b>."
+   "L'âge des quatre héroïnes. Elles sont en <b>classe jaune</b>.",
+   null,
+   null,
+   "date"
   ],
   [
    "Mme de Maintenon",
-   "Seconde épouse <b>secrète</b> du roi. Elle fonde l'école."
+   "Seconde épouse <b>secrète</b> du roi. Elle fonde l'école.",
+   null,
+   null,
+   "regle"
   ],
   [
    "Mme de Brinon",
-   "La <b>supérieure</b>, celle qui dirige la maison."
+   "La <b>supérieure</b>, celle qui dirige la maison.",
+   null,
+   null,
+   "regle"
   ],
   [
    "Jean Racine",
-   "Le <b>dramaturge</b>. Il écrit Esther pour les élèves."
+   "Le <b>dramaturge</b>. Il écrit Esther pour les élèves.",
+   null,
+   null,
+   "regle"
   ]
  ],
  "cours": [

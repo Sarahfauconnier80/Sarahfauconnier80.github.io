@@ -79,7 +79,10 @@
  "reperes": [
   [
    "La règle de base",
-   "Si A n'est <b>pas</b> sur (d) : (d) est la <b>médiatrice</b> de [AA']. Si A est <b>sur</b> (d) : A' = A."
+   "Si A n'est <b>pas</b> sur (d) : (d) est la <b>médiatrice</b> de [AA']. Si A est <b>sur</b> (d) : A' = A.",
+   null,
+   null,
+   "regle"
   ],
   [
    "Ce que les deux symétries conservent",
@@ -109,7 +112,9 @@
      "oui"
     ]
    ],
-   "Elles conservent tout, sauf le sens pour la symétrie axiale."
+   "Elles conservent tout, sauf le sens pour la symétrie axiale.",
+   null,
+   "regle"
   ],
   [
    "Axiale ou centrale",
@@ -130,7 +135,10 @@
      "Centrale",
      "le sens est conservé"
     ]
-   ]
+   ],
+   null,
+   null,
+   "regle"
   ],
   [
    "Axes et centre des figures",
@@ -164,7 +172,9 @@
      "une infinité d'axes · 1 centre"
     ]
    ],
-   "Le parallélogramme quelconque est le piège : un centre, aucun axe."
+   "Le parallélogramme quelconque est le piège : un centre, aucun axe.",
+   null,
+   "regle"
   ]
  ],
  "extras": [

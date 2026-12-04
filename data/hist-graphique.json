@@ -3,12 +3,30 @@
  "sous": "La méthode, pas les connaissances",
  "reflexeSous": "Le verbe de la consigne te dit quoi écrire.",
  "reflexe": [
-  ["On me demande de <b>présenter</b> un graphique", "je donne titre, axes, unités, légende, source"],
-  ["On me demande de <b>décrire</b> l'évolution", "je découpe en périodes : monte, descend, stagne"],
-  ["J'écris un chiffre", "je colle son année juste à côté"],
-  ["L'axe du bas porte des années", "c'est le temps, l'axe horizontal"],
-  ["Je lis <b>en milliers</b> sur l'axe", "je multiplie chaque valeur par mille"],
-  ["Ma description est finie", "je relis la question et j'y réponds"]
+  [
+   "On me demande de <b>présenter</b> un graphique",
+   "je donne titre, axes, unités, légende, source"
+  ],
+  [
+   "On me demande de <b>décrire</b> l'évolution",
+   "je découpe en périodes : monte, descend, stagne"
+  ],
+  [
+   "J'écris un chiffre",
+   "je colle son année juste à côté"
+  ],
+  [
+   "L'axe du bas porte des années",
+   "c'est le temps, l'axe horizontal"
+  ],
+  [
+   "Je lis <b>en milliers</b> sur l'axe",
+   "je multiplie chaque valeur par mille"
+  ],
+  [
+   "Ma description est finie",
+   "je relis la question et j'y réponds"
+  ]
  ],
  "essentiel": "Un graphique raconte une évolution. Tu la lis, puis tu la racontes avec des chiffres.",
  "lexique": [
@@ -87,7 +105,9 @@
      "je réponds à la question posée"
     ]
    ],
-   "Ne saute jamais l'étape 1. Elle rapporte des points."
+   "Ne saute jamais l'étape 1. Elle rapporte des points.",
+   null,
+   "reciter"
   ],
   [
    "Trois types de graphiques",
@@ -105,7 +125,9 @@
      "on compare des parts d'un tout"
     ]
    ],
-   "La méthode reste la même : présenter, lire, décrire, conclure."
+   "La méthode reste la même : présenter, lire, décrire, conclure.",
+   null,
+   "regle"
   ],
   [
    "Les mots pour décrire",
@@ -130,7 +152,10 @@
      "Doucement",
      "légèrement, lentement"
     ]
-   ]
+   ],
+   null,
+   null,
+   "regle"
   ],
   [
    "Lire un point",
@@ -147,7 +172,10 @@
      "Je vais à gauche",
      "je lis la valeur"
     ]
-   ]
+   ],
+   null,
+   null,
+   "regle"
   ]
  ],
  "cours": [

@@ -294,7 +294,9 @@
      "<b>son</b>"
     ]
    ],
-   "Ce que la personne EST : son caractère, son origine."
+   "Ce que la personne EST : son caractère, son origine.",
+   null,
+   "verbe"
   ],
   [
    "TENER · avoir",
@@ -324,7 +326,9 @@
      "<b>tienen</b>"
     ]
    ],
-   "Ce que la personne A : un caractère, de l'humour, de la patience."
+   "Ce que la personne A : un caractère, de l'humour, de la patience.",
+   null,
+   "verbe"
   ],
   [
    "El comparativo de igualdad",
@@ -346,7 +350,9 @@
      "verbe + <b>tanto como</b>"
     ]
    ],
-   "tan ne change jamais. tanto s'accorde avec le nom qui suit."
+   "tan ne change jamais. tanto s'accorde avec le nom qui suit.",
+   null,
+   "regle"
   ],
   [
    "Les quatre formes de tanto",
@@ -367,7 +373,10 @@
      "féminin pluriel",
      "<b>tantas</b> amigas"
     ]
-   ]
+   ],
+   null,
+   null,
+   "regle"
   ],
   [
    "L'accord de l'adjectif",
@@ -400,7 +409,10 @@
      "pluriel après consonne",
      "<b>+ es</b> &nbsp;(trabajadores)"
     ]
-   ]
+   ],
+   null,
+   null,
+   "regle"
   ],
   [
    "Mafalda en cinq repères",
@@ -426,7 +438,9 @@
      "la sopa"
     ]
    ],
-   "Quino s'appelait en réalité Joaquín Salvador Lavado."
+   "Quino s'appelait en réalité Joaquín Salvador Lavado.",
+   null,
+   "regle"
   ]
  ],
  "cours": [

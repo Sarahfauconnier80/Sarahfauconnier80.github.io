@@ -3,12 +3,30 @@
  "sous": "Espagnol LV2 • 5e • Unidad 2 • niveau A1",
  "reflexeSous": "Avant d'écrire, je choisis le bon verbe.",
  "reflexe": [
-  ["Je donne mon <b>âge</b>", "<b>TENER</b> : tengo 12 años, jamais SER"],
-  ["C'est un <b>adjectif</b> : moreno, guapa", "<b>SER</b> : es morena"],
-  ["C'est une <b>partie du corps</b> : el pelo, los ojos", "<b>TENER</b> : tiene el pelo rizado"],
-  ["Je dis d'<b>où</b> je viens", "<b>ser de</b> : soy de España, soy de Francia"],
-  ["Je dis la <b>ville</b> où j'habite", "<b>vivir en</b> : vivo en Amiens"],
-  ["J'écris une <b>question</b>", "deux signes et un accent : <b>¿Cómo te llamas?</b>"]
+  [
+   "Je donne mon <b>âge</b>",
+   "<b>TENER</b> : tengo 12 años, jamais SER"
+  ],
+  [
+   "C'est un <b>adjectif</b> : moreno, guapa",
+   "<b>SER</b> : es morena"
+  ],
+  [
+   "C'est une <b>partie du corps</b> : el pelo, los ojos",
+   "<b>TENER</b> : tiene el pelo rizado"
+  ],
+  [
+   "Je dis d'<b>où</b> je viens",
+   "<b>ser de</b> : soy de España, soy de Francia"
+  ],
+  [
+   "Je dis la <b>ville</b> où j'habite",
+   "<b>vivir en</b> : vivo en Amiens"
+  ],
+  [
+   "J'écris une <b>question</b>",
+   "deux signes et un accent : <b>¿Cómo te llamas?</b>"
+  ]
  ],
  "essentiel": "Je me présente avec quatre verbes : <mark>llamarse</mark>, <mark>tener</mark>, <mark>vivir</mark>, <mark>ser</mark>. Je décris quelqu'un avec <mark>ser</mark> et <mark>tener</mark>. Je pose mes questions entre <mark>deux points d'interrogation</mark> : ¿...?",
  "vocab": [
@@ -235,7 +253,9 @@
      "<b>son</b>"
     ]
    ],
-   "Ce que l'on est : origine, caractère, aspect."
+   "Ce que l'on est : origine, caractère, aspect.",
+   null,
+   "verbe"
   ],
   [
    "TENER · avoir",
@@ -265,7 +285,9 @@
      "<b>tienen</b>"
     ]
    ],
-   "Ce que l'on a : l'âge, le corps."
+   "Ce que l'on a : l'âge, le corps.",
+   null,
+   "verbe"
   ],
   [
    "LLAMARSE · s'appeler",
@@ -295,7 +317,9 @@
      "<b>se llaman</b>"
     ]
    ],
-   "Le petit mot avant le verbe change aussi."
+   "Le petit mot avant le verbe change aussi.",
+   null,
+   "verbe"
   ],
   [
    "VIVIR · habiter",
@@ -325,7 +349,9 @@
      "<b>viven</b>"
     ]
    ],
-   "La ville où l'on habite."
+   "La ville où l'on habite.",
+   null,
+   "verbe"
   ],
   [
    "Les articles",
@@ -347,7 +373,9 @@
      "<b>las</b> &nbsp;/&nbsp; <b>unas</b>"
     ]
    ],
-   "défini &nbsp;/&nbsp; indéfini"
+   "défini &nbsp;/&nbsp; indéfini",
+   null,
+   "regle"
   ],
   [
    "Le pluriel",
@@ -365,7 +393,9 @@
      "<b>-ces</b>"
     ]
    ],
-   "chica &rarr; chicas · español &rarr; españoles · lápiz &rarr; lápices"
+   "chica &rarr; chicas · español &rarr; españoles · lápiz &rarr; lápices",
+   null,
+   "regle"
   ],
   [
    "Les mots interrogatifs",
@@ -395,7 +425,9 @@
      "<b>¿cuándo?</b>"
     ]
    ],
-   "Le mot qui pose la question porte toujours un accent."
+   "Le mot qui pose la question porte toujours un accent.",
+   null,
+   "regle"
   ],
   [
    "Les nombres",
@@ -440,7 +472,10 @@
      "31",
      "<b>treinta y uno</b>"
     ]
-   ]
+   ],
+   null,
+   null,
+   "date"
   ]
  ],
  "cours": [
