@@ -7,7 +7,7 @@
    - les fiches, l'icône, le reste : la copie d'abord, c'est instantané, et on
      rafraîchit en arrière-plan. Une fiche ne change presque jamais.
 */
-var CACHE='classeur-v14';
+var CACHE='classeur-v15';
 var BASE=['./','./index.html','./icone.png','./app.webmanifest','./data/manifest.json'];
 var FRAIS=/\/$|index\.html$|manifest\.json$/;   /* ce qui doit être à jour */
 
