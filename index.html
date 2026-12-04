@@ -352,6 +352,27 @@ font-size:.78em;font-weight:700;margin-right:7px;vertical-align:1px}
 .interro.ok{background:var(--vertf);color:#1D5436;border-color:var(--vert)}
 .faitbar{display:flex;align-items:center;gap:8px;background:var(--vertf);border:3px solid var(--vert);border-radius:12px;padding:8px 11px;margin-top:6px;font-weight:800;font-size:.9em;color:#1D5436}
 @media (prefers-reduced-motion: reduce){.kase.ok{animation:none}}
+/* ---- le plan du jour : a faire / c'est fait / acquis ---- */
+.plan h2 .cpta{margin-left:auto;font-size:.68em;font-weight:800;color:var(--encre2)}
+.rienafaire{background:var(--vertf);border:3px solid var(--vert);border-radius:14px;padding:13px 15px;font-weight:800;color:#1D5436;font-size:.94em;line-height:1.5}
+.relance{display:flex;align-items:center;gap:9px;background:var(--bleuf);border:3px solid var(--bleu);border-radius:12px;padding:8px 11px;margin-top:6px;font-weight:800;font-size:.88em;color:#1B4A7A;line-height:1.4}
+.relance.on{background:var(--vertf);border-color:var(--vert);color:#1D5436}
+.kase2{flex:0 0 auto;width:26px;height:26px;border-radius:8px;border:3px solid var(--bleu);background:var(--carte);cursor:pointer;font:inherit;font-weight:900;font-size:.95em;line-height:1;color:#fff;display:flex;align-items:center;justify-content:center;padding:0}
+.kase2.ok{background:var(--vert);border-color:var(--vert)}
+.apresc{background:var(--violetf);border:3px solid var(--violet);border-radius:16px;padding:13px 15px;margin:0 0 13px}
+.apt{font-weight:900;font-size:1em;color:var(--violet);line-height:1.4}
+.aps{font-size:.88em;margin:4px 0 10px;line-height:1.45}
+.apb{display:flex;gap:7px;flex-wrap:wrap}
+.apb button{flex:1 1 29%;border:2.5px solid var(--violet);background:var(--carte);color:var(--violet);font:inherit;font-weight:800;font-size:.82em;border-radius:11px;padding:9px 5px;cursor:pointer;line-height:1.3}
+.apb button.apok{background:var(--violet);color:#fff}
+.apb button:active{transform:scale(.97)}
+.acqlist{display:none}
+.acqlist.on{display:block}
+.acq{display:flex;align-items:center;gap:9px;background:var(--carte);border:2px solid var(--trait);border-radius:12px;padding:9px 11px;margin-bottom:6px;cursor:pointer;font-size:.9em}
+.acq .t{flex:1;font-weight:700;line-height:1.35}
+.acq .okv{color:var(--vert);font-weight:900}
+.methode{display:flex;align-items:flex-start;gap:9px;background:var(--bleuf);border:3px solid var(--bleu);border-left-width:9px;border-radius:14px;padding:10px 13px;margin:0 0 13px;font-size:.92em;line-height:1.5;color:#1B4A7A}
+.methode b{display:block;font-size:.78em;letter-spacing:.04em;text-transform:uppercase;opacity:.75;margin-bottom:2px}
 .devoile{display:flex;align-items:center;gap:9px;width:100%;margin:9px 0 0;padding:11px 13px;cursor:pointer;background:linear-gradient(100deg,var(--carte) 30%,#FFF3D4 45%,var(--carte) 60%);background-size:260% 100%;border:3px dashed var(--vif);border-radius:14px;font-family:inherit;font-size:1em;font-weight:800;color:inherit;text-align:left;animation:brille 2.8s linear infinite}
 @keyframes brille{0%{background-position:120% 0}100%{background-position:-60% 0}}
 .devoile .dvi{font-size:1.3em}
@@ -1082,8 +1103,205 @@ function dusMat(code,p){
     return f.matiere===code && etat(p,f.id).code==='du';}).length;
 }
 
+
+/* ================= LE PLAN DU JOUR =================
+   L'accueil n'est pas une liste de chapitres, c'est un plan.
+   Trois blocs : ce qu'il reste a faire, ce qui est fait, ce qui est acquis.
+   On celebre, on ne punit jamais : rien ne redescend, rien ne clignote en rouge. */
+
+function matDe(code){
+  var m=(MAN.matieres||[]).filter(function(x){return x.code===code;})[0];
+  return m||{code:code,nom:code,ico:'\u{1F4CC}',couleur:'#6B655C'};
+}
+
+/* plus le chiffre est petit, plus ca presse */
+function urgenceDe(p,f){
+  var k=quandInterro(f.eval);
+  if(k)return k.n;                                   /* 0 aujourd'hui, 1 demain, 2 apres-demain */
+  var x=p.fiches&&p.fiches[f.id];
+  if(x&&x.relance===jour())return 1.5;               /* « je reprends 5 minutes demain », et demain c'est aujourd'hui */
+  if(etat(p,f.id).code==='du')return 5;              /* la repetition espacee le reclame */
+  return 99;
+}
+
+/* pourquoi cette ligne est la, dit en une phrase courte */
+function raisonDe(p,f){
+  var k=quandInterro(f.eval);
+  if(k)return consigneDe(f,k);
+  var x=p.fiches&&p.fiches[f.id];
+  if(x&&x.relance===jour())return 'Tu avais dit : 5 minutes aujourd\'hui';
+  if(etat(p,f.id).code==='du')return 'À revoir, pour ne pas l\'oublier';
+  return '';
+}
+
+/* acquis : l'interro est passee et ca s'est bien passe, ou le score tient tout seul */
+function estAcquis(p,f){
+  if(quandInterro(f.eval))return false;
+  var x=p.fiches&&p.fiches[f.id];
+  if(!x)return false;
+  if(x.bilan==='top')return true;        /* « je suis au top » apres l'interro suffit */
+  if(x.bilan)return false;
+  if(!x.total)return false;
+  var dern=(typeof x.dernier==='number')?x.dernier:x.meilleur;
+  return (dern/x.total)>=0.9 && etat(p,f.id).code!=='du';
+}
+
+function planDuJour(p){
+  var afaire=[],faits=[],acquis=[];
+  MAN.fiches.forEach(function(f){
+    if(estFait(p,f.id)){faits.push(f);return;}
+    if(estAcquis(p,f)){acquis.push(f);return;}
+    if(urgenceDe(p,f)<90)afaire.push(f);
+  });
+  afaire.sort(function(a,b){
+    var d=urgenceDe(p,a)-urgenceDe(p,b);
+    if(d)return d;
+    return (a.titre||'').localeCompare(b.titre||'');
+  });
+  return {afaire:afaire,faits:faits,acquis:acquis};
+}
+
+/* une ligne du plan, avec sa case a cocher */
+function lignePlan(p,f,fait){
+  var m=matDe(f.matiere), c=m.couleur||'var(--trait)';
+  var k=quandInterro(f.eval), bord=k?'var(--corail)':c;
+  var r=fait?'':raisonDe(p,f);
+  var h='<div class="chapbloc'+(k&&!fait?' interro':'')+(fait?' fini':'')+'">'
+   +'<div class="chap" data-f="'+f.id+'" style="border-left-color:'+bord+'">'
+   +'<span class="num" style="background:'+bord+'">'+m.ico+'</span>'
+   +'<span><span class="t">'+esc(f.titre)+'</span><br>'
+   +'<span class="s" style="color:'+c+'">'+esc(m.nom)+'</span></span>'
+   +caseFaite(f.id,fait)+'</div>';
+  if(fait){
+    h+='<div class="faitbar">✅ C\'est fait. '+esc(motFait(f.id))+'</div>'+barreRelance(p,f);
+  } else if(r){
+    h+='<div class="interbar"><span>'+(k?'\u{1F6A8} ':'\u{1F514} ')+esc(r)+'</span>'
+     +'<button class="bjs" data-t="'+f.id+'">Je me teste</button></div>';
+  }
+  return h+'</div>';
+}
+
+/* la relance : revise mercredi pour vendredi, et on y revient jeudi 5 minutes */
+function barreRelance(p,f){
+  var k=quandInterro(f.eval);
+  if(!k||k.n<2)return '';
+  var x=p.fiches&&p.fiches[f.id];
+  var on=!!(x&&x.relance===jour(1));
+  return '<div class="relance'+(on?' on':'')+'">'
+   +'<button type="button" class="kase2'+(on?' ok':'')+'" data-r="'+f.id+'" '
+   +'aria-label="reprendre demain">'+(on?'✓':'')+'</button>'
+   +'<span>'+(on?'Parfait. Demain on reprend 5 minutes et tu seras au top.'
+                :'Je reprends 5 minutes demain')+'</span></div>';
+}
+function basculerRelance(id){
+  var p=lire(), f=p.fiches[id]||{meilleur:0,fois:0};
+  f.relance=(f.relance===jour(1))?'':jour(1);
+  p.fiches[id]=f; ecrire(p);
+  return f.relance===jour(1);
+}
+
+/* apres l'interro : « ca s'est passe comment ? ». Une seule question, trois reponses. */
+function aDebriefer(p){
+  var out=[];
+  MAN.fiches.forEach(function(f){
+    if(!f.eval)return;
+    var n=joursAvant(f.eval);
+    if(n===null)return;
+    var passee=(n<0&&n>=-3)||(n===0&&(new Date()).getHours()>=17);
+    if(!passee)return;
+    var x=p.fiches&&p.fiches[f.id];
+    if(x&&x.bilan)return;
+    out.push({f:f,n:n});
+  });
+  out.sort(function(a,b){return b.n-a.n;});
+  return out.map(function(o){return o.f;});
+}
+function carteBilan(f){
+  var m=matDe(f.matiere);
+  var quoi=(f.type==='devoir')?'Ton devoir de ':'Ton interro de ';
+  return '<section class="apres"><div class="apresc">'
+   +'<div class="apt">'+m.ico+' '+esc(quoi+m.nom)+', ça s\'est passé comment ?</div>'
+   +'<div class="aps">'+esc(f.titre)+'</div>'
+   +'<div class="apb">'
+   +'<button type="button" class="apok" data-b="top" data-i="'+f.id+'">\u{1F600} Je suis au top</button>'
+   +'<button type="button" data-b="bof" data-i="'+f.id+'">\u{1F610} Moyen</button>'
+   +'<button type="button" data-b="dur" data-i="'+f.id+'">\u{1F615} Pas trop</button>'
+   +'</div></div></section>';
+}
+function repondreBilan(id,code){
+  var p=lire(), f=p.fiches[id]||{meilleur:0,fois:0};
+  f.bilan=code; f.bilanLe=jour();
+  if(code!=='top')f.relance=jour();
+  p.fiches[id]=f; ecrire(p);
+  if(code==='top'){confettis(26);vibrer(20);panneau('\u{1F48E} Bravo !','On le range dans Acquis.');}
+  else if(code==='bof'){panneau('\u{1F44C} Très bien','On le reprend tranquillement.');}
+  else {panneau('\u{1F91D} Pas grave','On le refait à ton rythme.');}
+  setTimeout(vueAccueil,780);
+}
+
+/* ================= LA METHODE DU JOUR =================
+   Un conseil court a l'ouverture d'une fiche, adapte a la matiere.
+   Un seul, pas trois, et il change a chaque fois qu'on revient. */
+var METHODES={
+ ANG:['Dis les mots \u00e0 voix haute. L\'oreille retient mieux que l\'\u0153il.',
+      'Cache la colonne de droite. Retrouve les traductions de t\u00eate.',
+      'Apprends par paquets de cinq mots. Pas la liste enti\u00e8re.',
+      'Cinq minutes ce soir, cinq demain matin. C\'est mieux qu\'une heure.'],
+ ESP:['Dis les mots \u00e0 voix haute. L\'oreille retient mieux que l\'\u0153il.',
+      'Cache la colonne de droite. Retrouve les traductions de t\u00eate.',
+      'R\u00e9cite la conjugaison avec le pronom : yo soy, t\u00fa eres.',
+      'Apprends par paquets de cinq mots. Pas la liste enti\u00e8re.'],
+ FR:['Lis le texte \u00e0 voix haute. Tu comprendras mieux du premier coup.',
+     'Surligne les mots-cl\u00e9s. Deux ou trois par paragraphe, pas plus.',
+     'Relis la r\u00e8gle, puis \u00e9cris un exemple \u00e0 toi.',
+     'Explique la le\u00e7on \u00e0 quelqu\'un. Si tu y arrives, c\'est gagn\u00e9.'],
+ HIST:['Surligne les mots-cl\u00e9s avant de relire. Deux couleurs suffisent.',
+       'Place les dates sur une ligne. Tu les verras dans l\'ordre.',
+       'Raconte le chapitre \u00e0 voix haute, sans regarder.',
+       'Apprends les dates d\'abord. Le reste vient se coller autour.'],
+ GEO:['Surligne les mots-cl\u00e9s avant de relire. Deux couleurs suffisent.',
+      'Regarde la carte en premier. Les mots viennent ensuite.',
+      'Raconte le chapitre \u00e0 voix haute, sans regarder.',
+      'Retiens les chiffres deux par deux. Pas toute la liste.'],
+ EMC:['Surligne les mots-cl\u00e9s avant de relire. Deux couleurs suffisent.',
+      'Trouve un exemple \u00e0 toi pour chaque mot de vocabulaire.',
+      'Explique la le\u00e7on \u00e0 quelqu\'un. Si tu y arrives, c\'est gagn\u00e9.'],
+ MATH:['Refais un exercice d\u00e9j\u00e0 corrig\u00e9, sans regarder la correction.',
+       'Apprends la formule, puis sers-t\'en tout de suite une fois.',
+       '\u00c9cris la r\u00e8gle avec tes mots. Tu verras si tu l\'as comprise.',
+       'Refais la figure \u00e0 main lev\u00e9e. Le dessin aide plus que le texte.'],
+ PC:['Refais le sch\u00e9ma de l\'exp\u00e9rience de m\u00e9moire, puis compare.',
+     'Apprends les trois mots : ce qu\'on fait, ce qu\'on voit, ce qu\'on conclut.',
+     'Explique l\'exp\u00e9rience \u00e0 quelqu\'un, comme si tu \u00e9tais le prof.'],
+ SVT:['Redessine le sch\u00e9ma sans mod\u00e8le, puis compare.',
+      'Apprends le vocabulaire d\'abord. Le reste devient facile.',
+      'Explique la le\u00e7on \u00e0 quelqu\'un. Si tu y arrives, c\'est gagn\u00e9.'],
+ MUS:['\u00c9coute le morceau une fois, puis relis la fiche.',
+      'Chante la phrase musicale. On la retient par la voix.']
+};
+var METHODES_TOUTES=[
+ 'Prends le temps de lire. Surligne les mots-cl\u00e9s au surligneur.',
+ 'R\u00e9vise ce soir, puis cinq minutes demain matin.',
+ 'Explique \u00e0 quelqu\'un ce que tu viens de lire.',
+ 'Fais une pause de deux minutes toutes les dix minutes.',
+ 'Ferme la fiche et redis ce que tu as retenu. Puis v\u00e9rifie.'
+];
+function conseilMethode(meta){
+  var p=lire(), f=p.fiches[meta.id]||{meilleur:0,fois:0};
+  f.vues=(f.vues||0)+1;
+  p.fiches[meta.id]=f; ecrire(p);
+  var l=(METHODES[meta.matiere]||[]).concat(METHODES_TOUTES);
+  return l[(f.vues-1)%l.length];
+}
+function blocMethode(meta){
+  var t=conseilMethode(meta);
+  if(!t)return '';
+  return '<div class="methode"><span style="font-size:1.3em;line-height:1">\u{1F4A1}</span>'
+   +'<span><b>Ma méthode du jour</b>'+esc(t)+'</span></div>';
+}
+
 /* ================= LE MOT DU JOUR ================= */
-var VERSION='14';
+var VERSION='15';
 var CITATIONS=[["Tombe sept fois, relève-toi huit.","Proverbe japonais"],["Petit à petit, l'oiseau fait son nid.","Proverbe français"],["C'est en forgeant qu'on devient forgeron.","Proverbe français"],["Un voyage de mille lieues commence par un premier pas.","Lao Tseu"],["Peu importe la lenteur, tant que tu ne t'arrêtes pas.","Confucius"],["On ne doit rien craindre dans la vie, seulement comprendre.","Marie Curie"],["Je n'ai pas échoué. J'ai trouvé des façons qui ne marchent pas.","Thomas Edison"],["La chance ne sourit qu'aux esprits préparés.","Louis Pasteur"],["Ce que l'on conçoit bien s'énonce clairement.","Nicolas Boileau"],["Goutte à goutte, l'eau creuse la pierre.","Proverbe latin"],["Celui qui déplace la montagne commence par les petites pierres.","Proverbe chinois"],["Mieux vaut allumer une bougie que maudire l'obscurité.","Proverbe chinois"],["Qui veut voyager loin ménage sa monture.","Proverbe français"],["Le découragement est la seule faute.","Georges Bernanos"],["Une difficulté est une lumière. Une difficulté insurmontable est un soleil.","Paul Valéry"],["Patience et longueur de temps font plus que force ni que rage.","Jean de La Fontaine"],["Rien ne sert de courir, il faut partir à point.","Jean de La Fontaine"],["À cœur vaillant rien d'impossible.","Devise de Jacques Cœur"],["Chaque jour est une petite vie.","Sénèque"],["Ce n'est pas parce que c'est difficile qu'on n'ose pas.","Sénèque"],["C'est parce qu'on n'ose pas que c'est difficile.","Sénèque"],["Il n'y a pas de vent favorable pour qui ne sait où il va.","Sénèque"],["Deviens ce que tu es.","Pindare"],["Connais-toi toi-même.","Inscription du temple de Delphes"],["Le commencement est la moitié de tout.","Proverbe grec"],["La répétition est la mère de l'apprentissage.","Proverbe latin"],["Il vaut mieux demander deux fois que se tromper une fois.","Proverbe danois"],["Dis-moi et j'oublie. Enseigne-moi et je me souviens.","Benjamin Franklin"],["Ce n'est pas la montagne que l'on conquiert, mais soi-même.","Edmund Hillary"],["Celui qui n'a jamais commis d'erreur n'a jamais rien tenté.","Albert Einstein"],["Tout devrait être rendu aussi simple que possible.","Albert Einstein"],["Celui qui pose une question est bête cinq minutes.","Proverbe chinois"],["Celui qui n'en pose pas le reste toute sa vie.","Proverbe chinois"],["On ne récolte que ce que l'on a semé.","Proverbe français"],["Chaque pas compte, même le plus petit.","Proverbe"],["Les grandes choses se font petit à petit.","Proverbe"],["Un échec n'est qu'un essai qui n'est pas fini.","Proverbe"],["Le travail d'aujourd'hui est le repos de demain.","Proverbe"]];
 /* ton demandé : bienveillance, tolérance, courage, gaieté. Attributions vérifiées. */
 CITATIONS=[["Un sourire ne coûte rien et donne beaucoup.","Proverbe"],["Un mot gentil ne coûte rien et réchauffe longtemps.","Proverbe"],["Seul on va plus vite, ensemble on va plus loin.","Proverbe"],["Il faut tout un village pour élever un enfant.","Proverbe africain"],["Un étranger est un ami qu'on ne connaît pas encore.","Proverbe irlandais"],["La douceur est invincible.","Marc Aurèle, Pensées"],["Chacun appelle barbarie ce qui n'est pas de son usage.","Montaigne, Essais"],["On ne voit bien qu'avec le cœur.","Antoine de Saint-Exupéry"],["Le courage, c'est de chercher la vérité et de la dire.","Jean Jaurès, 1903"],["Le rire est le soleil qui chasse l'hiver du visage humain.","Victor Hugo"],["Qui vit sans folie n'est pas si sage qu'il croit.","La Rochefoucauld"],["Toutes les fleurs de demain sont dans les graines d'aujourd'hui.","Proverbe chinois"],["Une main qui donne reçoit toujours quelque chose.","Proverbe"],["La gaieté est la forme la plus simple de la gentillesse.","Proverbe"],["Mieux vaut allumer une bougie que maudire l'obscurité.","William Watkinson, 1907"],["Celui qui n'a jamais commis d'erreur n'a jamais fait de découverte.","Samuel Smiles, 1859"],["Tombe sept fois, relève-toi huit.","Proverbe japonais"],["Petit à petit, l'oiseau fait son nid.","Proverbe français"],["C'est en forgeant qu'on devient forgeron.","Proverbe français"],["Qui veut voyager loin ménage sa monture.","Proverbe français"],["On ne récolte que ce que l'on a semé.","Proverbe français"],["Goutte à goutte, l'eau creuse la pierre.","Proverbe latin"],["Un voyage de mille li commence sous le pied.","Lao Tseu, Tao Te King"],["Ne crains pas d'avancer lentement. Crains seulement de t'arrêter.","Proverbe chinois"],["Demander, c'est la honte d'un instant. Ne pas demander, la honte d'une vie.","Proverbe japonais"],["Dans les champs de l'observation, le hasard ne favorise que les esprits préparés.","Louis Pasteur, 1854"],["Ce que l'on conçoit bien s'énonce clairement.","Nicolas Boileau"],["Patience et longueur de temps font plus que force ni que rage.","Jean de La Fontaine"],["Rien ne sert de courir, il faut partir à point.","Jean de La Fontaine"],["À cœur vaillant rien d'impossible.","Devise de Jacques Cœur, 1441"],["Ce n'est pas parce que c'est difficile qu'on n'ose pas. C'est parce qu'on n'ose pas que c'est difficile.","Sénèque"],["Il n'y a pas de vent favorable pour qui ne sait où il va.","D'après Sénèque"],["Deviens ce que tu es.","D'après Pindare"],["Connais-toi toi-même.","Temple de Delphes"],["Le commencement est la moitié de tout.","Proverbe grec"],["La répétition est la mère de l'apprentissage.","Proverbe latin médiéval"],["Mieux vaut allumer une bougie que maudire l'obscurité.","William Watkinson, 1907"],["Celui qui n'a jamais commis d'erreur n'a jamais fait de découverte.","Samuel Smiles, 1859"],["Des résultats ? J'en ai beaucoup. Je connais des milliers de choses qui ne marchent pas.","Thomas Edison"],["Avons-nous vaincu un ennemi ? Aucun, sinon nous-mêmes.","George Mallory, 1918"],["Les grandes choses se font petit à petit.","Proverbe"],["Un échec n'est qu'un essai qui n'est pas fini.","Proverbe"],["Le travail d'aujourd'hui est le repos de demain.","Proverbe"],["Chaque pas compte, même le plus petit.","Proverbe"]];
@@ -1609,7 +1827,13 @@ function interrosProches(){
 function rappelInterro(){
   var p=lire();
   if(p.vuRappel===jour())return;
-  var l=interrosProches(); if(!l.length)return;
+  /* depuis la v15, le plan du jour est en haut de l'accueil et dit deja tout.
+     La pop-up ne se justifie plus que le jour meme, et seulement si le
+     chapitre n'est pas deja coche. Sinon elle recouvre le plan pour rien. */
+  var l=interrosProches().filter(function(x){
+    return x.n===0 && !estFait(p,x.f.id);
+  });
+  if(!l.length)return;
   p.vuRappel=jour(); ecrire(p);
   var prem=l[0];
   var m=MAN.matieres.filter(function(x){return x.code===prem.f.matiere;})[0]||{ico:'📌',nom:prem.f.matiere};
@@ -1708,7 +1932,7 @@ function blocPartage(p){
 /* ================= ACCUEIL ================= */
 function vueAccueil(){
   stopVoix();
-  var p=lire(), due=aReviser(p);
+  var p=lire();
   var faitAujourdhui = (p.defi===jour());
   var h=reglages()
    +'<div style="background:var(--viff);border:3px solid var(--vif);border-left-width:9px;'
@@ -1736,19 +1960,43 @@ function vueAccueil(){
      +'<span style="flex:1">Tu as débloqué '+(p.jetons>1?p.jetons+' parties':'une partie')+' !</span>'
      +'<span>\u279C</span></button>';
   }
-  if(due.length){
-    h+='<section style="margin-bottom:15px"><h2><span class="ico">🔔</span>À réviser aujourd\'hui</h2>';
-    due.slice(0,3).forEach(function(f){
-      var m=MAN.matieres.filter(function(x){return x.code===f.matiere;})[0]||{ico:'',nom:f.matiere};
-      var c=m.couleur||'var(--orange)';
-      h+='<div class="chap due" data-f="'+f.id+'" style="border-left-color:'+c+'">'
-       +'<span class="num" style="background:'+c+'">'+m.ico+'</span>'
-       +'<span><span class="t">'+esc(f.titre)+'</span><br><span class="s" style="color:'+c+'">'+esc(m.nom)+'</span></span>'
-       +'<span class="fait">➡️</span></div>';
-    });
-    if(due.length>3)h+='<p class="consigne" style="margin:5px 0 0">et '+(due.length-3)
-      +' autre'+(due.length>4?'s':'')+', dans les matières ci-dessous.</p>';
+  /* ---- LE PLAN DU JOUR ---- */
+  var PLAN=planDuJour(p);
+  var ADEB=aDebriefer(p);
+  if(ADEB.length)h+=carteBilan(ADEB[0]);
+
+  if(PLAN.afaire.length){
+    h+='<section class="plan" style="margin-bottom:14px">'
+     +'<h2><span class="ico">🎯</span>À faire aujourd\'hui'
+     +'<span class="cpta">'+PLAN.afaire.length+(PLAN.afaire.length>1?' chapitres':' chapitre')+'</span></h2>';
+    PLAN.afaire.slice(0,6).forEach(function(f){ h+=lignePlan(p,f,false); });
+    if(PLAN.afaire.length>6)h+='<p class="consigne" style="margin:5px 0 0">et '+(PLAN.afaire.length-6)
+      +' autre'+(PLAN.afaire.length>7?'s':'')+', dans les matières plus bas.</p>';
     h+='</section>';
+  } else if(!PLAN.faits.length){
+    h+='<section class="plan" style="margin-bottom:14px">'
+     +'<div class="rienafaire">☀️ Rien d\'urgent aujourd\'hui. Tu peux prendre de l\'avance sur une matière.</div></section>';
+  }
+
+  if(PLAN.faits.length){
+    h+='<section class="plan" style="margin-bottom:14px">'
+     +'<h2><span class="ico">✅</span>C\'est fait'
+     +'<span class="cpta">'+PLAN.faits.length+(PLAN.faits.length>1?' chapitres':' chapitre')+'</span></h2>';
+    PLAN.faits.forEach(function(f){ h+=lignePlan(p,f,true); });
+    h+='</section>';
+  }
+
+  if(PLAN.acquis.length){
+    h+='<section class="plan" style="margin-bottom:15px">'
+     +'<h2 id="hacq" style="cursor:pointer"><span class="ico">💎</span>Acquis'
+     +'<span class="cpta">'+PLAN.acquis.length+' · voir</span></h2>'
+     +'<div class="acqlist" id="acqlist">';
+    PLAN.acquis.forEach(function(f){
+      var mm=matDe(f.matiere);
+      h+='<div class="acq" data-f="'+f.id+'"><span>'+mm.ico+'</span>'
+       +'<span class="t">'+esc(f.titre)+'</span><span class="okv">✓</span></div>';
+    });
+    h+='</div></section>';
   }
 
   h+='<section><div class="grille">';
@@ -1855,6 +2103,38 @@ function vueAccueil(){
   var pd=document.getElementById('pied'); if(pd)pd.onclick=function(){go('#qui');};
   APP.querySelectorAll('.mat[data-m]').forEach(function(d){d.onclick=function(){go('#m-'+d.dataset.m);};});
   APP.querySelectorAll('.chap[data-f]').forEach(function(d){d.onclick=function(){go('#f-'+d.dataset.f);};});
+  brancherPlan();
+}
+
+/* le plan se reconstruit apres chaque case cochee : la ligne descend
+   vraiment dans « C'est fait », au lieu de changer juste de couleur. */
+function brancherPlan(){
+  APP.querySelectorAll('.plan .kase').forEach(function(b){
+    b.onclick=function(ev){
+      ev.stopPropagation(); ev.preventDefault();
+      var fait=basculerFait(b.dataset.k);
+      if(fait){ vibrer(20); confettis(22); panneau('\u2705 C\'est fait !', motFait(b.dataset.k)); }
+      setTimeout(vueAccueil, fait?780:60);
+    };
+  });
+  APP.querySelectorAll('.kase2[data-r]').forEach(function(b){
+    b.onclick=function(ev){
+      ev.stopPropagation(); ev.preventDefault();
+      var on=basculerRelance(b.dataset.r);
+      if(on){ vibrer(15); panneau('\u{1F44D} Not\u00e9','Demain on reprend \u00e7a 5 minutes.'); }
+      setTimeout(vueAccueil, on?780:60);
+    };
+  });
+  APP.querySelectorAll('.apb button[data-i]').forEach(function(b){
+    b.onclick=function(ev){ ev.stopPropagation(); repondreBilan(b.dataset.i,b.dataset.b); };
+  });
+  var ha=document.getElementById('hacq');
+  if(ha)ha.onclick=function(){
+    var l=document.getElementById('acqlist'); if(l)l.classList.toggle('on');};
+  APP.querySelectorAll('.acq[data-f]').forEach(function(d){
+    d.onclick=function(){go('#f-'+d.dataset.f);};});
+  APP.querySelectorAll('.plan .bjs').forEach(function(b){
+    b.onclick=function(ev){ ev.stopPropagation(); go('#e-'+b.dataset.t); };});
 }
 
 /* ================= LISTE CHAPITRES ================= */
@@ -2234,6 +2514,8 @@ function rendreFiche(meta,d){
   +'<header class="f" style="border-left:9px solid '+couleurMat(meta.matiere)+'"><div class="fil" style="color:'+couleurMat(meta.matiere)+'">'
   +esc((d.sous||'').toLowerCase().indexOf(nomMat(meta.matiere).toLowerCase())>=0 ? (d.sous||'') : (nomMat(meta.matiere)+(d.sous?' \u2022 '+d.sous:'')))+'</div><h1>'+esc(d.titre)+'</h1>'
   +'</header>';
+
+  h+=blocMethode(meta);
 
   /* l'essentiel : un seul titre, pas deux. Et pas de sommaire : les portes
      repliées disent déjà la même chose, dix pixels plus bas. */
