@@ -269,7 +269,7 @@
   ],
   [
    "There is / There are",
-   "<b>There is</b> + singulier. <b>There are</b> + pluriel.",
+   "<b>There is</b> + singulier ou indénombrable. <b>There are</b> + pluriel.",
    null,
    null,
    "regle"
@@ -319,7 +319,7 @@
     "BE sert pour l'âge : <b>I am 12 years old.</b>",
     "BE sert pour le caractère : <b>He is funny.</b>",
     "BE sert pour la nationalité : <b>She is English.</b>",
-    "La négation ajoute <b>n't</b> au verbe.",
+    "La négation ajoute <b>not</b> après BE : <b>I am not</b> (I'm not), <b>is not</b> (isn't), <b>are not</b> (aren't).",
     "<b>She isn't English.</b> Pas besoin de do.",
     "On peut contracter : <b>I'm</b>, <b>you're</b>, <b>he's</b>.",
     "La question inverse les deux mots : <b>Is she English?</b>",
@@ -334,7 +334,7 @@
     "<b>I have</b> two sisters.",
     "<b>She has</b> blue eyes.",
     "<b>My brother has</b> a new computer.",
-    "HAVE sert pour le physique et pour ce qu'on possède.",
+    "HAVE sert pour des traits que l’on a (yeux, cheveux) et ce qu’on possède. BE sert avec un adjectif : <b>She is tall.</b>",
     "La négation passe par <b>don't</b> ou <b>doesn't</b>.",
     "<b>They don't have a big house.</b>",
     "<b>She doesn't have freckles.</b>",
@@ -345,7 +345,7 @@
    "titre": "There is et There are",
    "items": [
     "<b>There is</b> et <b>there are</b> veulent dire il y a.",
-    "<b>There is</b> + une seule chose.",
+    "<b>There is</b> + un nom au singulier ou indénombrable : <b>There is some water.</b>",
     "<b>There is a cat in the garden.</b>",
     "<b>There are</b> + plusieurs choses.",
     "<b>There are three bedrooms in my house.</b>",
@@ -394,7 +394,7 @@
    "<b>I am 12 years old.</b><br>Jamais I have 12 years old."
   ],
   [
-   "Caractère = BE, physique = HAVE",
+   "Un adjectif : BE. Un trait que l’on a : HAVE",
    "<b>He is funny.</b> Ce qu'il est.<br><b>He has blue eyes.</b> Ce qu'il a."
   ],
   [
@@ -406,7 +406,7 @@
    "<b>She plays.</b><br>Mais <b>she doesn't play.</b>"
   ],
   [
-   "IS pour un, ARE pour plusieurs",
+   "IS au singulier ou avec un indénombrable, ARE au pluriel",
    "<b>There is</b> a cat.<br><b>There are</b> three cats."
   ],
   [

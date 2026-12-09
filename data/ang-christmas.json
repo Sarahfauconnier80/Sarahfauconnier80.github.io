@@ -1,0 +1,339 @@
+{
+ "titre": "Christmas in Canada and Australia",
+ "sous": "5e · Révisions",
+ "essentiel": "CAN + base verbale. Au Canada et en Australie, décembre tombe dans des saisons opposées. Les activités varient selon les régions et les personnes.",
+ "lexique": [
+  [
+   "to go skating",
+   "faire du patin à glace"
+  ],
+  [
+   "to build a snowman",
+   "faire un bonhomme de neige"
+  ],
+  [
+   "to go swimming",
+   "aller nager"
+  ],
+  [
+   "to have a barbecue",
+   "faire un barbecue"
+  ],
+  [
+   "to decorate a tree",
+   "décorer un sapin"
+  ],
+  [
+   "tilted / leaned",
+   "penché / incliné"
+  ],
+  [
+   "to sunbathe / to tan",
+   "prendre le soleil / bronzer"
+  ],
+  [
+   "to skate",
+   "patiner"
+  ],
+  [
+   "to build",
+   "construire"
+  ],
+  [
+   "an ice rink",
+   "une patinoire"
+  ],
+  [
+   "a snowman",
+   "un bonhomme de neige"
+  ]
+ ],
+ "cours": [
+  {
+   "titre": "Deux saisons",
+   "items": [
+    "<b>Canada · hiver</b> : dans certaines régions, on peut patiner ou jouer dans la neige.",
+    "<b>Australia · été</b> : selon le lieu et la météo, on peut se baigner ou faire un barbecue."
+   ]
+  },
+  {
+   "titre": "Construire une phrase",
+   "items": [
+    "Affirmation : <b>We can go skating.</b>",
+    "Négation : <b>We can’t go swimming.</b>",
+    "Question : <b>Can you decorate a tree?</b>"
+   ]
+  },
+  {
+   "titre": "Activités notées en classe",
+   "items": [
+    "<i>Wear warm clothes, play ice hockey, go skiing, build sand castles, skate at the ice rink, drink hot chocolate, ride a jet ski.</i>",
+    "Porter des vêtements chauds, jouer au hockey sur glace, skier, faire des châteaux de sable, patiner à la patinoire, boire du chocolat chaud, faire du scooter des mers. Les activités dépendent de la région et du temps qu’il fait.",
+    "Pour expliquer les saisons, distingue la rotation quotidienne de la Terre de sa révolution annuelle et de l’inclinaison de son axe.",
+    "Document de classe à revoir : <b>Fun Facts</b>, p. 45 du manuel. La page elle-même ne figure pas sur la photo."
+   ]
+  }
+ ],
+ "qcm": [
+  {
+   "t": "qcm",
+   "q": "Quelle phrase est correcte ?",
+   "o": [
+    "She can swim.",
+    "She can swims.",
+    "She can to swim."
+   ],
+   "r": 0,
+   "e": "Après CAN, utilise le verbe seul : swim."
+  },
+  {
+   "t": "qcm",
+   "q": "Quelle question est correcte ?",
+   "o": [
+    "Can you build a snowman?",
+    "You can build a snowman?",
+    "Can you builds a snowman?"
+   ],
+   "r": 0,
+   "e": "Place CAN avant le sujet, puis la base verbale."
+  },
+  {
+   "t": "qcm",
+   "q": "Quelle saison est-ce en Australie à Noël ?",
+   "o": [
+    "L’été",
+    "L’hiver",
+    "L’automne"
+   ],
+   "r": 0,
+   "e": "Décembre tombe en été dans l’hémisphère Sud."
+  },
+  {
+   "t": "qcm",
+   "q": "Comment dire « Nous ne pouvons pas aller nager » ?",
+   "o": [
+    "We don’t can go swimming.",
+    "We can’t go swimming.",
+    "We can’t goes swimming."
+   ],
+   "r": 1,
+   "e": "Sujet + can’t + base verbale : We can’t go swimming."
+  },
+  {
+   "t": "qcm",
+   "q": "Que signifie « In the foreground » ?",
+   "o": [
+    "En arrière-plan",
+    "À droite",
+    "Au premier plan"
+   ],
+   "r": 2,
+   "e": "Foreground désigne le premier plan. Background désigne l’arrière-plan."
+  },
+  {
+   "t": "qcm",
+   "q": "Complète : In the foreground, ___ two children.",
+   "o": [
+    "there is",
+    "there are",
+    "there can"
+   ],
+   "r": 1,
+   "e": "Two children est pluriel, donc there are."
+  },
+  {
+   "t": "qcm",
+   "q": "Quel mot introduit une raison ?",
+   "o": [
+    "whereas",
+    "because",
+    "on the left"
+   ],
+   "r": 1,
+   "e": "Because signifie « parce que ». Whereas marque un contraste."
+  },
+  {
+   "t": "qcm",
+   "q": "Quel choix respecte l’article devant les noms ?",
+   "o": [
+    "the Canada / United Kingdom",
+    "Canada / the United Kingdom",
+    "the Canada / the United Kingdom"
+   ],
+   "r": 1,
+   "e": "Canada s’emploie sans the. On dit the United Kingdom."
+  },
+  {
+   "t": "qcm",
+   "q": "Que signifie to go skating ?",
+   "o": [
+    "faire du patin à glace",
+    "aller nager",
+    "faire un barbecue"
+   ],
+   "r": 0,
+   "e": "To go skating, c’est faire du patin à glace."
+  },
+  {
+   "t": "qcm",
+   "q": "Que signifie to build a snowman ?",
+   "o": [
+    "faire un bonhomme de neige",
+    "décorer un sapin",
+    "patiner"
+   ],
+   "r": 0,
+   "e": "To build, c’est construire. A snowman, un bonhomme de neige."
+  },
+  {
+   "t": "qcm",
+   "q": "Comment dit-on « une patinoire » ?",
+   "o": [
+    "an ice rink",
+    "a snowman",
+    "an ice cream"
+   ],
+   "r": 0,
+   "e": "An ice rink, c’est une patinoire."
+  },
+  {
+   "t": "qcm",
+   "q": "Que signifie to sunbathe ?",
+   "o": [
+    "prendre le soleil",
+    "patiner",
+    "construire"
+   ],
+   "r": 0,
+   "e": "To sunbathe, c’est prendre le soleil, bronzer."
+  },
+  {
+   "t": "qcm",
+   "q": "Quelle saison est-ce au Canada en décembre ?",
+   "o": [
+    "L’hiver",
+    "L’été",
+    "Le printemps"
+   ],
+   "r": 0,
+   "e": "Le Canada est dans l’hémisphère Nord. Décembre y tombe en hiver."
+  },
+  {
+   "t": "qcm",
+   "q": "Pourquoi les saisons sont-elles inversées entre les deux pays ?",
+   "o": [
+    "L’axe de la Terre est incliné",
+    "La Terre tourne plus vite en décembre",
+    "Le Canada est plus loin du Soleil"
+   ],
+   "r": 0,
+   "e": "C’est l’inclinaison de l’axe qui change l’ensoleillement de chaque hémisphère."
+  },
+  {
+   "t": "qcm",
+   "q": "Quelle phrase est correcte ?",
+   "o": [
+    "They can’t build a snowman.",
+    "They can’t builds a snowman.",
+    "They don’t can build a snowman."
+   ],
+   "r": 0,
+   "e": "Can’t puis le verbe seul, sans s et sans do."
+  },
+  {
+   "t": "vf",
+   "q": "Après CAN, on ajoute un s avec he, she ou it.",
+   "r": 1,
+   "e": "Faux. On dit he can swim, jamais he can swims."
+  },
+  {
+   "t": "vf",
+   "q": "Whereas sert à marquer un contraste.",
+   "r": 0,
+   "e": "Vrai. Whereas oppose deux idées. Because, lui, donne une raison."
+  },
+  {
+   "t": "assoc",
+   "q": "Associe chaque expression à sa traduction.",
+   "g": [
+    [
+     "to go swimming",
+     "aller nager"
+    ],
+    [
+     "to have a barbecue",
+     "faire un barbecue"
+    ],
+    [
+     "to decorate a tree",
+     "décorer un sapin"
+    ],
+    [
+     "an ice rink",
+     "une patinoire"
+    ]
+   ],
+   "e": "Quatre activités de décembre, au Canada ou en Australie."
+  },
+  {
+   "t": "trou",
+   "q": "Complete the sentence:",
+   "parts": [
+    "In Australia, you ",
+    0,
+    " go swimming at Christmas, but you ",
+    1,
+    " go skiing."
+   ],
+   "sel": [
+    {
+     "o": [
+      "can",
+      "cans",
+      "to can"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "can’t",
+      "don’t can",
+      "not can"
+     ],
+     "r": 0
+    }
+   ],
+   "e": "Après can, le verbe seul. La négation s’écrit can’t."
+  },
+  {
+   "t": "trou",
+   "q": "Complete the description:",
+   "parts": [
+    "In the background, ",
+    0,
+    " a big tree. In the foreground, ",
+    1,
+    " two children."
+   ],
+   "sel": [
+    {
+     "o": [
+      "there is",
+      "there are",
+      "it is"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "there are",
+      "there is",
+      "they are"
+     ],
+     "r": 0
+    }
+   ],
+   "e": "A big tree est singulier. Two children est pluriel."
+  }
+ ]
+}

@@ -1,0 +1,493 @@
+{
+ "titre": "L’impératif présent et le résumé de Scapin",
+ "sous": "Français · Devoir du jeudi 10 décembre",
+ "essentiel": "L'impératif donne un ordre. Il n'a <mark>que trois personnes</mark> et <mark>pas de sujet</mark>.",
+ "cours": [
+  {
+   "titre": "Travail à faire pour le jeudi 10 décembre",
+   "items": [
+    "<b>1.</b> Finir le résumé de la ruse de Scapin (II) en deux ou trois phrases.",
+    "<b>2.</b> Recopier la leçon sur l’impératif présent (séance 8)."
+   ]
+  },
+  {
+   "titre": "Construire l’impératif présent",
+   "items": [
+    "Le sujet n’est pas exprimé. On emploie trois personnes : tu, nous et vous.",
+    "<b>Chanter</b> : chante, chantons, chantez.",
+    "<b>Finir</b> : finis, finissons, finissez.",
+    "<b>Boire</b> : bois, buvons, buvez. <b>Prendre</b> : prends, prenons, prenez.",
+    "À retenir : <b>avoir</b> → aie, ayons, ayez ; <b>être</b> → sois, soyons, soyez. Les verbes du troisième groupe ne se conjuguent pas tous comme boire et prendre."
+   ]
+  },
+  {
+   "titre": "Reconnaître les valeurs",
+   "items": [
+    "Ordre : Dépêche-toi !",
+    "Conseil : Regarde où tu mets les pieds.",
+    "Proposition : Prenons une pause.",
+    "Supplication : Ayez pitié de moi !",
+    "Interdiction : Ne t’en va pas comme ça !"
+   ]
+  },
+  {
+   "titre": "Aide au résumé de Scapin",
+   "items": [
+    "Dans la fiche <a href=\"#f-fr-scapin\">Scapin, acte II, scène 7</a>, repère le but de Scapin, le récit qu’il invente et son effet sur Géronte. Reformule avec tes mots en deux ou trois phrases."
+   ]
+  }
+ ],
+ "lexique": [
+  [
+   "Impératif",
+   "Mode qui sert notamment à donner un ordre, un conseil ou à exprimer une demande."
+  ],
+  [
+   "Interdiction",
+   "Un impératif accompagné d’une négation peut dire ce qu’il ne faut pas faire."
+  ]
+ ],
+ "qcm": [
+  {
+   "t": "qcm",
+   "q": "Combien de personnes l'impératif présent a-t-il ?",
+   "o": [
+    "Trois",
+    "Six",
+    "Deux"
+   ],
+   "r": 0,
+   "e": "Trois : la deuxième du singulier, la première et la deuxième du pluriel."
+  },
+  {
+   "t": "qcm",
+   "q": "Quelle phrase est à l'impératif ?",
+   "o": [
+    "Ferme la porte.",
+    "Tu fermes la porte.",
+    "Il ferme la porte."
+   ],
+   "r": 0,
+   "e": "À l'impératif, le sujet n'est pas écrit."
+  },
+  {
+   "t": "qcm",
+   "q": "Comment écrit-on l'ordre à partir de « tu chantes » ?",
+   "o": [
+    "Chante",
+    "Chantes",
+    "Chantez"
+   ],
+   "r": 0,
+   "e": "Les verbes en -er perdent leur s à la deuxième personne du singulier."
+  },
+  {
+   "t": "qcm",
+   "q": "Quelle forme est correcte ?",
+   "o": [
+    "Vas-y !",
+    "Va-y !",
+    "Vas y !"
+   ],
+   "r": 0,
+   "e": "Devant <b>y</b>, le s revient et le trait d'union reste."
+  },
+  {
+   "t": "qcm",
+   "q": "Quel est l'impératif d'être, à « vous » ?",
+   "o": [
+    "soyez",
+    "soyiez",
+    "êtes"
+   ],
+   "r": 0,
+   "e": "Être fait sois, soyons, soyez."
+  },
+  {
+   "t": "qcm",
+   "q": "Quel est l'impératif d'avoir, à « nous » ?",
+   "o": [
+    "ayons",
+    "avons",
+    "ayions"
+   ],
+   "r": 0,
+   "e": "Avoir fait aie, ayons, ayez."
+  },
+  {
+   "t": "vf",
+   "q": "À l'impératif, le sujet est toujours écrit.",
+   "r": 1,
+   "e": "Faux. C'est justement ce qui distingue l'impératif du présent."
+  },
+  {
+   "t": "vf",
+   "q": "« Prenons une pause » est une proposition.",
+   "r": 0,
+   "e": "Vrai. À « nous », l'impératif propose souvent de faire quelque chose ensemble."
+  },
+  {
+   "t": "vf",
+   "q": "On écrit « Donne moi le sel » sans trait d'union.",
+   "r": 1,
+   "e": "Faux. À l'affirmatif, le pronom se colle au verbe par un trait d'union."
+  },
+  {
+   "t": "trou",
+   "q": "Complète à l'impératif.",
+   "parts": [
+    "",
+    0,
+    " tes devoirs, puis ",
+    1,
+    " te reposer."
+   ],
+   "sel": [
+    {
+     "o": [
+      "Finis",
+      "Finit",
+      "Finies"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "va",
+      "vas",
+      "vat"
+     ],
+     "r": 0
+    }
+   ],
+   "e": "Finir fait finis à « tu ». Aller fait va, sans s, sauf devant y."
+  },
+  {
+   "t": "trou",
+   "q": "Complète à l'impératif.",
+   "parts": [
+    "",
+    0,
+    " sage et ",
+    1,
+    " patience."
+   ],
+   "sel": [
+    {
+     "o": [
+      "Sois",
+      "Soit",
+      "Soie"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "aie",
+      "ai",
+      "aies"
+     ],
+     "r": 0
+    }
+   ],
+   "e": "Être fait sois. Avoir fait aie, sans s."
+  },
+  {
+   "t": "trou",
+   "q": "Complète la phrase négative.",
+   "parts": [
+    "Ne ",
+    0,
+    " pas ",
+    1,
+    " porte."
+   ],
+   "sel": [
+    {
+     "o": [
+      "ferme",
+      "fermes",
+      "fermez"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "cette",
+      "ces",
+      "cet"
+     ],
+     "r": 0
+    }
+   ],
+   "e": "Au négatif aussi, le verbe en -er perd son s à « tu »."
+  },
+  {
+   "t": "assoc",
+   "q": "Relie chaque phrase à sa valeur.",
+   "g": [
+    [
+     "Dépêche-toi !",
+     "un ordre"
+    ],
+    [
+     "Regarde où tu marches.",
+     "un conseil"
+    ],
+    [
+     "Prenons une pause.",
+     "une proposition"
+    ],
+    [
+     "Ayez pitié de moi !",
+     "une prière"
+    ]
+   ],
+   "e": "La même forme sert à ordonner, conseiller, proposer ou supplier."
+  },
+  {
+   "t": "assoc",
+   "q": "Relie chaque verbe à son impératif à « tu ».",
+   "g": [
+    [
+     "être",
+     "sois"
+    ],
+    [
+     "avoir",
+     "aie"
+    ],
+    [
+     "savoir",
+     "sache"
+    ],
+    [
+     "vouloir",
+     "veuille"
+    ]
+   ],
+   "e": "Ces quatre verbes ont un impératif irrégulier."
+  },
+  {
+   "t": "qcm",
+   "q": "Quelle phrase est correcte au négatif ?",
+   "o": [
+    "Ne me le donne pas.",
+    "Ne donne-le-moi pas.",
+    "Ne le donne-moi pas."
+   ],
+   "r": 0,
+   "e": "Au négatif, les pronoms repassent devant le verbe, sans trait d'union."
+  },
+  {
+   "t": "qcm",
+   "q": "Quel est l'impératif de « prendre » à « nous » ?",
+   "o": [
+    "prenons",
+    "prendons",
+    "prenions"
+   ],
+   "r": 0,
+   "e": "Prendre fait prends, prenons, prenez."
+  },
+  {
+   "t": "qcm",
+   "q": "Quelle forme donne un conseil ?",
+   "o": [
+    "Mets ton manteau, il fait froid.",
+    "Je mets mon manteau.",
+    "Il met son manteau."
+   ],
+   "r": 0,
+   "e": "Le conseil s'écrit à l'impératif, sans sujet."
+  },
+  {
+   "t": "qcm",
+   "q": "Comment écrit-on l'impératif de « manger » avec « en » ?",
+   "o": [
+    "Manges-en",
+    "Mange-en",
+    "Mangez-en-y"
+   ],
+   "r": 0,
+   "e": "Devant <b>en</b>, le s revient : manges-en."
+  },
+  {
+   "t": "vf",
+   "q": "« Sache ta leçon » est bien écrit.",
+   "r": 0,
+   "e": "Vrai. Savoir fait sache, sachons, sachez."
+  },
+  {
+   "t": "qcm",
+   "q": "Quelle est la forme correcte de boire à « vous » ?",
+   "o": [
+    "buvez",
+    "boivez",
+    "boirez"
+   ],
+   "r": 0,
+   "e": "Boire fait bois, buvons, buvez."
+  }
+ ],
+ "reperes": [
+  [
+   "CHANTER, verbe en -er",
+   [
+    [
+     "(tu)",
+     "chante"
+    ],
+    [
+     "(nous)",
+     "chantons"
+    ],
+    [
+     "(vous)",
+     "chantez"
+    ]
+   ],
+   "Pas de <b>s</b> à la première personne. On écrit <b>chante</b>, jamais chantes.",
+   null,
+   "verbe"
+  ],
+  [
+   "FINIR, verbe en -ir",
+   [
+    [
+     "(tu)",
+     "finis"
+    ],
+    [
+     "(nous)",
+     "finissons"
+    ],
+    [
+     "(vous)",
+     "finissez"
+    ]
+   ],
+   null,
+   null,
+   "verbe"
+  ],
+  [
+   "PRENDRE et BOIRE",
+   [
+    [
+     "(tu)",
+     "prends · bois"
+    ],
+    [
+     "(nous)",
+     "prenons · buvons"
+    ],
+    [
+     "(vous)",
+     "prenez · buvez"
+    ]
+   ],
+   null,
+   null,
+   "verbe"
+  ],
+  [
+   "Les quatre irréguliers",
+   [
+    [
+     "être",
+     "sois, soyons, soyez"
+    ],
+    [
+     "avoir",
+     "aie, ayons, ayez"
+    ],
+    [
+     "savoir",
+     "sache, sachons, sachez"
+    ],
+    [
+     "vouloir",
+     "veuille, veuillons, veuillez"
+    ]
+   ],
+   "Ces quatre-là s'apprennent par cœur.",
+   null,
+   "verbe"
+  ],
+  [
+   "Les quatre valeurs",
+   [
+    [
+     "Ordre",
+     "Dépêche-toi !"
+    ],
+    [
+     "Conseil",
+     "Regarde où tu mets les pieds."
+    ],
+    [
+     "Proposition",
+     "Prenons une pause."
+    ],
+    [
+     "Prière",
+     "Ayez pitié de moi !"
+    ]
+   ],
+   null,
+   null,
+   "regle"
+  ],
+  [
+   "Où se place le pronom",
+   [
+    [
+     "Affirmatif",
+     "Donne-le-moi."
+    ],
+    [
+     "Le trait d'union",
+     "obligatoire après le verbe"
+    ],
+    [
+     "Négatif",
+     "Ne me le donne pas."
+    ],
+    [
+     "Au négatif",
+     "le pronom repasse devant"
+    ]
+   ],
+   null,
+   null,
+   "regle"
+  ]
+ ],
+ "memos": [
+  [
+   "Trois personnes, pas de sujet",
+   "<b>tu</b>, <b>nous</b>, <b>vous</b>, et rien d'écrit devant le verbe."
+  ],
+  [
+   "Les -er perdent leur s",
+   "Tu chant<b>es</b> devient chant<b>e</b>.<br>Un ordre, un s en moins."
+  ],
+  [
+   "Sauf devant en et y",
+   "<b>Manges-en.</b> <b>Vas-y.</b><br>Le s revient pour la prononciation."
+  ],
+  [
+   "Les quatre à savoir",
+   "<b>Ê</b>tre, <b>A</b>voir, <b>S</b>avoir, <b>V</b>ouloir."
+  ]
+ ],
+ "pieges": [
+  "<b>✗ Chantes avec moi.</b> &rarr; <b>✓ Chante avec moi.</b>",
+  "<b>✗ Va-y.</b> &rarr; <b>✓ Vas-y.</b> Le s revient devant <b>y</b>.",
+  "<b>✗ Donne moi le livre.</b> &rarr; <b>✓ Donne-moi le livre.</b> Trait d'union.",
+  "<b>✗ Ne donne-moi pas ça.</b> &rarr; <b>✓ Ne me donne pas ça.</b>",
+  "<b>✗ Tu finis tes devoirs !</b> à l'impératif &rarr; <b>✓ Finis tes devoirs !</b>",
+  "<b>✗ Soit sage.</b> &rarr; <b>✓ Sois sage.</b> C'est le verbe être."
+ ]
+}

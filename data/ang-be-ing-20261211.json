@@ -1,0 +1,467 @@
+{
+ "titre": "Le présent BE + -ING",
+ "sous": "Anglais · Devoir du vendredi 11 décembre",
+ "essentiel": "Une action en cours se dit avec <mark>am, is ou are</mark> plus le verbe en <mark>-ing</mark>.",
+ "cours": [
+  {
+   "titre": "Travail à faire pour le vendredi 11 décembre",
+   "items": [
+    "Revoir le présent <b>BE + verbe en -ing</b>.",
+    "Finir l’exercice 1 p. 51, commencé en classe. Reprendre le point de leçon p. 51 du manuel et p. 113 du workbook. Les questions ci-dessous sont de nouveaux exemples d’entraînement."
+   ]
+  },
+  {
+   "titre": "Choisir le bon présent",
+   "items": [
+    "<b>Présent simple</b> : une habitude ou un fait. <i>He plays football on Saturdays.</i> Il joue au football le samedi.",
+    "<b>BE + -ing</b> : ici, une action en cours au moment où l’on parle. <i>He is playing football now.</i> Il joue au football en ce moment.",
+    "Construction : <b>sujet + am / is / are + verbe en -ing</b>."
+   ]
+  },
+  {
+   "titre": "Former le verbe en -ing",
+   "items": [
+    "Pour un verbe d’une syllabe qui finit par consonne + voyelle + consonne, on double généralement la consonne finale : <i>sit → sitting, run → running, swim → swimming</i>.",
+    "On ne double pas <b>x, y, w</b> : <i>fix → fixing</i>. <i>He is fixing the TV.</i> Il répare la télé.",
+    "Quand le verbe finit en <b>-ie</b>, on remplace <b>-ie</b> par <b>y</b> avant <b>-ing</b> : <i>lie → lying, die → dying</i>. <i>I am lying</i> peut signifier « je suis allongé » ou « je mens », selon le contexte. <i>The plant is dying.</i> La plante est en train de mourir."
+   ]
+  }
+ ],
+ "lexique": [
+  [
+   "a stamp",
+   "un timbre"
+  ],
+  [
+   "I am sitting",
+   "Je suis assis / assise."
+  ],
+  [
+   "he is running",
+   "Il est en train de courir."
+  ],
+  [
+   "we are swimming",
+   "Nous sommes en train de nager."
+  ]
+ ],
+ "qcm": [
+  {
+   "t": "qcm",
+   "q": "Quelle phrase est correcte ?",
+   "o": [
+    "He is watching TV.",
+    "He watching TV.",
+    "He is watch TV."
+   ],
+   "r": 0,
+   "e": "Il faut <b>is</b> et le verbe en <b>-ing</b>. Les deux morceaux vont ensemble."
+  },
+  {
+   "t": "qcm",
+   "q": "Comment dit-on « nous sommes en train de nager » ?",
+   "o": [
+    "We are swimming.",
+    "We swim.",
+    "We is swimming."
+   ],
+   "r": 0,
+   "e": "Nous, c'est <b>we</b>, donc <b>are</b>. Et swim prend deux m : swimming."
+  },
+  {
+   "t": "qcm",
+   "q": "Quelle est la forme en -ing de make ?",
+   "o": [
+    "making",
+    "makeing",
+    "makking"
+   ],
+   "r": 0,
+   "e": "Le verbe finit par <b>e</b> : le e tombe devant -ing."
+  },
+  {
+   "t": "qcm",
+   "q": "Quelle est la forme en -ing de run ?",
+   "o": [
+    "running",
+    "runing",
+    "runnning"
+   ],
+   "r": 0,
+   "e": "Une syllabe, consonne, voyelle, consonne : on double le n."
+  },
+  {
+   "t": "qcm",
+   "q": "Quelle est la forme en -ing de play ?",
+   "o": [
+    "playing",
+    "plaiing",
+    "playying"
+   ],
+   "r": 0,
+   "e": "Le <b>y</b> ne double jamais. On ajoute simplement -ing."
+  },
+  {
+   "t": "qcm",
+   "q": "Quelle est la forme en -ing de lie ?",
+   "o": [
+    "lying",
+    "lieing",
+    "liing"
+   ],
+   "r": 0,
+   "e": "Le groupe <b>-ie</b> devient <b>y</b> devant -ing."
+  },
+  {
+   "t": "vf",
+   "q": "« She is reading a book » décrit une habitude.",
+   "r": 1,
+   "e": "Faux. BE + -ing décrit ici une action en cours, pas une habitude."
+  },
+  {
+   "t": "vf",
+   "q": "On dit « They are watching a film ».",
+   "r": 0,
+   "e": "Vrai. They prend <b>are</b>, et watch devient watching."
+  },
+  {
+   "t": "vf",
+   "q": "Devant un verbe en -ing, on peut se passer de am, is ou are.",
+   "r": 1,
+   "e": "Faux. Sans am, is ou are, la phrase n'est pas correcte."
+  },
+  {
+   "t": "trou",
+   "q": "Complète la phrase.",
+   "parts": [
+    "I ",
+    0,
+    " ",
+    1,
+    " my homework right now."
+   ],
+   "sel": [
+    {
+     "o": [
+      "am",
+      "is",
+      "are"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "doing",
+      "do",
+      "does"
+     ],
+     "r": 0
+    }
+   ],
+   "e": "Avec <b>I</b>, c'est <b>am</b>. Et le verbe prend <b>-ing</b> : doing."
+  },
+  {
+   "t": "trou",
+   "q": "Complète la phrase.",
+   "parts": [
+    "Look! The dog ",
+    0,
+    " ",
+    1,
+    " the ball."
+   ],
+   "sel": [
+    {
+     "o": [
+      "is",
+      "are",
+      "am"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "taking",
+      "take",
+      "takeing"
+     ],
+     "r": 0
+    }
+   ],
+   "e": "The dog, c'est <b>it</b>, donc <b>is</b>. Take perd son e : taking."
+  },
+  {
+   "t": "trou",
+   "q": "Complète la question.",
+   "parts": [
+    "",
+    0,
+    " you ",
+    1,
+    " to the music?"
+   ],
+   "sel": [
+    {
+     "o": [
+      "Are",
+      "Is",
+      "Am"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "listening",
+      "listen",
+      "listenning"
+     ],
+     "r": 0
+    }
+   ],
+   "e": "Dans une question, am, is ou are passe devant. You prend <b>are</b>."
+  },
+  {
+   "t": "assoc",
+   "q": "Relie chaque verbe à sa forme en -ing.",
+   "g": [
+    [
+     "sit",
+     "sitting"
+    ],
+    [
+     "make",
+     "making"
+    ],
+    [
+     "fix",
+     "fixing"
+    ],
+    [
+     "die",
+     "dying"
+    ]
+   ],
+   "e": "Doubler, supprimer le e, ne rien changer, ou remplacer -ie par y."
+  },
+  {
+   "t": "assoc",
+   "q": "Relie chaque sujet à sa forme courte.",
+   "g": [
+    [
+     "I am",
+     "I'm"
+    ],
+    [
+     "he is",
+     "he's"
+    ],
+    [
+     "they are",
+     "they're"
+    ],
+    [
+     "it is",
+     "it's"
+    ]
+   ],
+   "e": "La forme courte colle le sujet et le verbe BE."
+  },
+  {
+   "t": "qcm",
+   "q": "Quelle est la négation de « She is dancing » ?",
+   "o": [
+    "She isn't dancing.",
+    "She doesn't dancing.",
+    "She not is dancing."
+   ],
+   "r": 0,
+   "e": "La négation se met sur <b>is</b> : is not, ou isn't."
+  },
+  {
+   "t": "qcm",
+   "q": "Quelle question est correcte ?",
+   "o": [
+    "Are they listening?",
+    "They are listening?",
+    "Do they listening?"
+   ],
+   "r": 0,
+   "e": "On inverse le sujet et <b>are</b>. On n'emploie pas do avec BE + -ing."
+  },
+  {
+   "t": "qcm",
+   "q": "Quelle phrase décrit une habitude ?",
+   "o": [
+    "He plays football on Saturdays.",
+    "He is playing football now.",
+    "He is play football."
+   ],
+   "r": 0,
+   "e": "Une habitude se dit au présent simple, sans -ing."
+  },
+  {
+   "t": "qcm",
+   "q": "Complète : Right now, I ___ a letter.",
+   "o": [
+    "am writing",
+    "write",
+    "am write"
+   ],
+   "r": 0,
+   "e": "<b>Right now</b> annonce une action en cours : am + writing."
+  },
+  {
+   "t": "vf",
+   "q": "On écrit « He is snowwing ».",
+   "r": 1,
+   "e": "Faux. Le <b>w</b> ne double pas : it is snowing."
+  },
+  {
+   "t": "qcm",
+   "q": "Quelle réponse courte est correcte à « Is she sleeping? »",
+   "o": [
+    "Yes, she is.",
+    "Yes, she does.",
+    "Yes, she sleeping."
+   ],
+   "r": 0,
+   "e": "La réponse courte reprend <b>is</b>, pas le verbe."
+  }
+ ],
+ "reperes": [
+  [
+   "BE au présent",
+   [
+    [
+     "I",
+     "am"
+    ],
+    [
+     "you",
+     "are"
+    ],
+    [
+     "he, she, it",
+     "is"
+    ],
+    [
+     "we",
+     "are"
+    ],
+    [
+     "you",
+     "are"
+    ],
+    [
+     "they",
+     "are"
+    ]
+   ],
+   "Jamais de BE + -ing sans am, is ou are devant.",
+   null,
+   "verbe"
+  ],
+  [
+   "La construction",
+   [
+    [
+     "Affirmation",
+     "She is playing."
+    ],
+    [
+     "Négation",
+     "She is not playing."
+    ],
+    [
+     "Forme courte",
+     "She isn't playing."
+    ],
+    [
+     "Question",
+     "Is she playing?"
+    ],
+    [
+     "Réponse courte",
+     "Yes, she is. / No, she isn't."
+    ]
+   ],
+   null,
+   null,
+   "regle"
+  ],
+  [
+   "Écrire le verbe en -ing",
+   [
+    [
+     "Cas normal",
+     "play → playing"
+    ],
+    [
+     "Verbe en -e",
+     "make → making"
+    ],
+    [
+     "1 syllabe, C+V+C",
+     "sit → sitting"
+    ],
+    [
+     "Pas devant x, y, w",
+     "fix → fixing"
+    ],
+    [
+     "Verbe en -ie",
+     "lie → lying"
+    ]
+   ],
+   "On double la consonne finale seulement pour les verbes d'une syllabe.",
+   null,
+   "regle"
+  ],
+  [
+   "Présent simple ou BE + -ing ?",
+   [
+    [
+     "Une habitude",
+     "present simple"
+    ],
+    [
+     "He plays on Saturdays.",
+     "Il joue le samedi."
+    ],
+    [
+     "Une action en cours",
+     "BE + -ing"
+    ],
+    [
+     "He is playing now.",
+     "Il joue en ce moment."
+    ]
+   ],
+   null,
+   null,
+   "regle"
+  ]
+ ],
+ "memos": [
+  [
+   "am, is, are, jamais sans",
+   "Pas de <b>-ing</b> tout seul.<br>Toujours <b>am</b>, <b>is</b> ou <b>are</b> devant."
+  ],
+  [
+   "now appelle -ing",
+   "<b>now</b>, <b>right now</b>, <b>at the moment</b> : action en cours."
+  ],
+  [
+   "x, y, w ne doublent pas",
+   "<b>fix → fixing</b>, <b>play → playing</b>, <b>snow → snowing</b>."
+  ]
+ ],
+ "pieges": [
+  "<b>✗ He playing football.</b> &rarr; <b>✓ He is playing football.</b>",
+  "<b>✗ She is play.</b> &rarr; <b>✓ She is playing.</b>",
+  "<b>✗ I am go.</b> &rarr; <b>✓ I am going.</b>",
+  "<b>✗ He is makeing.</b> &rarr; <b>✓ He is making.</b> Le <b>e</b> tombe.",
+  "<b>✗ He is fixxing.</b> &rarr; <b>✓ He is fixing.</b> Le <b>x</b> ne double jamais.",
+  "<b>✗ They is playing.</b> &rarr; <b>✓ They are playing.</b>"
+ ]
+}

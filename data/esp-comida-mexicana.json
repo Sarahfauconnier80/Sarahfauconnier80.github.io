@@ -1,0 +1,315 @@
+{
+ "titre": "La comida mexicana",
+ "sous": "Espagnol · Séance du 7 décembre · page 44",
+ "essentiel": "Parler de la nourriture mexicaine, nommer des ingrédients et dire ce qu’il y a dans un plat.",
+ "cours": [
+  {
+   "titre": "La nourriture mexicaine",
+   "items": [
+    "<i>La comida mexicana es picante, dulce y deliciosa.</i> La nourriture mexicaine est épicée, sucrée et délicieuse.",
+    "Ingrédients cités : <i>el maíz, el aguacate, el chile y el tomate</i>."
+   ]
+  },
+  {
+   "titre": "Dire ce qu’il y a",
+   "items": [
+    "Pour décrire les ingrédients, on peut employer <b>hay</b> (« il y a »). Le français « du », « de la » ou « des » se traduit souvent sans article en espagnol : <i>Hay maíz y tomate.</i> Il y a du maïs et de la tomate.",
+    "Exemple culturel proposé : <i>En el guacamole hay aguacate.</i> Il y a de l’avocat dans le guacamole. Le plat précis de l’affiche de classe reste à confirmer."
+   ]
+  }
+ ],
+ "lexique": [
+  [
+   "el maíz",
+   "le maïs"
+  ],
+  [
+   "el aguacate",
+   "l’avocat"
+  ],
+  [
+   "el chile",
+   "le piment"
+  ],
+  [
+   "el tomate",
+   "la tomate"
+  ],
+  [
+   "picante",
+   "épicé"
+  ],
+  [
+   "dulce",
+   "sucré"
+  ],
+  [
+   "deliciosa",
+   "délicieuse"
+  ],
+  [
+   "hay",
+   "il y a"
+  ]
+ ],
+ "qcm": [
+  {
+   "t": "qcm",
+   "q": "Que signifie el aguacate ?",
+   "o": [
+    "la tomate",
+    "l’avocat",
+    "le maïs"
+   ],
+   "r": 1,
+   "e": "El aguacate signifie l’avocat."
+  },
+  {
+   "t": "qcm",
+   "q": "Comment dire « Il y a du maïs » ?",
+   "o": [
+    "Hay maíz.",
+    "Es maíz.",
+    "Hay de maíz."
+   ],
+   "r": 0,
+   "e": "Après hay, maíz suffit ici, sans équivalent de « du »."
+  },
+  {
+   "t": "qcm",
+   "q": "Que signifie el maíz ?",
+   "o": [
+    "le maïs",
+    "le piment",
+    "l’avocat"
+   ],
+   "r": 0,
+   "e": "El maíz, c’est le maïs."
+  },
+  {
+   "t": "qcm",
+   "q": "Que signifie el chile ?",
+   "o": [
+    "le piment",
+    "la tomate",
+    "le maïs"
+   ],
+   "r": 0,
+   "e": "El chile, c’est le piment. Il donne le côté picante."
+  },
+  {
+   "t": "qcm",
+   "q": "Que signifie el tomate ?",
+   "o": [
+    "la tomate",
+    "l’avocat",
+    "le piment"
+   ],
+   "r": 0,
+   "e": "El tomate, c’est la tomate. En espagnol, le mot est masculin."
+  },
+  {
+   "t": "qcm",
+   "q": "Que veut dire picante ?",
+   "o": [
+    "épicé",
+    "sucré",
+    "délicieux"
+   ],
+   "r": 0,
+   "e": "Picante veut dire épicé. Pense au piment."
+  },
+  {
+   "t": "qcm",
+   "q": "Que veut dire dulce ?",
+   "o": [
+    "sucré",
+    "épicé",
+    "salé"
+   ],
+   "r": 0,
+   "e": "Dulce veut dire sucré."
+  },
+  {
+   "t": "qcm",
+   "q": "Que signifie deliciosa ?",
+   "o": [
+    "délicieuse",
+    "épicée",
+    "sucrée"
+   ],
+   "r": 0,
+   "e": "Deliciosa veut dire délicieuse."
+  },
+  {
+   "t": "vf",
+   "q": "Hay veut dire « il y a ».",
+   "r": 0,
+   "e": "Vrai. Hay sert à dire ce qu’il y a dans un plat."
+  },
+  {
+   "t": "vf",
+   "q": "El aguacate veut dire la tomate.",
+   "r": 1,
+   "e": "Faux. El aguacate, c’est l’avocat."
+  },
+  {
+   "t": "vf",
+   "q": "Après hay, on traduit toujours « du » ou « de la ».",
+   "r": 1,
+   "e": "Faux. On met souvent le nom seul : hay maíz."
+  },
+  {
+   "t": "vf",
+   "q": "On écrit maíz avec un accent sur le i.",
+   "r": 0,
+   "e": "Vrai. L’accent sépare les deux voyelles : ma-íz."
+  },
+  {
+   "t": "assoc",
+   "q": "Associe chaque ingrédient à sa traduction.",
+   "g": [
+    [
+     "el maíz",
+     "le maïs"
+    ],
+    [
+     "el aguacate",
+     "l’avocat"
+    ],
+    [
+     "el chile",
+     "le piment"
+    ],
+    [
+     "el tomate",
+     "la tomate"
+    ]
+   ],
+   "e": "Quatre ingrédients de base de la cuisine mexicaine."
+  },
+  {
+   "t": "assoc",
+   "q": "Associe chaque adjectif à sa traduction.",
+   "g": [
+    [
+     "picante",
+     "épicé"
+    ],
+    [
+     "dulce",
+     "sucré"
+    ],
+    [
+     "deliciosa",
+     "délicieuse"
+    ]
+   ],
+   "e": "Ces trois adjectifs décrivent la comida mexicana."
+  },
+  {
+   "t": "trou",
+   "q": "Complète la phrase du cours :",
+   "parts": [
+    "La comida mexicana ",
+    0,
+    " picante y ",
+    1,
+    "."
+   ],
+   "sel": [
+    {
+     "o": [
+      "es",
+      "está",
+      "hay"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "dulce",
+      "dulces",
+      "dulzo"
+     ],
+     "r": 0
+    }
+   ],
+   "e": "Es sert à dire ce que la chose est. Comida est au singulier, donc dulce."
+  },
+  {
+   "t": "trou",
+   "q": "Complète les deux phrases :",
+   "parts": [
+    "En el guacamole ",
+    0,
+    " aguacate. La comida mexicana ",
+    1,
+    " deliciosa."
+   ],
+   "sel": [
+    {
+     "o": [
+      "hay",
+      "es",
+      "son"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "es",
+      "hay",
+      "están"
+     ],
+     "r": 0
+    }
+   ],
+   "e": "Hay pour dire ce qu’il y a. Es pour dire comment c’est."
+  },
+  {
+   "t": "qcm",
+   "q": "Comment dire « Il y a de la tomate » ?",
+   "o": [
+    "Hay tomate.",
+    "Hay de tomate.",
+    "Es tomate."
+   ],
+   "r": 0,
+   "e": "Après hay, le nom seul suffit. Pas d’équivalent de « de la »."
+  },
+  {
+   "t": "qcm",
+   "q": "Comment dire « Il y a de l’avocat dans le guacamole » ?",
+   "o": [
+    "En el guacamole hay aguacate.",
+    "En el guacamole es aguacate.",
+    "El guacamole hay aguacate."
+   ],
+   "r": 0,
+   "e": "On place le lieu devant, puis hay, puis l’ingrédient."
+  },
+  {
+   "t": "qcm",
+   "q": "Dans quel plat trouve-t-on de l’avocat ?",
+   "o": [
+    "El guacamole",
+    "El chile",
+    "El maíz"
+   ],
+   "r": 0,
+   "e": "Le guacamole est fait à base d’avocat écrasé."
+  },
+  {
+   "t": "qcm",
+   "q": "Comment dit-on « la nourriture mexicaine » ?",
+   "o": [
+    "la comida mexicana",
+    "el comida mexicano",
+    "la comido mexicana"
+   ],
+   "r": 0,
+   "e": "Comida est féminin, donc la comida mexicana."
+  }
+ ]
+}
