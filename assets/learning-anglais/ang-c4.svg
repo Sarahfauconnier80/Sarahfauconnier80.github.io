@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="84" viewBox="0 0 100 84">
+<defs>
+ <linearGradient id="pearl" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".56" stop-color="#fff4e8"/><stop offset="1" stop-color="#e8cfdc"/></linearGradient>
+ <linearGradient id="peach" x2="1" y2="1"><stop stop-color="#fff2df"/><stop offset="1" stop-color="#d89a89"/></linearGradient>
+ <linearGradient id="violet" x2="1" y2="1"><stop stop-color="#eee1f8"/><stop offset=".7" stop-color="#c5a5d7"/><stop offset="1" stop-color="#a480b4"/></linearGradient>
+ <linearGradient id="gold" x2="1" y2="1"><stop stop-color="#ffefd0"/><stop offset="1" stop-color="#dda450"/></linearGradient>
+</defs>
+<ellipse cx="50" cy="75" rx="42" ry="5" fill="#a8839d" opacity=".22"/>
+
+<path d="M49 69c-12-8-23-9-38-4V28c14-5 29-3 38 5 9-8 24-10 38-5v37c-15-5-26-4-38 4Z" fill="url(#violet)" stroke="#7b568b"/>
+<path d="M49 63c-11-8-22-9-34-5V23c13-6 26-4 34 4 8-8 21-10 34-4v35c-12-4-23-3-34 5Z" fill="url(#pearl)" stroke="#aa8295"/>
+<path d="M49 27v36M22 35q10-2 20 2m-20 7q10-2 20 2m-20 7q10-2 20 2m14-18q10-4 20-2m-20 11q10-4 20-2m-20 11q10-4 20-2" stroke="#946c92" stroke-width="1.7" fill="none"/>
+<path d="M56 39l17-4" stroke="#edba62" stroke-width="4" opacity=".8" stroke-linecap="round"/>
+<path d="M69 62l18-25 5 4-18 25-8 4z" fill="url(#gold)" stroke="#9e6843"/>
+</svg>
