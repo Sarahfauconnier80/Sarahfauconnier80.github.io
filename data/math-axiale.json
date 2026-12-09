@@ -287,7 +287,14 @@
     "(d) soit parallèle à [AA']"
    ],
    "r": 0,
-   "e": "C'est la définition : l'axe (d) est la médiatrice de [AA']. Il coupe [AA'] en son milieu, à angle droit."
+   "e": "C'est la définition : l'axe (d) est la médiatrice de [AA']. Il coupe [AA'] en son milieu, à angle droit.",
+   "rattrapage": {
+    "t": "saisie",
+    "q": "A et B sont symétriques par rapport à (d). Comment appelle-t-on la droite (d) pour le segment [AB] ?",
+    "reponses": ["médiatrice", "la médiatrice"],
+    "tolerance": true,
+    "e": "La médiatrice coupe [AB] en son milieu et à angle droit."
+   }
   },
   {
    "t": "vf",

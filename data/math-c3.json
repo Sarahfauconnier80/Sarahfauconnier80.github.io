@@ -44,7 +44,7 @@
   ],
   [
    "Divisible",
-   "Se dit du gros nombre. 42 est divisible par 7, car 42 : 7 tombe juste."
+   "Se dit du gros nombre. 42 est divisible par 7."
   ],
   [
    "Diviseur",
@@ -80,7 +80,7 @@
   ],
   [
    "Exposant",
-   "Le petit chiffre en haut. 2 × 2 × 2 s'écrit 2³ : l'exposant est 3."
+   "Le petit chiffre en haut. Dans 2³, l'exposant est 3."
   ]
  ],
  "reperesTitre": "Les critères de divisibilité",
@@ -319,7 +319,7 @@
   ],
   [
    "Deux familles de critères",
-   "<b>2, 5, 10 et 4</b> : « je regarde la <b>fin</b> ». <b>3 et 9</b> : « j'<b>additionne</b> les chiffres »."
+   "<b>2, 5, 10 et 4</b> : je regarde la <b>fin</b>.<br><b>3 et 9</b> : j'<b>additionne</b> les chiffres."
   ],
   [
    "Le 9 entraîne le 3",
@@ -327,7 +327,7 @@
   ],
   [
    "Les premiers en rythme",
-   "<b>2-3-5-7 / 11-13-17-19 / 23-29-31.</b> Quatre, quatre, trois. Récite-les en tapant le rythme sur la table."
+   "<b>2-3-5-7 / 11-13-17-19 / 23-29-31.</b><br>Quatre, quatre, trois. Récite en tapant le rythme."
   ],
   [
    "La méthode 2, en une phrase",

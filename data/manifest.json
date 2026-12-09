@@ -51,7 +51,7 @@
   {
    "code": "FR",
    "nom": "Français",
-   "ico": "✍️",
+   "ico": "🇫🇷",
    "couleur": "#8A6D1F"
   },
   {
@@ -62,6 +62,58 @@
   }
  ],
  "fiches": [
+  {
+   "id": "esp-comida-mexicana",
+   "matiere": "ESP",
+   "chapitre": "Séance",
+   "titre": "La comida mexicana",
+   "sous": "Espagnol · Séance du 7 décembre · page 44",
+   "ajout": "2026-12-08"
+  },
+  {
+   "id": "ang-be-ing-20261211",
+   "matiere": "ANG",
+   "chapitre": "Séance",
+   "titre": "Le présent BE + -ING",
+   "sous": "Anglais · Devoir du vendredi 11 décembre",
+   "ajout": "2026-12-08",
+   "eval": "2026-12-11",
+   "type": "devoir"
+  },
+  {
+   "id": "fr-imperatif-20261210",
+   "matiere": "FR",
+   "chapitre": "Séance",
+   "titre": "L’impératif présent et le résumé de Scapin",
+   "sous": "Français · Devoir du jeudi 10 décembre",
+   "ajout": "2026-12-08",
+   "eval": "2026-12-10",
+   "type": "devoir"
+  },
+  {
+   "id": "math-fractions",
+   "matiere": "MATH",
+   "chapitre": "Révision",
+   "titre": "Fractions : simplifier et comparer",
+   "sous": "5e · Révisions",
+   "ajout": "2026-12-06"
+  },
+  {
+   "id": "ang-christmas",
+   "matiere": "ANG",
+   "chapitre": "Révision",
+   "titre": "Christmas in Canada and Australia",
+   "sous": "5e · Révisions",
+   "ajout": "2026-12-06"
+  },
+  {
+   "id": "svt-respiration",
+   "matiere": "SVT",
+   "chapitre": "Respiration",
+   "titre": "La respiration",
+   "sous": "SVT · Collège",
+   "ajout": "2026-12-05"
+  },
   {
    "id": "ang-vocabbox",
    "matiere": "ANG",
@@ -291,7 +343,7 @@
    "sous": "Séance 3 · et les formes du comique",
    "ajout": "2026-12-01",
    "court": "Vocabulaire du théâtre",
-   "eval": "2026-12-07",
+   "eval": "2026-12-08",
    "type": "eval",
    "consigne": "Prépare ton évaluation sur le théâtre, {quand}"
   },

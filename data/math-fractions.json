@@ -1,0 +1,275 @@
+{
+ "titre": "Fractions : simplifier et comparer",
+ "sous": "5e · Révisions",
+ "essentiel": "Divise le numérateur et le dénominateur par un même facteur non nul. Pour comparer, tu peux utiliser un dénominateur commun.",
+ "lexique": [
+  [
+   "Numérateur",
+   "Nombre de parts prises."
+  ],
+  [
+   "Dénominateur",
+   "Nombre de parts égales dans l’unité."
+  ],
+  [
+   "Fractions équivalentes",
+   "Fractions qui représentent le même nombre."
+  ]
+ ],
+ "cours": [
+  {
+   "titre": "Simplifier",
+   "items": [
+    "<b>6/8 = 3/4</b> : on divise 6 et 8 par 2.",
+    "<b>12/18 = 2/3</b> : on divise 12 et 18 par 6."
+   ]
+  },
+  {
+   "titre": "Comparer",
+   "items": [
+    "<b>2/3 = 8/12</b> et <b>3/4 = 9/12</b>, donc 2/3 &lt; 3/4.",
+    "Même numérateur et fractions positives : plus le dénominateur est grand, plus chaque part est petite."
+   ]
+  },
+  {
+   "titre": "Schéma",
+   "items": [
+    "<b>3/4</b> = ■ ■ ■ □",
+    "<b>6/8</b> = ■ ■ ■ ■ ■ ■ □ □"
+   ]
+  }
+ ],
+ "qcm": [
+  {
+   "t": "qcm",
+   "q": "Quelle fraction est égale à 12/18 ?",
+   "o": [
+    "2/3",
+    "3/2",
+    "6/18"
+   ],
+   "r": 0,
+   "e": "Divise le haut et le bas par le même nombre. Ici, 12 ÷ 6 = 2 et 18 ÷ 6 = 3."
+  },
+  {
+   "t": "qcm",
+   "q": "Quelle fraction est la plus grande ?",
+   "o": [
+    "2/3",
+    "3/4",
+    "Elles sont égales"
+   ],
+   "r": 1,
+   "e": "Écris les deux fractions sur 12 : 8/12 contre 9/12."
+  },
+  {
+   "t": "qcm",
+   "q": "Compare 2/5 et 2/7.",
+   "o": [
+    "2/5 > 2/7",
+    "2/5 < 2/7",
+    "2/5 = 2/7"
+   ],
+   "r": 0,
+   "e": "Avec le même numérateur, les cinquièmes sont plus grands que les septièmes."
+  },
+  {
+   "t": "qcm",
+   "q": "Simplifie 10/15.",
+   "o": [
+    "2/3",
+    "5/3",
+    "10/5"
+   ],
+   "r": 0,
+   "e": "Divise 10 et 15 par 5 : 2/3."
+  },
+  {
+   "t": "qcm",
+   "q": "Simplifie 9/12.",
+   "o": [
+    "3/4",
+    "4/3",
+    "9/4"
+   ],
+   "r": 0,
+   "e": "Divise 9 et 12 par 3 : 3/4."
+  },
+  {
+   "t": "qcm",
+   "q": "Simplifie 14/21.",
+   "o": [
+    "2/3",
+    "7/3",
+    "14/7"
+   ],
+   "r": 0,
+   "e": "Divise 14 et 21 par 7 : 2/3."
+  },
+  {
+   "t": "qcm",
+   "q": "Dans la fraction 5/8, quel est le dénominateur ?",
+   "o": [
+    "8",
+    "5",
+    "3"
+   ],
+   "r": 0,
+   "e": "Le dénominateur est en bas. Il dit en combien de parts on coupe."
+  },
+  {
+   "t": "qcm",
+   "q": "Dans la fraction 5/8, quel est le numérateur ?",
+   "o": [
+    "5",
+    "8",
+    "13"
+   ],
+   "r": 0,
+   "e": "Le numérateur est en haut. Il dit combien de parts on prend."
+  },
+  {
+   "t": "vf",
+   "q": "Simplifier une fraction change sa valeur.",
+   "r": 1,
+   "e": "Faux. On écrit le même nombre autrement. 6/8 et 3/4, c’est pareil."
+  },
+  {
+   "t": "vf",
+   "q": "6/8 et 3/4 représentent la même quantité.",
+   "r": 0,
+   "e": "Vrai. Ce sont des fractions équivalentes."
+  },
+  {
+   "t": "vf",
+   "q": "Avec le même dénominateur, la plus grande fraction a le plus grand numérateur.",
+   "r": 0,
+   "e": "Vrai. Les parts sont de même taille, donc on compte les parts."
+  },
+  {
+   "t": "qcm",
+   "q": "Compare 3/5 et 3/8.",
+   "o": [
+    "3/5 > 3/8",
+    "3/5 < 3/8",
+    "Elles sont égales"
+   ],
+   "r": 0,
+   "e": "Même numérateur : plus le dénominateur est grand, plus la part est petite."
+  },
+  {
+   "t": "qcm",
+   "q": "Compare 5/6 et 2/3.",
+   "o": [
+    "5/6 > 2/3",
+    "5/6 < 2/3",
+    "Elles sont égales"
+   ],
+   "r": 0,
+   "e": "2/3 s’écrit 4/6. Et 5/6 est plus grand que 4/6."
+  },
+  {
+   "t": "qcm",
+   "q": "Quelle fraction est égale à 3/4 ?",
+   "o": [
+    "6/8",
+    "4/3",
+    "3/8"
+   ],
+   "r": 0,
+   "e": "Multiplie 3 et 4 par 2 : 6/8."
+  },
+  {
+   "t": "qcm",
+   "q": "Quelle fraction est égale à 1 ?",
+   "o": [
+    "7/7",
+    "7/1",
+    "1/7"
+   ],
+   "r": 0,
+   "e": "Quand le haut et le bas sont égaux, la fraction vaut 1."
+  },
+  {
+   "t": "qcm",
+   "q": "Quelle fraction est plus grande que 1 ?",
+   "o": [
+    "5/4",
+    "4/5",
+    "3/3"
+   ],
+   "r": 0,
+   "e": "Le numérateur dépasse le dénominateur, donc la fraction dépasse 1."
+  },
+  {
+   "t": "qcm",
+   "q": "Écris 2/3 avec le dénominateur 12.",
+   "o": [
+    "8/12",
+    "6/12",
+    "2/12"
+   ],
+   "r": 0,
+   "e": "3 fois 4 font 12, donc 2 fois 4 font 8."
+  },
+  {
+   "t": "assoc",
+   "q": "Associe chaque fraction à sa forme simplifiée.",
+   "g": [
+    [
+     "4/8",
+     "1/2"
+    ],
+    [
+     "6/9",
+     "2/3"
+    ],
+    [
+     "10/12",
+     "5/6"
+    ]
+   ],
+   "e": "On divise le haut et le bas par le même nombre."
+  },
+  {
+   "t": "trou",
+   "q": "Complète la règle :",
+   "parts": [
+    "Pour simplifier, on divise le numérateur et le dénominateur par un même nombre ",
+    0,
+    "."
+   ],
+   "sel": [
+    {
+     "o": [
+      "non nul",
+      "impair",
+      "négatif"
+     ],
+     "r": 0
+    }
+   ],
+   "e": "Diviser par zéro est interdit. Le nombre doit donc être non nul."
+  },
+  {
+   "t": "trou",
+   "q": "Complète la méthode :",
+   "parts": [
+    "Pour comparer deux fractions, on peut les écrire avec le même ",
+    0,
+    "."
+   ],
+   "sel": [
+    {
+     "o": [
+      "dénominateur",
+      "numérateur",
+      "schéma"
+     ],
+     "r": 0
+    }
+   ],
+   "e": "Avec le même dénominateur, il suffit de comparer les numérateurs."
+  }
+ ]
+}

@@ -1,0 +1,266 @@
+[
+ {
+  "titre": "Acte I, scène 1",
+  "repliques": [
+   {
+    "role": "Octave",
+    "phrases": [
+     "Ah !",
+     "Fâcheuses nouvelles pour un coeur amoureux !",
+     "Dures extrémités où je me vois réduit !",
+     "Tu viens, Silvestre, d'apprendre au port, que mon père revient ?"
+    ]
+   },
+   {
+    "role": "Silvestre",
+    "phrases": [
+     "Oui."
+    ]
+   },
+   {
+    "role": "Octave",
+    "phrases": [
+     "Qu'il arrive ce matin même ?"
+    ]
+   },
+   {
+    "role": "Silvestre",
+    "phrases": [
+     "Ce matin même"
+    ]
+   },
+   {
+    "role": "Octave",
+    "phrases": [
+     "Et qu'il revient dans la résolution de me marier ?"
+    ]
+   },
+   {
+    "role": "Silvestre",
+    "phrases": [
+     "Oui."
+    ]
+   },
+   {
+    "role": "Octave",
+    "phrases": [
+     "Avec une fille du seigneur Géronte ?"
+    ]
+   },
+   {
+    "role": "Silvestre",
+    "phrases": [
+     "Du seigneur Géronte."
+    ]
+   },
+   {
+    "role": "Octave",
+    "phrases": [
+     "Et que cette fille est mandée de Tarente ici pour cela ?"
+    ]
+   },
+   {
+    "role": "Silvestre",
+    "phrases": [
+     "Oui."
+    ]
+   },
+   {
+    "role": "Octave",
+    "phrases": [
+     "Et tu tiens ces nouvelles de mon oncle ?"
+    ]
+   },
+   {
+    "role": "Silvestre",
+    "phrases": [
+     "De votre oncle."
+    ]
+   },
+   {
+    "role": "Octave",
+    "phrases": [
+     "À qui mon père les a mandées par une lettre ?"
+    ]
+   },
+   {
+    "role": "Silvestre",
+    "phrases": [
+     "Par une lettre."
+    ]
+   },
+   {
+    "role": "Octave",
+    "phrases": [
+     "Et cet oncle, dis-tu, sait toutes nos affaires."
+    ]
+   },
+   {
+    "role": "Silvestre",
+    "phrases": [
+     "Toutes nos affaires."
+    ]
+   },
+   {
+    "role": "Octave",
+    "phrases": [
+     "Ah parle, si tu veux, et ne te fais point de la sorte, arracher les mots de la bouche."
+    ]
+   },
+   {
+    "role": "Silvestre",
+    "phrases": [
+     "Qu'ai-je à parler davantage !",
+     "Vous n'oubliez aucune circonstance, et vous dites les choses tout justement comme elles sont."
+    ]
+   },
+   {
+    "role": "Octave",
+    "phrases": [
+     "Conseille-moi, du moins, et me dis ce que je dois faire dans ces cruelles conjonctures."
+    ]
+   },
+   {
+    "role": "Silvestre",
+    "phrases": [
+     "Ma foi, je m'y trouve autant embarrassé que vous, et j'aurais bon besoin que l'on me conseillât moi-même."
+    ]
+   },
+   {
+    "role": "Octave",
+    "phrases": [
+     "Je suis assassiné par ce maudit retour."
+    ]
+   },
+   {
+    "role": "Silvestre",
+    "phrases": [
+     "Je ne le suis pas moins."
+    ]
+   },
+   {
+    "role": "Octave",
+    "phrases": [
+     "Lorsque mon père apprendra les choses, je vais voir fondre sur moi un orage soudain d'impétueuses réprimandes."
+    ]
+   }
+  ]
+ },
+ {
+  "titre": "Acte II, scène 1",
+  "repliques": [
+   {
+    "role": "Géronte",
+    "phrases": [
+     "Oui, sans doute, par le temps qu'il fait, nous aurons ici nos gens aujourd'hui ; et un matelot qui vient de Tarente, m'a assuré qu'il avait vu mon homme qui était près de s'embarquer.",
+     "Mais l'arrivée de ma fille trouvera les choses mal disposées à ce que nous nous proposions ; et ce que vous venez de m'apprendre de votre fils, rompt étrangement les mesures que nous avions prises ensemble."
+    ]
+   },
+   {
+    "role": "Argante",
+    "phrases": [
+     "Ne vous mettez pas en peine : je vous réponds de renverser tout cet obstacle, et j'y vais travailler de ce pas."
+    ]
+   },
+   {
+    "role": "Géronte",
+    "phrases": [
+     "Ma foi, Seigneur Argante, voulez-vous que je vous dise ; l'éducation des enfants est une chose à quoi il faut s'attacher fortement."
+    ]
+   },
+   {
+    "role": "Argante",
+    "phrases": [
+     "Sans doute.",
+     "À quel propos cela ?"
+    ]
+   },
+   {
+    "role": "Géronte",
+    "phrases": [
+     "À propos de ce que les mauvais déportements des jeunes gens viennent le plus souvent de la mauvaise éducation que leurs pères leur donnent."
+    ]
+   },
+   {
+    "role": "Argante",
+    "phrases": [
+     "Cela arrive parfois.",
+     "Mais que voulez-vous dire par là ?"
+    ]
+   },
+   {
+    "role": "Géronte",
+    "phrases": [
+     "Ce que je veux dire par là ?"
+    ]
+   },
+   {
+    "role": "Argante",
+    "phrases": [
+     "Oui."
+    ]
+   },
+   {
+    "role": "Géronte",
+    "phrases": [
+     "Que si vous aviez, en brave père, bien morigéné votre fils, il ne vous aurait pas joué le tour qu'il vous a fait."
+    ]
+   },
+   {
+    "role": "Argante",
+    "phrases": [
+     "Fort bien.",
+     "De sorte donc que vous avez bien mieux morig[é]né le vôtre ?"
+    ]
+   },
+   {
+    "role": "Géronte",
+    "phrases": [
+     "Sans doute, et je serais bien fâché qu'il m'eût rien fait approchant de cela."
+    ]
+   },
+   {
+    "role": "Argante",
+    "phrases": [
+     "Et si ce fils que vous avez en brave père si bien morigéné, avait fait pis encore que le mien ; eh ?"
+    ]
+   },
+   {
+    "role": "Géronte",
+    "phrases": [
+     "Comment ?"
+    ]
+   },
+   {
+    "role": "Argante",
+    "phrases": [
+     "Comment."
+    ]
+   },
+   {
+    "role": "Géronte",
+    "phrases": [
+     "Qu'est-ce que cela veut dire ?"
+    ]
+   },
+   {
+    "role": "Argante",
+    "phrases": [
+     "Cela veut dire, Seigneur Géronte, qu'il ne faut pas être si prompt à condamner la conduite des autres ; et que ceux qui veulent gloser, doivent bien regarder chez eux s'il n'y a rien qui cloche."
+    ]
+   },
+   {
+    "role": "Géronte",
+    "phrases": [
+     "Je n'entends point cette énigme."
+    ]
+   },
+   {
+    "role": "Argante",
+    "phrases": [
+     "On vous l'expliquera."
+    ]
+   }
+  ]
+ }
+]

@@ -293,7 +293,14 @@
     "les trois points forment un triangle"
    ],
    "r": 0,
-   "e": "C'est la définition du chapitre : O est le milieu de [AA']. Donc A, O et A' sont alignés et OA = OA'."
+   "e": "C'est la définition du chapitre : O est le milieu de [AA']. Donc A, O et A' sont alignés et OA = OA'.",
+   "rattrapage": {
+    "t": "qcm",
+    "q": "B et B’ sont symétriques par rapport à O. Où se trouve O ?",
+    "o": ["Au milieu de [BB’]", "À une extrémité de [BB’]"],
+    "r": 0,
+    "e": "Le centre O partage [BB’] en deux segments de même longueur."
+   }
   },
   {
    "t": "vf",
