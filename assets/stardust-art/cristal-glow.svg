@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160">
+  <defs>
+    <radialGradient id="halo"><stop stop-color="#ffe9a7" stop-opacity=".5"/><stop offset="1" stop-color="#cfadff" stop-opacity="0"/></radialGradient>
+    <linearGradient id="glass" x2="1" y2="1"><stop stop-color="#fff5e0"/><stop offset=".47" stop-color="#e4d2ff"/><stop offset="1" stop-color="#8f6bb0"/></linearGradient>
+    <linearGradient id="gold" x2="1" y2="1"><stop stop-color="#fff4cc"/><stop offset=".5" stop-color="#e7b93f"/><stop offset="1" stop-color="#a35d2c"/></linearGradient>
+  </defs>
+  <circle cx="80" cy="79" r="77" fill="url(#halo)"/>
+  <ellipse cx="80" cy="130" rx="40" ry="10" fill="#221934" opacity=".6"/>
+  <g stroke="#ffe9a7" stroke-width="1" stroke-linejoin="round">
+    <path d="M78 14 112 39 124 86 83 133 38 94 43 50Z" fill="url(#glass)"/>
+    <path d="M78 14 66 59 43 50Z" fill="#fff3e0"/>
+    <path d="M78 14 112 39 97 55 66 59Z" fill="#eadbff"/>
+    <path d="M66 59 83 133 38 94 43 50Z" fill="#ad8cce"/>
+    <path d="M66 59 97 55 83 133Z" fill="url(#glass)"/>
+    <path d="M97 55 112 39 124 86 83 133Z" fill="url(#gold)"/>
+    <path d="m38 94 10-18 17 10 18 47Z" fill="#72558e"/>
+  </g>
+  <path d="M126 27v18m-9-9h18M29 70v12m-6-6h12" stroke="#ffe9a7" opacity=".8" stroke-linecap="round"/>
+</svg>
