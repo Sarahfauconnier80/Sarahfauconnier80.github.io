@@ -78,6 +78,22 @@
   [
    "Population vieillissante",
    "Une population où les personnes âgées sont de plus en plus nombreuses."
+  ],
+  [
+   "Équité",
+   "Donner à chacun une part juste."
+  ],
+  [
+   "Besoins essentiels",
+   "Ce qu’il faut pour vivre : eau, nourriture, énergie, soins."
+  ],
+  [
+   "Pyramide des âges",
+   "Un graphique qui montre l’âge d’une population."
+  ],
+  [
+   "Population jeune",
+   "Une population où les enfants sont très nombreux."
   ]
  ],
  "reperesTitre": "Les chiffres et les repères",
@@ -405,6 +421,70 @@
    null,
    null,
    "regle"
+  ],
+  [
+   "Les lieux à savoir situer",
+   [
+    [
+     "La Chine",
+     "Asie de l’Est · capitale Pékin"
+    ],
+    [
+     "L’Inde",
+     "Asie du Sud"
+    ],
+    [
+     "Les États-Unis",
+     "Amérique du Nord"
+    ],
+    [
+     "L’Europe",
+     "notre continent"
+    ],
+    [
+     "Le Nigeria",
+     "Afrique de l’Ouest"
+    ]
+   ],
+   "Le programme demande de situer la puissance émergente, un pays d’Afrique, l’Europe et les États-Unis.",
+   null,
+   "regle"
+  ],
+  [
+   "Les besoins qui augmentent",
+   [
+    [
+     "Se nourrir",
+     "la nourriture et l’eau"
+    ],
+    [
+     "Se chauffer, se déplacer",
+     "l’énergie"
+    ],
+    [
+     "Construire",
+     "les minerais"
+    ],
+    [
+     "Se loger",
+     "des logements"
+    ],
+    [
+     "Apprendre",
+     "des écoles"
+    ],
+    [
+     "Se soigner",
+     "des hôpitaux"
+    ],
+    [
+     "Travailler",
+     "des emplois"
+    ]
+   ],
+   "Plus nous sommes nombreux, plus ces besoins augmentent.",
+   null,
+   "regle"
   ]
  ],
  "cours": [
@@ -501,6 +581,34 @@
     "Aucun pays d’Europe, sauf la Russie, à cheval sur deux continents.",
     "Sur la carte, je place le pays, puis j’écris son nom et son continent."
    ]
+  },
+  {
+   "titre": "Et l’Afrique ? Le cas du Nigeria",
+   "items": [
+    "Le programme demande aussi un pays d’<b>Afrique</b>.",
+    "Le <b>Nigeria</b> est le pays africain le plus peuplé.",
+    "Il compte environ <b>242 millions</b> d’habitants.",
+    "Sa croissance est <b>forte</b> : la fécondité y reste élevée.",
+    "Sa population est <b>jeune</b>.",
+    "Il faut donc beaucoup d’écoles, de logements et d’emplois.",
+    "C’est le problème inverse de celui de l’Europe.",
+    "En Europe, il faut financer les personnes âgées.",
+    "Au Nigeria, il faut accueillir les jeunes."
+   ]
+  },
+  {
+   "titre": "Ce qu’une population nombreuse demande",
+   "items": [
+    "Une population qui grandit a besoin de plus de <b>ressources</b>.",
+    "De la <b>nourriture</b> et de l’<b>eau</b> d’abord.",
+    "De l’<b>énergie</b> pour se chauffer et se déplacer.",
+    "Des <b>minerais</b> pour construire.",
+    "Des logements, des écoles, des hôpitaux, des emplois.",
+    "Ces ressources ne sont pas illimitées.",
+    "Il faut donc un développement <b>durable</b> et <b>équitable</b>.",
+    "Durable : sans épuiser la planète pour demain.",
+    "Équitable : que chacun ait sa part."
+   ]
   }
  ],
  "memos": [
@@ -543,6 +651,14 @@
   [
    "Jeune ou âgée, deux soucis",
    "Population jeune : la nourrir.<br>Population âgée : la financer."
+  ],
+  [
+   "Deux études, deux problèmes",
+   "Nigeria : trop de jeunes à équiper.<br>Europe : trop d’âgés à financer."
+  ],
+  [
+   "Durable et équitable",
+   "Durable : pour demain.<br>Équitable : pour chacun."
   ]
  ],
  "pieges": [
@@ -558,7 +674,9 @@
   "Dire que la population baisse déjà aux États-Unis. Elle augmente encore, lentement.",
   "Croire que l’Europe a un pays dans le top 10. Seule la Russie y figure.",
   "Oublier pourquoi les USA accueillent des immigrés. Pour compenser le manque de main-d’œuvre.",
-  "Confondre vieillissement et baisse de population. Une population peut vieillir et augmenter encore."
+  "Confondre vieillissement et baisse de population. Une population peut vieillir et augmenter encore.",
+  "Oublier le pays d’Afrique. Le programme en demande un : le Nigeria ici.",
+  "Citer seulement l’eau et la nourriture. L’énergie et les minerais comptent aussi."
  ],
  "qcm": [
   {
@@ -836,6 +954,174 @@
    ],
    "r": 0,
    "e": "C'est l'enjeu posé par la croissance démographique mondiale."
+  },
+  {
+   "t": "qcm",
+   "q": "Aux États-Unis et en Europe, que fait la population ?",
+   "o": [
+    "Elle augmente lentement",
+    "Elle augmente très vite",
+    "Elle diminue déjà partout",
+    "Elle ne change plus"
+   ],
+   "r": 0,
+   "e": "Elle augmente encore lentement, puis devrait stagner, voire diminuer."
+  },
+  {
+   "t": "qcm",
+   "q": "Quel est le seuil de renouvellement des générations ?",
+   "o": [
+    "2,1 enfants par femme",
+    "1 enfant par femme",
+    "3 enfants par femme",
+    "5 enfants par femme"
+   ],
+   "r": 0,
+   "e": "En dessous de 2,1, la population finit par diminuer."
+  },
+  {
+   "t": "qcm",
+   "q": "Comment les États-Unis compensent-ils le manque de main-d’œuvre ?",
+   "o": [
+    "Par l’immigration",
+    "En allongeant les études",
+    "En fermant les frontières",
+    "En baissant les retraites"
+   ],
+   "r": 0,
+   "e": "Les USA font appel à l’immigration pour compenser."
+  },
+  {
+   "t": "qcm",
+   "q": "Quel est le pays le plus peuplé du monde ?",
+   "o": [
+    "L’Inde",
+    "La Chine",
+    "Les États-Unis",
+    "Le Nigeria"
+   ],
+   "r": 0,
+   "e": "L’Inde est passée devant la Chine en 2023."
+  },
+  {
+   "t": "qcm",
+   "q": "Combien des dix pays les plus peuplés sont en Asie ?",
+   "o": [
+    "Six",
+    "Deux",
+    "Neuf",
+    "Aucun"
+   ],
+   "r": 0,
+   "e": "Six sur dix. L’Asie concentre l’essentiel de la population mondiale."
+  },
+  {
+   "t": "qcm",
+   "q": "Quel est le pays le plus peuplé d’Afrique ?",
+   "o": [
+    "Le Nigeria",
+    "L’Éthiopie",
+    "L’Égypte",
+    "L’Afrique du Sud"
+   ],
+   "r": 0,
+   "e": "Le Nigeria, avec environ 242 millions d’habitants."
+  },
+  {
+   "t": "vf",
+   "q": "Un pays d’Europe figure dans les dix pays les plus peuplés.",
+   "r": 1,
+   "e": "Faux. Seule la Russie y figure, et elle est à cheval sur l’Europe et l’Asie."
+  },
+  {
+   "t": "vf",
+   "q": "Une population vieillissante peut encore augmenter.",
+   "r": 0,
+   "e": "Vrai. Vieillir et diminuer sont deux choses différentes."
+  },
+  {
+   "t": "assoc",
+   "q": "Associe chaque région à son problème.",
+   "g": [
+    [
+     "Le Nigeria",
+     "Équiper une population jeune"
+    ],
+    [
+     "L’Europe",
+     "Financer une population âgée"
+    ],
+    [
+     "La Chine",
+     "Une population qui commence à diminuer"
+    ]
+   ],
+   "e": "Trois situations, trois défis différents."
+  },
+  {
+   "t": "trou",
+   "q": "Complète la conclusion du cours :",
+   "parts": [
+    "En Europe, la fécondité est ",
+    0,
+    " au seuil de renouvellement, donc la population ",
+    1,
+    "."
+   ],
+   "sel": [
+    {
+     "o": [
+      "inférieure",
+      "supérieure",
+      "égale"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "vieillit",
+      "rajeunit",
+      "double"
+     ],
+     "r": 0
+    }
+   ],
+   "e": "Moins de 2,1 enfants par femme : la population vieillit."
+  },
+  {
+   "t": "assoc",
+   "q": "Associe chaque pays à son continent.",
+   "g": [
+    [
+     "La Chine",
+     "Asie de l’Est"
+    ],
+    [
+     "Le Nigeria",
+     "Afrique de l’Ouest"
+    ],
+    [
+     "Les États-Unis",
+     "Amérique du Nord"
+    ],
+    [
+     "Le Brésil",
+     "Amérique du Sud"
+    ]
+   ],
+   "e": "Ce sont les repères à savoir situer sur une carte."
+  },
+  {
+   "t": "qcm",
+   "q": "Sur une pyramide des âges, que montre une base large ?",
+   "o": [
+    "Beaucoup d’enfants",
+    "Beaucoup de personnes âgées",
+    "Peu d’habitants",
+    "Une forte mortalité"
+   ],
+   "r": 0,
+   "e": "La base, ce sont les plus jeunes. Large en bas : population jeune."
   }
  ],
  "extras": [
@@ -857,6 +1143,21 @@
     "Donne deux conséquences concrètes pour le pays.",
     "Termine par ce que l'État chinois essaie de faire depuis 2016.",
     "<b>Avant de rendre :</b> quatre paragraphes, trois dates, trois mots du lexique."
+   ]
+  },
+  {
+   "ico": "📊",
+   "titre": "Lire une pyramide des âges",
+   "sous": "la méthode, si le prof en donne une",
+   "ton": "orange",
+   "items": [
+    "<b>1.</b> En bas, les jeunes. En haut, les personnes âgées.",
+    "<b>2.</b> À gauche les hommes, à droite les femmes.",
+    "<b>3.</b> Une base <b>large</b> : beaucoup d’enfants, population jeune.",
+    "<b>4.</b> Une base <b>étroite</b> : peu de naissances, population vieillissante.",
+    "<b>5.</b> Un sommet large : on vit vieux.",
+    "<b>6.</b> Le Nigeria donne une pyramide large en bas.",
+    "<b>7.</b> L’Europe donne une pyramide étroite en bas et large en haut."
    ]
   }
  ],
