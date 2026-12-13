@@ -151,14 +151,16 @@ function cartesSemaine(meta,d){
       corps:tableSemaine(r[1])+(r[2]?'<p class="muted">'+r[2]+'</p>':'')});
     else (lignes[nat]=lignes[nat]||[]).push([r[0],r[1]||'']);
   });
-  blocs.slice(0,3).forEach(function(b){
+  /* six encadres au plus : trois laissaient de cote la moitie d'un gros
+     chapitre, et c'est justement ce qui tombe a l'evaluation. */
+  blocs.slice(0,6).forEach(function(b){
     cartes.push({titre:b.titre,role:ROLE_REPERE[b.nat]||'À retenir',ton:TON_REPERE[b.nat]||'essential',ico:ICO_REPERE[b.nat]||'📌',corps:b.corps});
   });
   var TITRE_LIGNES={date:'Les dates et les chiffres',verbe:'Les verbes',
                     reciter:'À réciter par cœur',regle:'Les repères clés'};
   ['date','verbe','reciter','regle'].forEach(function(nat){
     var ls=lignes[nat];
-    if(!ls||!ls.length||cartes.length>=5)return;
+    if(!ls||!ls.length||cartes.length>=7)return;
     cartes.push({titre:TITRE_LIGNES[nat],role:ROLE_REPERE[nat]||'À retenir',ton:TON_REPERE[nat]||'essential',ico:ICO_REPERE[nat]||'📌',
       corps:tableSemaine(ls.slice(0,8))+(ls.length>8?'<p class="muted">Les autres sont dans le cours détaillé.</p>':'')});
   });
