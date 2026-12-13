@@ -1,56 +1,43 @@
 {
- "titre": "La comida mexicana",
- "sous": "Espagnol · Séance du 7 décembre · page 44",
- "essentiel": "Parler de la nourriture mexicaine, nommer des ingrédients et dire ce qu’il y a dans un plat.",
+ "titre": "El mole negro y los partitivos",
+ "sous": "Espagnol · 5e · tâche : expliquer un plat mexicain",
+ "essentiel": "Expliquer ce qu’est <mark>el mole negro</mark> et d’où il vient. En espagnol, <mark>du, de la, des ne se traduisent pas</mark>.",
  "cours": [
   {
-   "titre": "La nourriture mexicaine",
+   "titre": "El mole negro : qué es y de dónde viene",
    "items": [
-    "<i>La comida mexicana es picante, dulce y deliciosa.</i> La nourriture mexicaine est épicée, sucrée et délicieuse.",
-    "Ingrédients cités : <i>el maíz, el aguacate, el chile y el tomate</i>."
+    "<i>El mole negro viene de México.</i> Le mole negro vient du Mexique.",
+    "Plus précisément de l’État d’<b>Oaxaca</b>.",
+    "<i>El mole negro es un platillo picante.</i> C’est un plat épicé.",
+    "<i>Los mexicanos mezclan chiles, cebolla, dientes de ajo y plátano.</i>",
+    "Les Mexicains mélangent des piments, de l’oignon, de l’ail et de la banane.",
+    "<i>Casero</i> veut dire « fait maison »."
    ]
   },
   {
-   "titre": "Dire ce qu’il y a",
+   "titre": "Le fait de langue : les partitifs",
    "items": [
-    "Pour décrire les ingrédients, on peut employer <b>hay</b> (« il y a »). Le français « du », « de la » ou « des » se traduit souvent sans article en espagnol : <i>Hay maíz y tomate.</i> Il y a du maïs et de la tomate.",
-    "Exemple culturel proposé : <i>En el guacamole hay aguacate.</i> Il y a de l’avocat dans le guacamole. Le plat précis de l’affiche de classe reste à confirmer."
+    "En français, on dit <b>du</b> pain, <b>de la</b> tomate, <b>de l’</b>ail, <b>des</b> piments.",
+    "Ces petits mots s’appellent les <b>partitifs</b>.",
+    "En espagnol, on ne les traduit pas.",
+    "<i>Hay pan.</i> Il y a du pain.",
+    "<i>Hay tomate.</i> Il y a de la tomate.",
+    "<i>Hay chiles.</i> Il y a des piments.",
+    "On met le nom tout seul, sans rien devant.",
+    "Attention : après une quantité, « de » revient.",
+    "<i>Medio kilo <b>de</b> chiles.</i> Un demi-kilo de piments."
+   ]
+  },
+  {
+   "titre": "La recette, ligne par ligne",
+   "items": [
+    "<i>Medio kilo de chiles ancho, mulato y pasilla.</i>",
+    "Trois sortes de piments, un demi-kilo de chaque.",
+    "<i>Media cebolla.</i> Un demi-oignon.",
+    "<i>Dos dientes de ajo.</i> Deux gousses d’ail.",
+    "<i>Un plátano macho en rodajas.</i> Une banane plantain en rondelles."
    ]
   }
- ],
- "lexique": [
-  [
-   "el maíz",
-   "le maïs"
-  ],
-  [
-   "el aguacate",
-   "l’avocat"
-  ],
-  [
-   "el chile",
-   "le piment"
-  ],
-  [
-   "el tomate",
-   "la tomate"
-  ],
-  [
-   "picante",
-   "épicé"
-  ],
-  [
-   "dulce",
-   "sucré"
-  ],
-  [
-   "deliciosa",
-   "délicieuse"
-  ],
-  [
-   "hay",
-   "il y a"
-  ]
  ],
  "qcm": [
   {
@@ -310,6 +297,326 @@
    ],
    "r": 0,
    "e": "Comida est féminin, donc la comida mexicana."
+  },
+  {
+   "t": "qcm",
+   "q": "Comment dit-on « Il y a du pain » ?",
+   "o": [
+    "Hay pan.",
+    "Hay del pan.",
+    "Hay de pan."
+   ],
+   "r": 0,
+   "e": "Les partitifs ne se traduisent pas. On met le nom tout seul."
+  },
+  {
+   "t": "qcm",
+   "q": "D’où vient le mole negro ?",
+   "o": [
+    "Du Mexique, de l’État d’Oaxaca",
+    "D’Espagne",
+    "Du Pérou"
+   ],
+   "r": 0,
+   "e": "<i>El mole negro viene de México (Oaxaca).</i>"
+  },
+  {
+   "t": "vf",
+   "q": "Après une quantité, on supprime aussi le « de ».",
+   "r": 1,
+   "e": "Faux. <i>Medio kilo <b>de</b> chiles.</i> Après une quantité, <i>de</i> reste."
+  },
+  {
+   "t": "trou",
+   "q": "Complète les deux phrases :",
+   "parts": [
+    "Hay ",
+    0,
+    " en el mole. Y medio kilo ",
+    1,
+    " chiles."
+   ],
+   "sel": [
+    {
+     "o": [
+      "cebolla",
+      "de cebolla",
+      "de la cebolla"
+     ],
+     "r": 0
+    },
+    {
+     "o": [
+      "de",
+      "en",
+      "del"
+     ],
+     "r": 0
+    }
+   ],
+   "e": "Sans quantité : rien devant le nom. Avec une quantité : <i>de</i>."
+  },
+  {
+   "t": "assoc",
+   "q": "Associe chaque ingrédient à sa traduction.",
+   "g": [
+    [
+     "el ajo",
+     "l’ail"
+    ],
+    [
+     "el plátano",
+     "la banane"
+    ],
+    [
+     "la cebolla",
+     "l’oignon"
+    ],
+    [
+     "el chile",
+     "le piment"
+    ]
+   ],
+   "e": "Les quatre ingrédients annotés au tableau."
+  },
+  {
+   "t": "qcm",
+   "q": "Que veut dire <i>un platillo</i> ?",
+   "o": [
+    "un plat",
+    "une assiette creuse",
+    "une recette"
+   ],
+   "r": 0,
+   "e": "<i>Un platillo</i>, c’est un plat."
   }
+ ],
+ "vocab": [
+  [
+   "Los ingredientes",
+   "Les ingrédients",
+   [
+    [
+     "el maíz",
+     "le maïs"
+    ],
+    [
+     "el aguacate",
+     "l’avocat"
+    ],
+    [
+     "el chile",
+     "le piment"
+    ],
+    [
+     "el tomate",
+     "la tomate"
+    ],
+    [
+     "la cebolla",
+     "l’oignon"
+    ],
+    [
+     "el ajo",
+     "l’ail"
+    ],
+    [
+     "un diente de ajo",
+     "une gousse d’ail"
+    ],
+    [
+     "el plátano",
+     "la banane"
+    ],
+    [
+     "el plátano macho",
+     "la banane plantain"
+    ],
+    [
+     "en rodajas",
+     "en rondelles"
+    ],
+    [
+     "medio kilo",
+     "un demi-kilo"
+    ]
+   ]
+  ],
+  [
+   "El mole negro",
+   "Le mole negro",
+   [
+    [
+     "un platillo",
+     "un plat"
+    ],
+    [
+     "casero",
+     "fait maison"
+    ],
+    [
+     "picante",
+     "épicé"
+    ],
+    [
+     "dulce",
+     "sucré"
+    ],
+    [
+     "delicioso, deliciosa",
+     "délicieux, délicieuse"
+    ],
+    [
+     "mezclar",
+     "mélanger"
+    ],
+    [
+     "viene de",
+     "il vient de"
+    ],
+    [
+     "Oaxaca",
+     "un État du Mexique"
+    ]
+   ]
+  ],
+  [
+   "Para explicar",
+   "Pour expliquer",
+   [
+    [
+     "hay",
+     "il y a"
+    ],
+    [
+     "¿Qué es?",
+     "Qu’est-ce que c’est ?"
+    ],
+    [
+     "¿De dónde viene?",
+     "D’où vient-il ?"
+    ]
+   ]
+  ]
+ ],
+ "reperes": [
+  [
+   "Les partitifs ne se traduisent pas",
+   [
+    [
+     "du pain",
+     "pan"
+    ],
+    [
+     "de la tomate",
+     "tomate"
+    ],
+    [
+     "de l’ail",
+     "ajo"
+    ],
+    [
+     "des piments",
+     "chiles"
+    ]
+   ],
+   "En français on met un petit mot devant. En espagnol, rien du tout.",
+   null,
+   "regle"
+  ],
+  [
+   "Mais après une quantité, « de » reste",
+   [
+    [
+     "medio kilo <b>de</b> chiles",
+     "un demi-kilo de piments"
+    ],
+    [
+     "dos dientes <b>de</b> ajo",
+     "deux gousses d’ail"
+    ]
+   ],
+   "Une quantité précise garde son « de ».",
+   null,
+   "regle"
+  ],
+  [
+   "Les trois phrases du cours",
+   [
+    [
+     "¿De dónde viene?",
+     "El mole negro viene de México (Oaxaca)."
+    ],
+    [
+     "¿Qué es?",
+     "El mole negro es un platillo picante."
+    ],
+    [
+     "¿Cómo se hace?",
+     "Los mexicanos mezclan chiles, cebolla, ajo y plátano."
+    ]
+   ],
+   null,
+   null,
+   "reciter"
+  ],
+  [
+   "La recette du tableau",
+   [
+    [
+     "medio kilo",
+     "de chiles ancho"
+    ],
+    [
+     "medio kilo",
+     "de chiles mulato"
+    ],
+    [
+     "medio kilo",
+     "de chiles pasilla"
+    ],
+    [
+     "media",
+     "cebolla"
+    ],
+    [
+     "dos dientes",
+     "de ajo"
+    ],
+    [
+     "un plátano macho",
+     "en rodajas"
+    ]
+   ],
+   null,
+   null,
+   "regle"
+  ]
+ ],
+ "memos": [
+  [
+   "Du, de la, des : rien en espagnol",
+   "<i>Hay pan. Hay tomate.</i><br>On enlève le petit mot."
+  ],
+  [
+   "Après une quantité, « de » revient",
+   "<i>Medio kilo <b>de</b> chiles.</i><br>Deux <b>de</b> suivis d’un nom."
+  ],
+  [
+   "Mole = México, Oaxaca",
+   "Trois mots à ne pas séparer."
+  ],
+  [
+   "Ajo et plátano",
+   "<i>El ajo</i> : l’ail.<br><i>El plátano</i> : la banane."
+  ]
+ ],
+ "pieges": [
+  "Traduire « du » par <i>del</i>. En espagnol, on ne met rien.",
+  "Croire qu’on ne met jamais <i>de</i>. Après une quantité, <i>de</i> reste.",
+  "Dire <i>el plátano</i> pour la banane plantain. C’est <i>el plátano macho</i>.",
+  "Écrire <i>mexico</i> sans accent. On écrit <i>México</i>.",
+  "Confondre <i>picante</i> et <i>dulce</i>. L’un est épicé, l’autre sucré.",
+  "Oublier d’où vient le plat. De México, et précisément d’Oaxaca."
  ]
 }
