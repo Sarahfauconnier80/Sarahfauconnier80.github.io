@@ -1,6 +1,6 @@
 {
  "titre": "La croissance démographique et ses effets",
- "sous": "Thème 1 · étude de cas : la Chine",
+ "sous": "Thème 1 · études de cas : la Chine, les États-Unis et l’Europe",
  "essentiel": "La population mondiale augmente, mais pas au même rythme partout.",
  "lexique": [
   [
@@ -58,6 +58,26 @@
   [
    "Ressources",
    "Ce que la Terre fournit : eau, nourriture, énergie."
+  ],
+  [
+   "Renouvellement des générations",
+   "Assez de naissances pour remplacer les adultes."
+  ],
+  [
+   "Main-d’œuvre",
+   "Les personnes qui travaillent dans un pays."
+  ],
+  [
+   "Immigration",
+   "L’arrivée de personnes venues d’un autre pays."
+  ],
+  [
+   "Stagner",
+   "Ne plus augmenter ni diminuer."
+  ],
+  [
+   "Population vieillissante",
+   "Une population où les personnes âgées sont de plus en plus nombreuses."
   ]
  ],
  "reperesTitre": "Les chiffres et les repères",
@@ -111,6 +131,162 @@
    "regle"
   ],
   [
+   "Le bilan des trois rythmes",
+   [
+    [
+     "Afrique",
+     "croissance forte, population jeune"
+    ],
+    [
+     "Asie",
+     "croissance qui ralentit"
+    ],
+    [
+     "Europe et USA",
+     "croissance très faible, population vieillissante"
+    ]
+   ],
+   "Le tableau bilan fait en classe.",
+   null,
+   "regle"
+  ],
+  [
+   "Le seuil de renouvellement",
+   [
+    [
+     "Le seuil",
+     "2,1 enfants par femme"
+    ],
+    [
+     "Au-dessus",
+     "la population se renouvelle"
+    ],
+    [
+     "En dessous",
+     "elle finit par diminuer"
+    ]
+   ],
+   "Le cours dit « moins de 2 enfants ». Les démographes retiennent 2,1.",
+   null,
+   "date"
+  ],
+  [
+   "La Chine en bref",
+   [
+    [
+     "Habitants",
+     "environ 1,4 milliard"
+    ],
+    [
+     "Politique de l'enfant unique",
+     "1979 à 2015"
+    ],
+    [
+     "Deux enfants autorisés",
+     "2016"
+    ],
+    [
+     "Trois enfants autorisés",
+     "2021"
+    ],
+    [
+     "Depuis 2022",
+     "la population diminue"
+    ]
+   ],
+   "La Chine a longtemps limité les naissances. Elle cherche aujourd'hui à les relancer.",
+   null,
+   "date"
+  ],
+  [
+   "La seconde étude de cas : USA et Europe",
+   [
+    [
+     "La population",
+     "augmente lentement"
+    ],
+    [
+     "Demain",
+     "elle stagne, voire diminue"
+    ],
+    [
+     "La fécondité",
+     "moins de 2 enfants par femme"
+    ],
+    [
+     "Conséquence",
+     "pas de renouvellement"
+    ],
+    [
+     "La population",
+     "vieillit"
+    ],
+    [
+     "L’État doit",
+     "financer retraites et soins"
+    ],
+    [
+     "Il manque",
+     "de la main-d’œuvre"
+    ],
+    [
+     "La réponse des USA",
+     "l’immigration"
+    ]
+   ],
+   "La correction du prof, le 11 décembre.",
+   null,
+   "regle"
+  ],
+  [
+   "Les dix pays les plus peuplés en 2026",
+   [
+    [
+     "1. Inde",
+     "1,48 milliard · Asie"
+    ],
+    [
+     "2. Chine",
+     "1,41 milliard · Asie"
+    ],
+    [
+     "3. États-Unis",
+     "349 millions · Amérique du Nord"
+    ],
+    [
+     "4. Indonésie",
+     "288 millions · Asie"
+    ],
+    [
+     "5. Pakistan",
+     "259 millions · Asie"
+    ],
+    [
+     "6. Nigeria",
+     "242 millions · Afrique"
+    ],
+    [
+     "7. Brésil",
+     "214 millions · Amérique du Sud"
+    ],
+    [
+     "8. Bangladesh",
+     "178 millions · Asie"
+    ],
+    [
+     "9. Russie",
+     "143 millions · Europe et Asie"
+    ],
+    [
+     "10. Éthiopie",
+     "139 millions · Afrique"
+    ]
+   ],
+   "Six sur dix sont en Asie. Source : ONU, projections 2026.",
+   null,
+   "date"
+  ],
+  [
    "La Chine dans le monde",
    [
     [
@@ -145,34 +321,6 @@
    "L'Inde est passée devant la Chine en 2023. C'est récent.",
    null,
    "regle"
-  ],
-  [
-   "La Chine en bref",
-   [
-    [
-     "Habitants",
-     "environ 1,4 milliard"
-    ],
-    [
-     "Politique de l'enfant unique",
-     "1979 à 2015"
-    ],
-    [
-     "Deux enfants autorisés",
-     "2016"
-    ],
-    [
-     "Trois enfants autorisés",
-     "2021"
-    ],
-    [
-     "Depuis 2022",
-     "la population diminue"
-    ]
-   ],
-   "La Chine a longtemps limité les naissances. Elle cherche aujourd'hui à les relancer.",
-   null,
-   "date"
   ],
   [
    "Les chiffres du document",
@@ -228,26 +376,6 @@
     [
      "Résultat",
      "la population vieillit"
-    ]
-   ],
-   null,
-   null,
-   "regle"
-  ],
-  [
-   "Trois rythmes, trois continents",
-   [
-    [
-     "Afrique",
-     "croissance forte"
-    ],
-    [
-     "Asie",
-     "croissance qui ralentit"
-    ],
-    [
-     "Europe",
-     "croissance très faible"
     ]
    ],
    null,
@@ -332,6 +460,47 @@
     "En Chine, les villes se développent plus vite que les campagnes.",
     "La pollution est l'autre grand défi du pays."
    ]
+  },
+  {
+   "titre": "Seconde étude de cas : les États-Unis et l’Europe",
+   "items": [
+    "Aux <b>États-Unis</b> et en <b>Europe</b>, la population augmente lentement.",
+    "Elle devrait bientôt stagner, voire diminuer.",
+    "Le taux de <b>fécondité</b> diminue.",
+    "Il est inférieur à 2 enfants par femme.",
+    "Cela ne permet pas le <b>renouvellement</b> des générations.",
+    "La population est donc <b>vieillissante</b>.",
+    "L’État doit financer les retraites et les soins de santé.",
+    "Il doit aussi trouver de la <b>main-d’œuvre</b>.",
+    "Les USA font appel à l’<b>immigration</b> pour compenser."
+   ]
+  },
+  {
+   "titre": "Le bilan : trois mondes démographiques",
+   "items": [
+    "Les deux études de cas se complètent.",
+    "La Chine montre une croissance qui s’arrête.",
+    "Les USA et l’Europe montrent une croissance presque nulle.",
+    "En <b>Afrique</b>, la croissance reste forte et la population est jeune.",
+    "En <b>Asie</b>, la croissance ralentit.",
+    "En <b>Europe</b> et aux <b>USA</b>, elle est très faible.",
+    "Partout, la fécondité baisse quand le pays se développe.",
+    "Deux problèmes opposés : nourrir une population jeune, ou financer une population âgée."
+   ]
+  },
+  {
+   "titre": "Je localise les pays les plus peuplés",
+   "items": [
+    "Dix pays rassemblent plus de la moitié de l’humanité.",
+    "<b>Six</b> d’entre eux sont en <b>Asie</b>.",
+    "L’Inde et la Chine dépassent chacune le milliard d’habitants.",
+    "Un habitant de la Terre sur trois est indien ou chinois.",
+    "Deux sont en <b>Afrique</b> : le Nigeria et l’Éthiopie.",
+    "Un seul est en <b>Amérique du Nord</b> : les États-Unis.",
+    "Un seul est en <b>Amérique du Sud</b> : le Brésil.",
+    "Aucun pays d’Europe, sauf la Russie, à cheval sur deux continents.",
+    "Sur la carte, je place le pays, puis j’écris son nom et son continent."
+   ]
   }
  ],
  "memos": [
@@ -358,6 +527,22 @@
   [
    "Le classement a changé",
    "Longtemps 1re, la Chine est <b>2e</b> depuis 2023.<br>L'Inde est passée devant."
+  ],
+  [
+   "Trois mondes, trois rythmes",
+   "Afrique : ça grimpe.<br>Asie : ça ralentit.<br>Europe et USA : ça stagne."
+  ],
+  [
+   "2,1 et pas 2",
+   "Sous 2,1 enfants par femme, la population finit par baisser."
+  ],
+  [
+   "Six sur dix en Asie",
+   "Les dix pays les plus peuplés : six sont asiatiques."
+  ],
+  [
+   "Jeune ou âgée, deux soucis",
+   "Population jeune : la nourrir.<br>Population âgée : la financer."
   ]
  ],
  "pieges": [
@@ -369,7 +554,11 @@
   "Confondre <b>densité</b> et nombre d'habitants. La densité, c'est les habitants par km².",
   "Donner un chiffre sans sa date. 8 milliards, c'est aujourd'hui.",
   "Ne dis plus que la Chine est le pays le plus peuplé. C'est l'Inde.",
-  "Croire que la mortalité baisse encore. Elle remonte avec le vieillissement."
+  "Croire que la mortalité baisse encore. Elle remonte avec le vieillissement.",
+  "Dire que la population baisse déjà aux États-Unis. Elle augmente encore, lentement.",
+  "Croire que l’Europe a un pays dans le top 10. Seule la Russie y figure.",
+  "Oublier pourquoi les USA accueillent des immigrés. Pour compenser le manque de main-d’œuvre.",
+  "Confondre vieillissement et baisse de population. Une population peut vieillir et augmenter encore."
  ],
  "qcm": [
   {
