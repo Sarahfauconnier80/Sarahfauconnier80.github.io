@@ -66,9 +66,9 @@
    "id": "esp-comida-mexicana",
    "matiere": "ESP",
    "chapitre": "Séance",
-   "titre": "La comida mexicana",
-   "sous": "Espagnol · Séance du 7 décembre · page 44",
-   "ajout": "2026-12-08"
+   "titre": "El mole negro y los partitivos",
+   "sous": "Espagnol · Séance du 11 décembre · le mole negro",
+   "ajout": "2026-12-13"
   },
   {
    "id": "ang-be-ing-20261211",
@@ -131,10 +131,12 @@
    "matiere": "GEO",
    "chapitre": "C1",
    "titre": "La croissance démographique et ses effets",
-   "sous": "Étude de cas : la Chine · bilan corrigé en classe",
+   "sous": "Deux études de cas : la Chine, les USA et l’Europe",
    "ajout": "2026-11-30",
    "court": "Croissance démographique",
-   "eval": "2026-12-03"
+   "eval": "2026-12-17",
+   "type": "eval",
+   "consigne": "Prépare ton évaluation de géo, {quand}"
   },
   {
    "id": "esp-s3-mexico",
