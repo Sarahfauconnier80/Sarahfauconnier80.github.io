@@ -108,6 +108,292 @@ function schemaSemaine(id){
     +'<figcaption>Les points A, O et A′ sont alignés et AO = OA′. O est leur milieu.</figcaption></figure>';
   return '';
 }
+/* --- Les schemas, fabriques a partir des donnees de la fiche -------------
+   Une fiche sans image reste un mur de texte, et un mur de texte est perdu
+   pour un enfant dyslexique. On ne colle pas d'illustration : on dessine ce
+   que la donnee dit deja. Des annees en colonne de gauche deviennent un
+   graphique, des grandeurs comparables deviennent des barres, des annees
+   avec un evenement deviennent une frise, « a moins b » devient une formule.
+   Rien d'invente : quand la donnee ne s'y prete pas, il n'y a pas de schema,
+   et le tableau seul reste affiche. */
+function valeurSem(s){
+  var t=txt(String(s||'')).replace(/\s/g,' ').replace(/(\d),(\d)/,'$1.$2');
+  var m=t.match(/(\d+(?:\.\d+)?)/); if(!m)return null;
+  var n=parseFloat(m[1]);
+  if(/milliard/i.test(t))n*=1000;
+  return n;
+}
+function anneeSem(s){var m=txt(String(s||'')).match(/\b(1[5-9]\d\d|20\d\d)\b/);return m?+m[1]:null;}
+function anneeSeuleSem(s){return /^\s*\d{4}\s*$/.test(txt(String(s||'')));}
+
+/* un repere dont la colonne de gauche n'est que des annees : un graphique en
+   colonnes, l'enfant voit la courbe monter avant de lire les chiffres. */
+function colonnesSem(paires){
+  if(!paires.every(function(l){return anneeSeuleSem(l[0]);}))return '';
+  var pts=paires.map(function(l){return {an:txt(String(l[0])),v:valeurSem(l[1]),lib:txt(String(l[1]))};});
+  if(pts.length<3||pts.some(function(p){return p.v===null;}))return '';
+  var max=Math.max.apply(null,pts.map(function(p){return p.v;}));
+  if(!max)return '';
+  return '<div class="sem-fig sem-cols" role="img" aria-label="Graphique des valeurs par annee">'
+    +pts.map(function(p){
+      return '<span class="sem-col"><b>'+esc(p.lib)+'</b>'
+        +'<i style="height:'+Math.max(10,Math.round(p.v/max*100))+'%"></i>'
+        +'<em>'+esc(p.an)+'</em></span>';
+    }).join('')+'</div>';
+}
+/* des grandeurs du meme ordre : des barres. L'ecart maximum evite de
+   comparer un millesime avec un nombre d'habitants. */
+function barresSem(paires){
+  var pts=paires.map(function(l){return {lib:txt(String(l[0])),v:valeurSem(l[1]),val:txt(String(l[1]))};});
+  if(pts.length<3||pts.length>10||pts.some(function(p){return p.v===null;}))return '';
+  var vs=pts.map(function(p){return p.v;}),max=Math.max.apply(null,vs),min=Math.min.apply(null,vs);
+  if(!max||min<=0||max/min>40)return '';
+  return '<div class="sem-fig sem-barres" role="img" aria-label="Barres comparees">'
+    +pts.map(function(p){
+      return '<span class="sem-barre"><b>'+esc(p.lib)+'</b>'
+        +'<i style="width:'+Math.max(8,Math.round(p.v/max*100))+'%"></i>'
+        +'<em>'+esc(p.val)+'</em></span>';
+    }).join('')+'</div>';
+}
+/* un evenement date : une frise, dans l'ordre du temps. */
+function friseSem(paires){
+  var pts=[];
+  paires.forEach(function(l){
+    var a=anneeSem(l[1]); if(a)pts.push({an:a,lib:txt(String(l[0]))});
+  });
+  if(pts.length<3)return '';
+  pts.sort(function(a,b){return a.an-b.an;});
+  return '<div class="sem-fig sem-frise" role="img" aria-label="Frise chronologique">'
+    +pts.map(function(p){
+      return '<span class="sem-jalon"><b>'+p.an+'</b><em>'+esc(p.lib)+'</em></span>';
+    }).join('')+'</div>';
+}
+/* « naissances moins deces » : la formule se dessine, elle ne se raconte pas. */
+function formuleSem(paires){
+  var p0=paires[0]; if(!p0)return '';
+  var m=txt(String(p0[1]||'')).match(/^(.{2,28})\s+(moins|plus)\s+(.{2,28})$/i);
+  if(!m)return '';
+  return '<div class="sem-fig sem-formule" role="img" aria-label="Formule">'
+    +'<span class="sem-terme">'+esc(m[1])+'</span>'
+    +'<span class="sem-op">'+(/moins/i.test(m[2])?'−':'+')+'</span>'
+    +'<span class="sem-terme">'+esc(m[3])+'</span>'
+    +'<span class="sem-egal"><span class="sem-op">=</span>'
+    +'<span class="sem-res">'+esc(txt(String(p0[0])))+'</span></span></div>';
+}
+function schemaRepereSem(paires){
+  if(!Array.isArray(paires)||paires.length<2)return '';
+  return formuleSem(paires)||colonnesSem(paires)||friseSem(paires)||barresSem(paires)||'';
+}
+/* un graphique en colonnes ou en barres porte deja le libelle et la valeur :
+   repeter le tableau dessous, c'est lire deux fois la meme chose. La frise et
+   la formule, elles, ne montrent qu'une partie des lignes : le tableau reste. */
+function avecSchemaSem(paires){
+  var fig=schemaRepereSem(paires);
+  if(/sem-cols|sem-barres/.test(fig))return fig;
+  /* la formule dessinee vient de la premiere ligne : la relire juste en
+     dessous ne sert a rien. */
+  return fig+tableSemaine(/sem-formule/.test(fig)?paires.slice(1):paires);
+}
+/* une tendance se lit en un coup d'oeil quand elle porte une fleche. */
+function tendanceSem(s){
+  var t=txt(String(s||''));
+  if(/\b(augmente|forte|grimpe|monte|eleve|élevé|élevée)\b/i.test(t))return '<i class="sem-t up">↗</i>';
+  if(/\b(diminue|baisse|recule|chute)\b/i.test(t))return '<i class="sem-t down">↘</i>';
+  if(/\b(stagne|faible|ralentit|nulle|lentement)\b/i.test(t))return '<i class="sem-t flat">→</i>';
+  return '';
+}
+var CSS_SEM='.sem-pages{display:flex;align-items:flex-start;overflow-x:auto;scroll-snap-type:x mandatory;'
+ +'-webkit-overflow-scrolling:touch;scrollbar-width:none;margin:0 0 10px}'
+ +'.sem-pages::-webkit-scrollbar{display:none}'
+ +'section.sem-page{flex:0 0 100%;min-width:100%;box-sizing:border-box;scroll-snap-align:start;margin:0;padding:0 1px}'
+ +'.sem-carte>section.panel{margin:0 0 12px}'
+ +'.sem-mesure{position:absolute;left:-10000px;top:0;visibility:hidden}'
+ +'.sem-page h2.sem-h{margin:2px 0 6px;font-size:1.05em}'
+ +'.sem-nav{display:flex;align-items:center;gap:10px;justify-content:center;margin:2px 0 14px}'
+ +'.sem-nav button{min-width:44px;min-height:44px;border-radius:14px;border:0;background:#ede7f6;color:#4b2e83;font-size:1.3em;line-height:1}'
+ +'.sem-nav button[disabled]{opacity:.35}'
+ +'.sem-ou{display:flex;flex-direction:column;align-items:center;gap:6px;flex:1}'
+ +'.sem-ou em{font-style:normal;font-weight:700;color:#4b2e83;font-size:.95em;text-align:center}'
+ +'.sem-ou span{display:flex;gap:5px}'
+ +'.sem-ou i{width:16px;height:6px;border-radius:3px;background:#dcd2ef}'
+ +'.sem-ou i.on{background:#6b46a8;width:26px}'
+ +'.sem-fig{margin:0 0 10px}'
+ +'.sem-cols{display:flex;align-items:flex-end;gap:6px;height:120px}'
+ +'.sem-col{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:3px}'
+ +'.sem-col b{font-size:.72em;color:#4b2e83;white-space:nowrap}'
+ +'.sem-col i{display:block;width:100%;border-radius:7px 7px 0 0;background:linear-gradient(#8a6cc4,#6b46a8)}'
+ +'.sem-col em{font-style:normal;font-size:.72em;color:#5c5470;white-space:nowrap}'
+ +'.sem-barres{display:flex;flex-direction:column;gap:7px}'
+ +'.sem-barre{display:grid;grid-template-columns:1fr;gap:2px}'
+ +'.sem-barre b{font-size:.84em;color:#2e1a47}'
+ +'.sem-barre i{display:block;height:11px;border-radius:6px;background:linear-gradient(90deg,#6b46a8,#9a7ad1)}'
+ +'.sem-barre em{font-style:normal;font-size:.76em;color:#5c5470}'
+ +'.sem-frise{display:flex;gap:0;align-items:flex-start;border-top:3px solid #dcd2ef;padding-top:0}'
+ +'.sem-jalon{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;position:relative;padding-top:12px;text-align:center}'
+ +'.sem-jalon:before{content:"";position:absolute;top:-7px;width:11px;height:11px;border-radius:50%;background:#6b46a8}'
+ +'.sem-jalon b{font-size:.84em;color:#4b2e83}'
+ +'.sem-jalon em{font-style:normal;font-size:.72em;color:#5c5470;line-height:1.25}'
+ +'.sem-formule{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px;text-align:center}'
+ +'.sem-terme{background:#ede7f6;color:#2e1a47;border-radius:10px;padding:6px 10px;font-size:.88em}'
+ +'.sem-res{background:#6b46a8;color:#fff;border-radius:10px;padding:6px 10px;font-weight:700;font-size:.88em}'
+ +'.sem-op{font-weight:700;color:#6b46a8;font-size:1.1em}'
+ +'.sem-egal{display:inline-flex;align-items:center;gap:6px}'
+ +'.sem-t{font-style:normal;font-weight:700;margin-right:5px}'
+ +'.sem-t.up{color:#1f8a5b}.sem-t.down{color:#c0392b}.sem-t.flat{color:#b8860b}'
+ +'@media print{.sem-pages{display:block;overflow:visible}section.sem-page{min-width:0}.sem-nav{display:none}}';
+function cssSemaine(){
+  if(document.getElementById('semCss'))return;
+  var s=document.createElement('style');s.id='semCss';s.textContent=CSS_SEM;
+  document.head.appendChild(s);
+}
+
+/* --- Des pages pleines, qui defilent vers la droite ----------------------
+   Une idee par ecran laissait des pages a une phrase, avec les deux tiers de
+   l'ecran vides : il fallait un coup de doigt pour lire la regle suivante.
+   On remplit chaque page jusqu'a ce qu'elle soit pleine, sans jamais la faire
+   deborder, et on passe a la suivante d'un glissement lateral. */
+var PLEINE_SEM=14, MOITIE_SEM=9;
+function poidsCarteSem(c){
+  var h=c.corps||'', n=2.2;
+  n+=(h.match(/<tr/g)||[]).length*1.15;
+  n+=(h.match(/<li/g)||[]).length*1.6;
+  n+=(h.match(/<p[ >]/g)||[]).length*2.2;
+  if(/sem-cols/.test(h))n+=7;
+  else if(/sem-frise/.test(h))n+=4;
+  else if(/sem-formule/.test(h))n+=3;
+  else if(/sem-barres/.test(h))n+=(h.match(/class="sem-barre"/g)||[]).length*1.1;
+  return n;
+}
+function pagesSemaine(cartes){
+  var pages=[],cur=null,poids=0;
+  cartes.forEach(function(c){
+    var p=c.poids||6;
+    if(!cur||(poids+p>PLEINE_SEM&&poids>=MOITIE_SEM)){cur=[];pages.push(cur);poids=0;}
+    cur.push(c);poids+=p;
+  });
+  return pages.length?pages:[[]];
+}
+/* Le poids estime ci-dessus sert a trier, pas a decider : une page a 52 %
+   reste une page a moitie vide. On rend donc les encadres une premiere fois
+   hors de l'ecran, on mesure leur hauteur reelle, et on remplit chaque page
+   jusqu'au bas de l'ecran sans jamais la faire deborder. */
+function carteHtmlSem(c){
+  return '<div class="sem-carte"><h2 class="sem-h">'+esc(c.titre)+'</h2>'
+    +panneauLearningB(c.ton,c.ico+' '+esc(c.role||'À retenir'),c.corps)+'</div>';
+}
+function pagesMesureesSem(cartes,hauteurs,dispo){
+  var pages=[],cur=null,h=0;
+  cartes.forEach(function(c,i){
+    if(!cur||(h+hauteurs[i]>dispo&&h>0)){cur=[];pages.push(cur);h=0;}
+    cur.push(c);h+=hauteurs[i];
+  });
+  return pages.length?pages:[[]];
+}
+function finPageSem(meta,d){
+  return bLearning('Je me teste →','test')+bLearning('Je consolide','rappel','quiet')
+    +'<details><summary>Cours détaillé</summary>'+ordreCours(d.cours).map(function(o){
+      return '<h2>'+esc(o.pa.titre)+'</h2>'+(o.pa.items||[]).map(function(x){return '<p>'+x+'</p>';}).join('');
+    }).join('')
+    +'<a href="#cours-complet-'+meta.id+'">Ouvrir la fiche complète et ses ressources</a></details>';
+}
+function remplirCoursSem(zone,meta,d,cartes){
+  if(!zone)return [];
+  var large=zone.clientWidth||360;
+  zone.innerHTML=pagerSemaine([1,2])
+    +'<div class="sem-mesure" id="semMesure" style="width:'+large+'px">'
+    +cartes.map(carteHtmlSem).join('')+'</div>';
+  var mes=zone.querySelector('#semMesure');
+  /* on mesure l'ecart entre deux encadres, pas leur hauteur propre : les
+     marges se fondent dans celle du voisin et manqueraient a l'appel. */
+  var els=[].slice.call(mes.children);
+  var hauteurs=els.map(function(el,i){
+    return (i+1<els.length?els[i+1].offsetTop:mes.offsetHeight)-el.offsetTop;
+  });
+  /* la hauteur utile se compte sous la barre de navigation, pas depuis le
+     haut du document : le conteneur de mesure est hors flux, son sommet est
+     celui de la page et aurait donne deux cents pixels de trop. */
+  var nav=zone.querySelector('.sem-nav');
+  var hautBande=nav?nav.getBoundingClientRect().bottom
+                   :zone.getBoundingClientRect().top;
+  var dispo=Math.max(300,window.innerHeight-hautBande-26);
+  function rendre(pages){
+    zone.innerHTML=pagerSemaine(pages)+'<div class="sem-pages" id="semPages">'
+      +pages.map(function(pg,i){
+        return '<section class="sem-page" aria-label="Page '+(i+1)+' sur '+pages.length+'">'
+          +(i===0?schemaSemaine(meta.id):'')
+          +pg.map(carteHtmlSem).join('')
+          +(i===pages.length-1?finPageSem(meta,d):'')+'</section>';
+      }).join('')+'</div>';
+  }
+  /* La mesure hors ecran reste une estimation. On rend pour de vrai, on
+     regarde ce qui depasse, et on fait glisser le dernier encadre d'une page
+     trop pleine sur la suivante, jusqu'a ce que plus rien ne deborde. Les
+     deux boutons de fin comptent dans la derniere page. */
+  var pages=pagesMesureesSem(cartes,hauteurs,dispo);
+  for(var tour=0;tour<8;tour++){
+    rendre(pages);
+    var secs=zone.querySelectorAll('.sem-page'), bouge=false, neuf=[];
+    for(var i=0;i<pages.length;i++){
+      var pg=pages[i].slice();
+      if(secs[i]&&secs[i].scrollHeight>dispo&&pg.length>1){
+        var c=pg.pop(); neuf.push(pg); bouge=true;
+        if(i+1<pages.length)pages[i+1]=[c].concat(pages[i+1]); else neuf.push([c]);
+      }else neuf.push(pg);
+    }
+    pages=neuf;
+    if(!bouge)break;
+  }
+  rendre(pages);
+  return pages;
+}
+function titrePageSem(pg){return pg&&pg[0]?txt(String(pg[0].titre||'')):'';}
+function pagerSemaine(pages){
+  if(pages.length<2)return '';
+  return '<nav class="sem-nav">'
+    +'<button type="button" data-sem-page="-1" aria-label="Page précédente">‹</button>'
+    +'<span class="sem-ou"><em id="semOu">Page 1 sur '+pages.length
+      +(titrePageSem(pages[0])?' · '+esc(titrePageSem(pages[0])):'')+'</em><span>'
+    +pages.map(function(p,i){return '<i'+(i?'':' class="on"')+'></i>';}).join('')+'</span></span>'
+    +'<button type="button" data-sem-page="1" aria-label="Page suivante">›</button></nav>';
+}
+function brancherPagesSemaine(zone,pages,surPage){
+  var bande=zone.querySelector('#semPages'); if(!bande)return;
+  var els=[].slice.call(bande.children),ou=zone.querySelector('#semOu'),
+      points=zone.querySelectorAll('.sem-ou i'),
+      fleches=zone.querySelectorAll('[data-sem-page]'),actuelle=0;
+  function marquer(){
+    points.forEach(function(p,i){p.className=i===actuelle?'on':'';});
+    if(ou)ou.textContent='Page '+(actuelle+1)+' sur '+els.length
+      +(titrePageSem(pages[actuelle])?' · '+titrePageSem(pages[actuelle]):'');
+    fleches.forEach(function(b){
+      var pas=Number(b.dataset.semPage);
+      b.disabled=(pas<0&&actuelle===0)||(pas>0&&actuelle===els.length-1);
+    });
+    if(surPage)surPage(actuelle);
+  }
+  function montrer(i){
+    actuelle=Math.max(0,Math.min(els.length-1,i));
+    bande.scrollTo({left:els[actuelle].offsetLeft-bande.offsetLeft,behavior:'smooth'});
+    marquer();
+  }
+  fleches.forEach(function(b){b.onclick=function(){montrer(actuelle+Number(b.dataset.semPage));};});
+  /* le doigt fait foi : on suit le defilement au lieu de le contrarier. */
+  var attente;
+  bande.onscroll=function(){
+    clearTimeout(attente);
+    attente=setTimeout(function(){
+      var pos=bande.scrollLeft+bande.clientWidth/2,trouve=0;
+      els.forEach(function(p,i){if(p.offsetLeft-bande.offsetLeft<=pos)trouve=i;});
+      if(trouve!==actuelle){actuelle=trouve;marquer();}
+    },90);
+  };
+  zone.onkeydown=function(e){
+    if(e.key==='ArrowRight')montrer(actuelle+1);
+    else if(e.key==='ArrowLeft')montrer(actuelle-1);
+  };
+  marquer();
+}
+
 /* --- Les fiches visuelles, pour tous les chapitres ----------------------
    Six chapitres avaient un parcours en cartes, ecrit a la main. Partout
    ailleurs « Je revise » donnait un bloc de texte : rien ne ressortait, et
@@ -128,7 +414,7 @@ function tableSemaine(paires){
   return '<table class="tbl">'+paires.map(function(l){
     var court=txt(String(l[0]||'')).length<=16;
     return '<tr><td class="g"'+(court?' style="white-space:nowrap"':'')+'>'+l[0]+'</td>'
-      +'<td class="d">'+l[1]+'</td></tr>';
+      +'<td class="d">'+tendanceSem(l[1])+l[1]+'</td></tr>';
   }).join('')+'</table>';
 }
 function listeSemaine(items){
@@ -148,21 +434,22 @@ function cartesSemaine(meta,d){
     if(!r||!r[0])return;
     var nat=r[4]||'regle';
     if(Array.isArray(r[1]))blocs.push({titre:r[0],nat:nat,
-      corps:tableSemaine(r[1])+(r[2]?'<p class="muted">'+r[2]+'</p>':'')});
+      corps:avecSchemaSem(r[1])+(r[2]?'<p class="muted">'+r[2]+'</p>':'')});
     else (lignes[nat]=lignes[nat]||[]).push([r[0],r[1]||'']);
   });
-  /* six encadres au plus : trois laissaient de cote la moitie d'un gros
-     chapitre, et c'est justement ce qui tombe a l'evaluation. */
-  blocs.slice(0,6).forEach(function(b){
+  /* plus de plafond serre : trois encadres, puis six, laissaient de cote la
+     moitie d'un gros chapitre, et c'est justement ce qui tombe a
+     l'evaluation. Les pages se remplissent, douze encadres tiennent. */
+  blocs.slice(0,12).forEach(function(b){
     cartes.push({titre:b.titre,role:ROLE_REPERE[b.nat]||'À retenir',ton:TON_REPERE[b.nat]||'essential',ico:ICO_REPERE[b.nat]||'📌',corps:b.corps});
   });
   var TITRE_LIGNES={date:'Les dates et les chiffres',verbe:'Les verbes',
                     reciter:'À réciter par cœur',regle:'Les repères clés'};
   ['date','verbe','reciter','regle'].forEach(function(nat){
     var ls=lignes[nat];
-    if(!ls||!ls.length||cartes.length>=7)return;
+    if(!ls||!ls.length||cartes.length>=14)return;
     cartes.push({titre:TITRE_LIGNES[nat],role:ROLE_REPERE[nat]||'À retenir',ton:TON_REPERE[nat]||'essential',ico:ICO_REPERE[nat]||'📌',
-      corps:tableSemaine(ls.slice(0,8))+(ls.length>8?'<p class="muted">Les autres sont dans le cours détaillé.</p>':'')});
+      corps:avecSchemaSem(ls.slice(0,8))+(ls.length>8?'<p class="muted">Les autres sont dans le cours détaillé.</p>':'')});
   });
 
   /* pas de reperes : on decoupe le cours, une partie par carte. */
@@ -181,6 +468,7 @@ function cartesSemaine(meta,d){
 
   if(!cartes.length)cartes.push({titre:'À retenir',ton:'essential',ico:'💡',
     corps:resumeSourceLearning(meta,d).map(function(x){return '<p>'+esc(x)+'</p>';}).join('')});
+  cartes.forEach(function(c){c.poids=poidsCarteSem(c);});
   return cartes;
 }
 function vueRevisionSemaine(meta,d,partie,depuisQuiz){
@@ -190,7 +478,7 @@ function vueRevisionSemaine(meta,d,partie,depuisQuiz){
   stopVoix();
   var idees=resumeSourceLearning(meta,d);
   var suivi=etat(lire(),meta.id);
-  var cartes=partie==='cours'?cartesSemaine(meta,d):[];
+  var cartes=partie==='cours'?cartesSemaine(meta,d):[], pagesSem=[];
   var index=partie==='cours'?Math.min(CARTE_SEMAINE[meta.id]||0,cartes.length-1):0;
   /* pas de lecture vocale en langue : la voix du navigateur ecorche l'anglais
      et l'espagnol, et une prononciation fausse apprise est pire que rien. */
@@ -207,17 +495,8 @@ function vueRevisionSemaine(meta,d,partie,depuisQuiz){
       +bLearning('<strong>Je me teste</strong>','test','action-card example')
       +bLearning('<strong>Je consolide</strong>','rappel','action-card method');
   }else if(partie==='cours'){
-    var carte=cartes[index], dernier=index===cartes.length-1;
-    h+=progressionLearningB(index+1,cartes.length)
-      +'<h1>'+esc(carte.titre)+'</h1>'
-      +(index===0?schemaSemaine(meta.id):'')
-      +panneauLearningB(carte.ton,carte.ico+' '+esc(carte.role||'À retenir'),carte.corps)
-      +bLearning(dernier?'Je me teste →':'Fiche suivante →',dernier?'test':'suite')
-      +(index?bLearning('Fiche précédente','precedente','quiet'):'')
-      +'<details><summary>Cours détaillé</summary>'+ordreCours(d.cours).map(function(o){
-        return '<h2>'+esc(o.pa.titre)+'</h2>'+(o.pa.items||[]).map(function(i){return '<p>'+i+'</p>';}).join('');
-      }).join('')
-      +'<a href="#cours-complet-'+meta.id+'">Ouvrir la fiche complète et ses ressources</a></details>';
+    cssSemaine();
+    h+='<div id="semZone"></div>';
   }else{
     var lexique=cartesSourceLearning(d);
     h+='<h2>Rappel actif</h2>'+(suivi.code==='du'?'<p>Ce chapitre est à revoir.</p>':suivi.dans?'<p>Prochain rappel le '+dateLearning(jour(suivi.dans))+'.</p>':'')
@@ -228,17 +507,18 @@ function vueRevisionSemaine(meta,d,partie,depuisQuiz){
   }
   APP.innerHTML='<main class="lb-main">'+h+'</main>';
   window.scrollTo(0,0);brancherReglages();
+  if(partie==='cours')pagesSem=remplirCoursSem(APP.querySelector('#semZone'),meta,d,cartes);
   var actions={retour:partie==='chapitre'?retourChapitre(meta):'#f-'+meta.id,
     cours:'#revision-'+meta.id,rappel:'#rappel-'+meta.id,test:'#q-'+meta.id};
-  if(partie==='cours'){
-    actions.suite=function(){CARTE_SEMAINE[meta.id]=index+1;vueRevisionSemaine(meta,d,'cours',depuisQuiz);};
-    actions.precedente=function(){CARTE_SEMAINE[meta.id]=index-1;vueRevisionSemaine(meta,d,'cours',depuisQuiz);};
-  }
   APP.querySelectorAll('[data-lb]').forEach(function(b){b.onclick=function(){
     var a=actions[b.dataset.lb];
     if(typeof a==='function')a(); else if(a)go(a);
   };});
-  if(audio)brancherAudioGlow(APP,txt(cartes[index].titre+'. '+cartes[index].corps).replace(/\s+/g,' '));
+  if(partie==='cours')brancherPagesSemaine(APP,pagesSem,function(i){
+    CARTE_SEMAINE[meta.id]=i;
+    if(audio)brancherAudioGlow(APP,txt(pagesSem[i].map(function(c){
+      return c.titre+'. '+c.corps;}).join(' ')).replace(/\s+/g,' '));
+  });
   if(partie==='rappel'){
     if(VOIX)APP.querySelectorAll('[data-anglais-local]').forEach(function(b,i){
       function voixAnglaise(){
