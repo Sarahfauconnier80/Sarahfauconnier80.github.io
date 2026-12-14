@@ -1,0 +1,335 @@
+{
+ "titre": "La digestion : organes et actions",
+ "sous": "Chapitre 4 · I. Composition de l'appareil digestif · II. Activité 1",
+ "essentiel": "Les aliments traversent le <mark>tube digestif</mark>. Ils y sont transformés par des <mark>actions mécaniques</mark> et des <mark>actions chimiques</mark>.",
+ "reflexeSous": "Ce que dit le texte, et la colonne où ça va.",
+ "reflexe": [
+  [
+   "Les dents coupent, l'estomac broie",
+   "action <b>mécanique</b> : on découpe, on mélange, on pousse"
+  ],
+  [
+   "La salive, les sucs, la bile",
+   "action <b>chimique</b> : un liquide transforme l'aliment"
+  ],
+  [
+   "Le foie, le pancréas",
+   "des <b>glandes</b> : les aliments ne les traversent pas"
+  ],
+  [
+   "L'aliment passe dans le sang",
+   "c'est l'<b>absorption</b>, dans l'intestin grêle"
+  ],
+  [
+   "Le corps reprend l'eau",
+   "dans le <b>gros intestin</b>, les déchets se solidifient"
+  ],
+  [
+   "On me demande l'ordre",
+   "bouche, œsophage, estomac, intestin grêle, gros intestin, anus"
+  ]
+ ],
+ "lexique": [
+  [
+   "Tube digestif",
+   "Le chemin des aliments, de la bouche à l'anus."
+  ],
+  [
+   "Glande digestive",
+   "Organe qui fabrique un suc. Les aliments ne la traversent pas."
+  ],
+  [
+   "Action mécanique",
+   "Couper, broyer, brasser ou faire avancer les aliments."
+  ],
+  [
+   "Action chimique",
+   "Transformation des aliments par la salive, les sucs ou la bile."
+  ],
+  [
+   "Suc digestif",
+   "Liquide qui décompose les aliments."
+  ],
+  [
+   "Bile",
+   "Liquide fabriqué par le foie, versé dans l'intestin grêle."
+  ],
+  [
+   "Nutriments",
+   "Éléments utilisables par le corps, obtenus par la digestion."
+  ],
+  [
+   "Absorption intestinale",
+   "Passage des nutriments de l'intestin grêle vers le sang."
+  ],
+  [
+   "Côlon",
+   "Autre nom du gros intestin."
+  ],
+  [
+   "Flore intestinale",
+   "Bactéries du gros intestin qui dégradent certains déchets."
+  ]
+ ],
+ "reperesTitre": "Le chemin et le tableau",
+ "reperes": [
+  [
+   "Les organes traversés, dans l'ordre",
+   [
+    [
+     "1",
+     "la bouche"
+    ],
+    [
+     "2",
+     "l'œsophage"
+    ],
+    [
+     "3",
+     "l'estomac"
+    ],
+    [
+     "4",
+     "l'intestin grêle"
+    ],
+    [
+     "5",
+     "le gros intestin, ou côlon"
+    ],
+    [
+     "6",
+     "l'anus"
+    ]
+   ],
+   "À savoir par cœur pour légender le schéma.",
+   null,
+   "reciter"
+  ],
+  [
+   "Les glandes digestives",
+   [
+    [
+     "Glandes salivaires",
+     "la salive"
+    ],
+    [
+     "Foie",
+     "la bile"
+    ],
+    [
+     "Pancréas",
+     "un suc digestif"
+    ]
+   ],
+   "Elles ne sont pas traversées. Elles envoient leurs sucs.",
+   null,
+   "regle"
+  ],
+  [
+   "Le tableau de l'activité 1, pour vérifier le tien",
+   [
+    [
+     "Bouche",
+     "dents qui coupent et mastiquent · salive"
+    ],
+    [
+     "Œsophage",
+     "conduit les aliments vers l'estomac"
+    ],
+    [
+     "Estomac",
+     "brassage et broyage · sucs gastriques"
+    ],
+    [
+     "Intestin grêle",
+     "contractions musculaires · sucs intestinaux, suc du pancréas, bile · absorption"
+    ],
+    [
+     "Gros intestin",
+     "ondulations et contractions · flore intestinale · l'eau est reprise"
+    ],
+    [
+     "Anus",
+     "élimination des déchets"
+    ]
+   ],
+   "Remplis d'abord ton tableau avec le texte, puis compare.",
+   null,
+   "regle"
+  ]
+ ],
+ "cours": [
+  {
+   "titre": "I. Composition de l'appareil digestif",
+   "items": [
+    "L'appareil digestif est formé d'un <b>tube digestif</b> et de <b>glandes digestives</b>.",
+    "Tube digestif : bouche, œsophage, estomac, intestin grêle, gros intestin (côlon), anus.",
+    "Glandes digestives : glandes salivaires, foie, pancréas. Elles ne sont pas traversées par les aliments, mais elles envoient leurs sucs et la bile.",
+    "Sur le schéma, légende chaque flèche avec le nom d'un de ces organes."
+   ]
+  },
+  {
+   "titre": "II. Activité 1 : la progression des aliments",
+   "items": [
+    "<b>Bouche</b> : les dents coupent et mastiquent. La salive commence la décomposition chimique.",
+    "<b>Œsophage</b> : il conduit les aliments tout droit jusqu'à l'estomac.",
+    "<b>Estomac</b> : les aliments sont brassés et broyés, réduits en bouillie par les sucs gastriques.",
+    "<b>Intestin grêle</b> : environ 7 mètres, de 7 à 14 heures. Les sucs intestinaux, le suc du pancréas et la bile finissent de dégrader les aliments.",
+    "À la fin de l'intestin grêle, les nutriments passent dans le sang : c'est l'<b>absorption intestinale</b>. Les contractions de l'intestin les font avancer.",
+    "<b>Gros intestin (côlon)</b> : les déchets avancent par ondulations et contractions. L'eau est reprise par le corps, les déchets se solidifient. La flore intestinale dégrade les déchets difficiles.",
+    "<b>Anus</b> : les déchets solides sont éliminés. Le trajet complet dure de 10 à 22 heures."
+   ]
+  },
+  {
+   "titre": "Devoir pour le lundi 14 décembre",
+   "items": [
+    "Apprendre le début du chapitre 4.",
+    "Compléter le tableau de l'activité 1 à partir du texte : organes traversés, actions mécaniques, actions chimiques."
+   ]
+  }
+ ],
+ "memos": [
+  [
+   "Mécanique = muscles et dents",
+   "On coupe, on broie, on pousse."
+  ],
+  [
+   "Chimique = un liquide",
+   "Salive, sucs, bile : ils transforment l'aliment."
+  ],
+  [
+   "Glande = pas traversée",
+   "Foie, pancréas, glandes salivaires envoient leur suc."
+  ],
+  [
+   "Absorption = intestin grêle",
+   "Les nutriments passent dans le sang."
+  ],
+  [
+   "Gros intestin = l'eau revient",
+   "Les déchets se solidifient."
+  ]
+ ],
+ "pieges": [
+  "Dire que les aliments traversent le foie ou le pancréas.",
+  "Mettre la salive dans les actions mécaniques. C'est une action chimique.",
+  "Mettre la mastication dans les actions chimiques. C'est une action mécanique.",
+  "Oublier que l'œsophage ne fait que conduire les aliments.",
+  "Placer l'absorption des nutriments dans le gros intestin. Elle a lieu dans l'intestin grêle.",
+  "Inverser intestin grêle et gros intestin dans l'ordre."
+ ],
+ "qcm": [
+  {
+   "t": "qcm",
+   "q": "Quel organe les aliments ne traversent-ils pas ?",
+   "o": [
+    "Le foie",
+    "L'estomac",
+    "L'œsophage"
+   ],
+   "r": 0,
+   "e": "Le foie est une glande digestive. Il envoie la bile."
+  },
+  {
+   "t": "qcm",
+   "q": "Dans quel ordre les aliments passent-ils ?",
+   "o": [
+    "Bouche, œsophage, estomac, intestin grêle, gros intestin",
+    "Bouche, estomac, œsophage, gros intestin, intestin grêle",
+    "Bouche, œsophage, intestin grêle, estomac, gros intestin"
+   ],
+   "r": 0,
+   "e": "L'intestin grêle vient avant le gros intestin."
+  },
+  {
+   "t": "qcm",
+   "q": "La mastication par les dents est une action...",
+   "o": [
+    "mécanique",
+    "chimique",
+    "d'absorption"
+   ],
+   "r": 0,
+   "e": "Couper et mâcher, c'est mécanique."
+  },
+  {
+   "t": "qcm",
+   "q": "La salive agit de façon...",
+   "o": [
+    "chimique",
+    "mécanique",
+    "musculaire"
+   ],
+   "r": 0,
+   "e": "La salive commence la décomposition chimique de certains aliments."
+  },
+  {
+   "t": "qcm",
+   "q": "Que se passe-t-il dans l'estomac ?",
+   "o": [
+    "Brassage, broyage et sucs gastriques",
+    "Absorption de l'eau",
+    "Élimination des déchets"
+   ],
+   "r": 0,
+   "e": "L'estomac mélange et broie, et ses sucs réduisent les aliments en bouillie."
+  },
+  {
+   "t": "qcm",
+   "q": "Où les nutriments passent-ils dans le sang ?",
+   "o": [
+    "Dans l'intestin grêle",
+    "Dans l'estomac",
+    "Dans le gros intestin"
+   ],
+   "r": 0,
+   "e": "C'est l'absorption intestinale, à la fin de l'intestin grêle."
+  },
+  {
+   "t": "qcm",
+   "q": "Quel est l'autre nom du gros intestin ?",
+   "o": [
+    "Le côlon",
+    "L'œsophage",
+    "Le pancréas"
+   ],
+   "r": 0,
+   "e": "Le texte l'appelle aussi le côlon."
+  },
+  {
+   "t": "qcm",
+   "q": "Que reprend le corps dans le gros intestin ?",
+   "o": [
+    "L'eau",
+    "Le glucose",
+    "La bile"
+   ],
+   "r": 0,
+   "e": "L'eau est reprise, donc les déchets se solidifient."
+  },
+  {
+   "t": "vf",
+   "q": "L'œsophage conduit les aliments jusqu'à l'estomac.",
+   "r": 0,
+   "e": "Vrai. Il les conduit tout droit vers l'estomac."
+  },
+  {
+   "t": "vf",
+   "q": "La flore intestinale est formée de bactéries.",
+   "r": 0,
+   "e": "Vrai. Elle dégrade les déchets difficiles dans le gros intestin."
+  },
+  {
+   "t": "vf",
+   "q": "Les glandes digestives sont traversées par les aliments.",
+   "r": 1,
+   "e": "Faux. Elles envoient leurs sucs, mais les aliments ne passent pas dedans."
+  },
+  {
+   "t": "vf",
+   "q": "Le trajet complet dure entre 10 et 22 heures.",
+   "r": 0,
+   "e": "Vrai, selon les aliments."
+  }
+ ]
+}
