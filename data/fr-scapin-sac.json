@@ -1,0 +1,268 @@
+{
+ "titre": "Scapin, acte III scène 2 : la scène du sac",
+ "sous": "Français · Séance 7 · quand la ruse devient bastonnade",
+ "essentiel": "Pour se venger de Géronte, Scapin le cache dans un sac et le <mark>bat</mark> en faisant croire que ce sont d'autres. Le <mark>comique de geste</mark> domine.",
+ "lexique": [
+  [
+   "Bastonnade",
+   "Une volée de coups de bâton."
+  ],
+  [
+   "Vengeance",
+   "Faire payer à quelqu'un le mal qu'il a fait."
+  ],
+  [
+   "Stratagème",
+   "Une ruse bien préparée pour tromper."
+  ],
+  [
+   "Crédule",
+   "Qui croit tout ce qu'on lui dit."
+  ],
+  [
+   "Farce",
+   "Pièce ou scène comique avec des coups et des tromperies."
+  ],
+  [
+   "Accessoire",
+   "Objet utilisé par les comédiens sur scène."
+  ],
+  [
+   "Commedia dell'arte",
+   "Théâtre italien avec des valets rusés aux costumes colorés."
+  ],
+  [
+   "Problématique",
+   "La question à laquelle la séance doit répondre."
+  ]
+ ],
+ "reperesTitre": "Ce que ton professeur attend",
+ "reperes": [
+  [
+   "La problématique",
+   [
+    [
+     "Question",
+     "Comment Molière et les comédiens transforment-ils une vengeance en scène comique ?"
+    ]
+   ],
+   null,
+   null,
+   "reciter"
+  ],
+  [
+   "Les objectifs de la séance",
+   [
+    [
+     "1",
+     "comprendre comment Scapin se venge de Géronte par une nouvelle ruse"
+    ],
+    [
+     "2",
+     "identifier les procédés du comique en comparant le texte et la mise en scène de Pierre Fox"
+    ]
+   ],
+   null,
+   null,
+   "regle"
+  ],
+  [
+   "Les trois moments de la scène",
+   [
+    [
+     "1",
+     "Géronte se cache dans le sac"
+    ],
+    [
+     "2",
+     "le faux combat"
+    ],
+    [
+     "3",
+     "la colère de Géronte"
+    ]
+   ],
+   "Découpage proposé dans l'exemple du professeur.",
+   null,
+   "regle"
+  ]
+ ],
+ "cours": [
+  {
+   "titre": "La situation",
+   "items": [
+    "Support : acte III, scène 2 des <i>Fourberies de Scapin</i>.",
+    "Scapin profite de la crédulité de Géronte pour se venger. Toute l'action repose sur ce piège.",
+    "Titre proposé par le professeur : « La vengeance de Scapin »."
+   ]
+  },
+  {
+   "titre": "Les procédés du comique",
+   "items": [
+    "Le comique de <b>geste</b> : les coups de bâton sur le sac. C'est le procédé qui domine.",
+    "Le comique de <b>situation</b> : le spectateur sait que c'est Scapin qui frappe. Géronte, caché dans le sac, l'ignore.",
+    "La mise en scène accentue le comique de geste : un grand sac de toile, un bâton léger, Scapin très énergique, Géronte qui crie et agite le sac."
+   ]
+  },
+  {
+   "titre": "La fiche d'activités (deux au choix)",
+   "items": [
+    "Titrer la scène et la découper en parties.",
+    "Dessiner un moment de la scène et expliquer son choix.",
+    "Abécédaire : par exemple B comme Bastonnade, F comme Fourberie, S comme Sac, V comme Vengeance.",
+    "Répondre au questionnaire en 7 questions.",
+    "Imaginer une mise en scène : décor, costumes, accessoires, musique, jeu des acteurs, avec une justification."
+   ]
+  },
+  {
+   "titre": "Le questionnaire, réponses proposées par Brainer",
+   "items": [
+    "1. Géronte accepte de se cacher parce que Scapin lui fait croire que des hommes le cherchent pour le tuer.",
+    "2. C'est Scapin qui a imaginé ce stratagème.",
+    "3. Scapin prétend que ce sont d'autres hommes qui frappent. Il change sa voix pour les imiter.",
+    "4. C'est comique car le spectateur sait que Scapin frappe lui-même son maître, qui ne voit rien.",
+    "5. La victime de la farce est Géronte.",
+    "6. Géronte a peur, puis il a mal, puis il se met en colère.",
+    "7. Le comique de geste domine, avec la bastonnade.",
+    "Vérifie toujours avec ce que vous avez dit en classe."
+   ]
+  }
+ ],
+ "memos": [
+  [
+   "Sac + bâton = geste",
+   "La bastonnade, c'est le comique de geste."
+  ],
+  [
+   "Le spectateur sait, Géronte non",
+   "C'est le comique de situation."
+  ],
+  [
+   "Scapin se venge",
+   "Géronte est la victime de la farce."
+  ],
+  [
+   "Peur, douleur, colère",
+   "Les trois sentiments de Géronte."
+  ]
+ ],
+ "pieges": [
+  "Confondre cette scène (acte III, scène 2) avec la scène de la galère (acte II, scène 7).",
+  "Dire que Géronte sait que Scapin le frappe.",
+  "Oublier de justifier ses choix de mise en scène.",
+  "Citer un seul type de comique sans exemple tiré de la scène."
+ ],
+ "qcm": [
+  {
+   "t": "qcm",
+   "q": "Quel est le support de la séance 7 ?",
+   "o": [
+    "Acte III, scène 2",
+    "Acte II, scène 7",
+    "Acte I, scène 1"
+   ],
+   "r": 0,
+   "e": "La scène du sac est l'acte III, scène 2."
+  },
+  {
+   "t": "qcm",
+   "q": "Que cherche Scapin dans cette scène ?",
+   "o": [
+    "Se venger de Géronte",
+    "Gagner de l'argent",
+    "Se marier"
+   ],
+   "r": 0,
+   "e": "Il se venge de Géronte par une nouvelle ruse."
+  },
+  {
+   "t": "qcm",
+   "q": "Où Géronte se cache-t-il ?",
+   "o": [
+    "Dans un sac",
+    "Dans une galère",
+    "Dans un coffre"
+   ],
+   "r": 0,
+   "e": "C'est la célèbre scène du sac."
+  },
+  {
+   "t": "qcm",
+   "q": "Quel type de comique domine ?",
+   "o": [
+    "Le comique de geste",
+    "Le comique de répétition",
+    "Le comique de caractère"
+   ],
+   "r": 0,
+   "e": "Les coups de bâton : comique de geste."
+  },
+  {
+   "t": "qcm",
+   "q": "Qui est la victime de la farce ?",
+   "o": [
+    "Géronte",
+    "Scapin",
+    "Octave"
+   ],
+   "r": 0,
+   "e": "Géronte reçoit les coups."
+  },
+  {
+   "t": "qcm",
+   "q": "Qui a imaginé le stratagème ?",
+   "o": [
+    "Scapin",
+    "Géronte",
+    "Silvestre"
+   ],
+   "r": 0,
+   "e": "C'est la ruse de Scapin."
+  },
+  {
+   "t": "qcm",
+   "q": "Que veut dire « bastonnade » ?",
+   "o": [
+    "Une volée de coups de bâton",
+    "Une longue réplique",
+    "Un changement de décor"
+   ],
+   "r": 0,
+   "e": "De bâton, comme dans la scène."
+  },
+  {
+   "t": "qcm",
+   "q": "Quelle qualité de Géronte permet la ruse ?",
+   "o": [
+    "Sa crédulité",
+    "Son courage",
+    "Sa générosité"
+   ],
+   "r": 0,
+   "e": "Il croit ce que lui dit Scapin."
+  },
+  {
+   "t": "qcm",
+   "q": "Quelle est la problématique de la séance ?",
+   "o": [
+    "Comment transformer une vengeance en scène comique ?",
+    "Pourquoi Scapin est-il avare ?",
+    "Qui a écrit la pièce ?"
+   ],
+   "r": 0,
+   "e": "Comment Molière et les comédiens transforment une vengeance en scène comique."
+  },
+  {
+   "t": "vf",
+   "q": "Pendant la bastonnade, Géronte sait que c'est Scapin qui frappe.",
+   "r": 1,
+   "e": "Faux. Il est dans le sac et croit que ce sont d'autres hommes."
+  },
+  {
+   "t": "vf",
+   "q": "Le spectateur en sait plus que Géronte : c'est le comique de situation.",
+   "r": 0,
+   "e": "Vrai."
+  }
+ ]
+}
