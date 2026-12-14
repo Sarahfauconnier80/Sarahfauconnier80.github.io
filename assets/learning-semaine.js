@@ -392,6 +392,17 @@ var CSS_SEM='.sem-pages{display:flex;align-items:flex-start;overflow-x:auto;scro
    balises de surlignage, en jaune. Deux surligneurs differents dans la meme
    phrase, dont un invisible sur un encadre jaune : on n'en garde qu'un. */
  +'.sem-carte mark,mark.sem-cle{background:#e4d8fa;color:#3d2466;border-radius:5px;padding:1px 3px;margin:0 -2px;font-weight:700}'
+ +'.sem-reflexes{display:flex;flex-direction:column;gap:8px}'
+ +'.sem-reflexe{display:grid;grid-template-columns:1fr 20px 1fr;align-items:center;gap:7px;'
+ +'background:#fff;border-radius:10px;padding:8px 10px}'
+ +'.sem-reflexe i{font-style:normal;color:#6b46a8;font-weight:700;text-align:center}'
+ +'.sem-vu{font-size:.86em;color:#5c5470}'
+ +'.sem-pense{font-size:.86em;color:#2e1a47;font-weight:600}'
+ +'.sem-cours{margin-top:4px}'
+ +'.sem-cours>summary{cursor:pointer;font-weight:700;color:#4b2e83;padding:10px 2px}'
+ +'.sem-part{background:#fff;border-radius:12px;padding:10px 12px;margin:0 0 9px}'
+ +'.sem-part>b{display:block;color:#4b2e83;margin-bottom:5px}'
+ +'.sem-part p{margin:0 0 6px;font-size:.9em;line-height:1.45;color:#2e1a47}'
  +'@media print{.sem-pages{display:block;overflow:visible}section.sem-page{min-width:0}.sem-nav{display:none}}';
 function cssSemaine(){
   if(document.getElementById('semCss'))return;
@@ -477,10 +488,10 @@ function comblerSem(cartes,hauteurs,pages,dispo,fin,debut){
     if(trou<cap*0.22)return;
     var j=pg[1];
     var c=cartes[j];
-    if(!c||typeof c.rendu!=='function'||!c.items||c.items.length<4)return;
+    if(!c||typeof c.rendu!=='function'||!c.items||c.items.length<3)return;
     var parLigne=hauteurs[j]/c.items.length;
     var k=Math.floor((trou-46)/parLigne);
-    if(k<2||c.items.length-k<2)return;
+    if(k<1||c.items.length-k<1)return;
     pris[j]=k; change=true;
   });
   if(!change)return null;
@@ -495,8 +506,26 @@ function clonerCarteSem(c,items,titre){
   var n={},k;
   for(k in c)if(Object.prototype.hasOwnProperty.call(c,k))n[k]=c[k];
   n.items=items; n.titre=titre;
+  /* d'ou vient ce morceau : deux morceaux d'un meme encadre qui retombent sur
+     la meme page doivent redevenir un seul encadre. */
+  n.origine=c.origine||c.titre;
   n.corps=surlignerSem(c.rendu(items),c.cles||[]);
   return n;
+}
+/* Couper un tableau puis poser les deux moities l'une sous l'autre sur la meme
+   page donne deux fois le meme titre, dont un « (suite) » qui ne suit rien.
+   On les recolle avant d'afficher. */
+function recollerSem(pages){
+  return pages.map(function(pg){
+    var out=[];
+    pg.forEach(function(c){
+      var p=out[out.length-1];
+      if(p&&c.origine&&p.origine===c.origine&&typeof p.rendu==='function'&&p.items&&c.items){
+        out[out.length-1]=clonerCarteSem(p,p.items.concat(c.items),p.origine);
+      }else out.push(c);
+    });
+    return out;
+  });
 }
 function fendreSem(cartes,hauteurs,dispo,fin,debut){
   var out=[], change=false, der=cartes.length-1;
@@ -504,10 +533,9 @@ function fendreSem(cartes,hauteurs,dispo,fin,debut){
     /* la derniere carte partage sa page avec les deux boutons de fin : elle a
        d'autant moins de place. */
     var plafond=Math.max(200,dispo-(i===der?(fin||0):0)-(i===0?(debut||0):0));
-    /* Un encadre trop haut ne tient avec aucun voisin : il part seul sur sa
-       page et laisse un grand vide dessous. On ne coupe donc plus seulement
-       ce qui depasse une page entiere, mais tout ce qui depasse un tiers,
-       en autant de morceaux qu'il faut, pour que les pages se remplissent. */
+    /* Un encadre plus haut qu'un tiers de page ne tient avec aucun voisin : il
+       part seul et laisse un grand vide dessous. On le coupe donc ici en
+       morceaux reguliers, et on ajuste ensuite a la taille exacte du trou. */
     var cible=Math.min(plafond,Math.max(180,Math.round(dispo*0.34)));
     if(hauteurs[i]>cible&&typeof c.rendu==='function'&&c.items&&c.items.length>1){
       var morceaux=Math.max(2,Math.min(Math.max(2,Math.floor(c.items.length/2)),
@@ -524,12 +552,17 @@ function pagesMesureesSem(cartes,hauteurs,dispo,fin,debut){
   if(!cartes.length)return [[]];
   return decouperSem(hauteurs,dispo,fin,debut).map(function(c){return cartes.slice(c[0],c[1]);});
 }
+/* Le bas de la derniere page renvoyait vers « la fiche complete » : un grand
+   bloc de texte, dans l'ancienne mise en page. On creusait, et on tombait sur
+   exactement ce qu'on voulait eviter. Le cours reste disponible, mais ici,
+   replie, et presente comme le reste de la fiche. */
 function finPageSem(meta,d){
   return bLearning('Je me teste →','test')+bLearning('Je consolide','rappel','quiet')
-    +'<details><summary>Cours détaillé</summary>'+ordreCours(d.cours).map(function(o){
-      return '<h2>'+esc(o.pa.titre)+'</h2>'+(o.pa.items||[]).map(function(x){return '<p>'+x+'</p>';}).join('');
-    }).join('')
-    +'<a href="#cours-complet-'+meta.id+'">Ouvrir la fiche complète et ses ressources</a></details>';
+    +'<details class="sem-cours"><summary>Revoir le cours en entier</summary>'
+    +ordreCours(d.cours).map(function(o){
+      return '<div class="sem-part"><b>'+esc(o.pa.titre)+'</b>'
+        +(o.pa.items||[]).map(function(x){return '<p>'+x+'</p>';}).join('')+'</div>';
+    }).join('')+'</details>';
 }
 function remplirCoursSem(zone,meta,d,cartes){
   if(!zone)return [];
@@ -558,7 +591,7 @@ function remplirCoursSem(zone,meta,d,cartes){
      page calculee pleine deborde de vingt a trente pixels a l'ecran. */
   var st=window.getComputedStyle?window.getComputedStyle(mes):null;
   var marges=st?(parseFloat(st.paddingTop)||0)+(parseFloat(st.paddingBottom)||0):24;
-  var dispo=Math.max(300,window.innerHeight-hautBande-44-marges);
+  var dispo=Math.max(300,window.innerHeight-hautBande-52-marges);
   if(hauteurs.length===cartes.length){
     var fendues=fendreSem(cartes,hauteurs,dispo,finHaut,debutHaut);
     if(fendues){
@@ -569,15 +602,20 @@ function remplirCoursSem(zone,meta,d,cartes){
   }
   var pages=pagesMesureesSem(cartes,hauteurs,dispo,finHaut,debutHaut);
   /* Un trou d'un tiers de page vient toujours du meme cas : l'encadre suivant
-     est trop haut pour entrer en entier. On lui prend alors le nombre de
-     lignes qui tiennent, le reste passe a la page d'apres. */
-  var comble=comblerSem(cartes,hauteurs,pages,dispo,finHaut,debutHaut);
-  if(comble){
+     est trop haut pour entrer en entier. On lui prend le nombre de lignes qui
+     tiennent, le reste passe a la page d'apres.
+     Combler un trou en coupe un encadre, ce qui deplace tout ce qui suit et
+     peut ouvrir un nouveau trou plus bas. On recommence donc, trois fois au
+     plus : au-dela, on ne gagne plus rien. */
+  for(var tour=0;tour<3;tour++){
+    var comble=comblerSem(cartes,hauteurs,pages,dispo,finHaut,debutHaut);
+    if(!comble)break;
     cartes=comble;
     mes.innerHTML=cartes.map(carteHtmlSem).join('');
     hauteurs=mesurer();
     pages=pagesMesureesSem(cartes,hauteurs,dispo,finHaut,debutHaut);
   }
+  pages=recollerSem(pages);
   zone.innerHTML=pagerSemaine(pages)+'<div class="sem-pages" id="semPages">'
     +pages.map(function(pg,i){
       return '<section class="sem-page" aria-label="Page '+(i+1)+' sur '+pages.length+'">'
@@ -644,7 +682,11 @@ function brancherPagesSemaine(zone,pages,surPage){
    gras ou surlignes. Le cours entier reste accessible en bas. */
 var CARTE_SEMAINE={};
 var ROLE_REPERE={verbe:'La conjugaison',reciter:'Par cœur',date:'Les repères',regle:'À retenir'};
-var TON_REPERE={verbe:'definition',reciter:'memory',date:'warning',regle:'essential'};
+/* Le code couleur de la charte : bleu = lexique, jaune = dates et reperes,
+   vert = a retenir, violet = memo, corail = piege. Les dates etaient en
+   corail, la meme couleur que les pieges : deux sens pour une couleur, et
+   l'enfant ne sait plus ce qu'il regarde. */
+var TON_REPERE={verbe:'definition',reciter:'method',date:'essential',regle:'essential'};
 var ICO_REPERE={verbe:'🔤',reciter:'🧠',date:'📅',regle:'📌'};
 var LANGUES_SEMAINE={ANG:1,ESP:1};
 
@@ -677,11 +719,25 @@ function renduPairesSem(titre,premiere,note){
     return avecSchemaSem(items,titre)+(note&&items[0]===premiere?note:'');
   };
 }
+/* « Quand je lis ceci, je pense a cela. » C'est le reflexe que le professeur
+   veut installer, et c'est ce qui tombe a l'evaluation. Plusieurs fiches le
+   portaient deja dans leurs donnees, mais la revision ne l'affichait nulle
+   part. Il passe juste apres l'essentiel, avec une fleche entre les deux
+   colonnes pour qu'on voie le sens de lecture. */
+function reflexeSem(paires){
+  return '<div class="sem-reflexes">'+paires.map(function(l){
+    return '<div class="sem-reflexe"><span class="sem-vu">'+l[0]+'</span>'
+      +'<i aria-hidden="true">→</i><span class="sem-pense">'+l[1]+'</span></div>';
+  }).join('')+'</div>';
+}
 function cartesSemaine(meta,d){
   var cartes=[];
   var ess=typeof d.essentiel==='string'?d.essentiel:'';
   if(ess&&!estConsigneDevoir(txt(ess)))
-    cartes.push({titre:'L’essentiel',role:'En une phrase',ton:'essential',ico:'💡',corps:'<p>'+ess+'</p>'});
+    cartes.push({titre:'L’essentiel',role:'En une phrase',ton:'method',ico:'💡',corps:'<p>'+ess+'</p>'});
+  var refl=(d.reflexe||[]).filter(function(x){return Array.isArray(x)&&x[0]&&x[1];});
+  if(refl.length)cartes.push({titre:'Le réflexe',role:d.reflexeSous||'Quand je lis…, je pense…',
+    ton:'example',ico:'🎯',items:refl,rendu:reflexeSem,corps:reflexeSem(refl)});
 
   /* Un repere en colonnes (une conjugaison, un tableau) vaut une carte a lui
      seul. Un repere d'une seule ligne, non : une date par ecran ferait vingt
@@ -711,7 +767,7 @@ function cartesSemaine(meta,d){
                     reciter:'À réciter par cœur',regle:'Les repères clés'};
   ['date','verbe','reciter','regle'].forEach(function(nat){
     var ls=lignes[nat];
-    if(!ls||!ls.length||cartes.length>=14)return;
+    if(!ls||!ls.length||cartes.length>=20)return;
     var pr=ls.slice(0,8), nte=ls.length>8?'<p class="muted">Les autres sont dans le cours détaillé.</p>':'';
     var cl={titre:TITRE_LIGNES[nat],role:ROLE_REPERE[nat]||'À retenir',ton:TON_REPERE[nat]||'essential',ico:ICO_REPERE[nat]||'📌',
       corps:avecSchemaSem(pr,TITRE_LIGNES[nat])+nte};
@@ -728,14 +784,21 @@ function cartesSemaine(meta,d){
 
   var mots=(d.lexique||[]).filter(function(x){return typeof x[0]==='string'&&typeof x[1]==='string';});
   if(!mots.length)(d.vocab||[]).forEach(function(g){(g&&g[2]||[]).forEach(function(m){mots.push(m);});});
+  /* Les plafonds etaient serres parce qu'une carte haute faisait une page a
+     moitie vide. Maintenant qu'une carte se coupe en morceaux et que les pages
+     se remplissent, garder huit mots sur vingt-six revient a cacher le reste
+     de la lecon la veille de l'evaluation. Mais une fiche de revision est une
+     synthese, pas le cours recopie : on garde l'essentiel ici, et le cours
+     entier reste a un doigt, replie au bas de la derniere page. */
+  var MOTS_SEM=12;
   if(mots.length)cartes.push({titre:'Les mots à connaître',role:'Je dois les savoir',ton:'definition',ico:'🔤',
-    items:mots.slice(0,8),rendu:tableSemaine,corps:tableSemaine(mots.slice(0,8))});
+    items:mots.slice(0,MOTS_SEM),rendu:tableSemaine,corps:tableSemaine(mots.slice(0,MOTS_SEM))});
 
-  var memos=(d.memos||[]).slice(0,5);
-  if(memos.length)cartes.push({titre:'Pour s’en souvenir',role:'Les astuces',ton:'memory',ico:'🧠',
+  var memos=(d.memos||[]).slice(0,6);
+  if(memos.length)cartes.push({titre:'Pour s’en souvenir',role:'Les astuces',ton:'example',ico:'🧠',
     items:memos,rendu:memosSem,corps:memosSem(memos)});
 
-  var pieges=(d.pieges||[]).slice(0,4);
+  var pieges=(d.pieges||[]).slice(0,6);
   if(pieges.length)cartes.push({titre:'Les pièges',role:'Attention',ton:'warning',ico:'⚠️',
     items:pieges,rendu:piegesSem,corps:piegesSem(pieges)});
 
@@ -786,7 +849,7 @@ function vueRevisionSemaine(meta,d,partie,depuisQuiz){
       +panneauLearningB('memory','Retrouve la réponse',lexique.map(function(x){
       return '<details><summary>'+esc(x[0])+'</summary><p>'+esc(txt(x[1]))+'</p>'
         +(meta.id==='ang-christmas'?'<button type="button" class="secondary" data-anglais-local hidden>Écouter</button>':'')+'</details>';
-    }).join('')||'<a href="#cours-complet-'+meta.id+'">Voir le cours et ses repères</a>')+'<div id="lbSemaineExercice" class="sd-learning"></div>'+bLearning('Je me teste →','test');
+    }).join('')||'<p>Les mots de ce chapitre sont dans la révision.</p>')+'<div id="lbSemaineExercice" class="sd-learning"></div>'+bLearning('Je me teste →','test');
   }
   APP.innerHTML='<main class="lb-main">'+h+'</main>';
   window.scrollTo(0,0);brancherReglages();
@@ -844,7 +907,12 @@ var CSS_CHARTE='mark{background:#e4d8fa;color:#3d2466;border-radius:5px;padding:
  +'dialog.sd-bilan .sd-bilan-close{background:#e9dff5;color:#4b2e83}'
  +'dialog.sd-bilan .sd-bilan-actions button{background:#e9dff5;color:#4b2e83;border:0}'
  +'dialog.sd-bilan .sd-bilan-actions button:last-child{background:#6b46a8;color:#ffffff}'
- +'.reglages button.mini{min-width:44px;min-height:44px}';
+ +'.reglages button.mini{min-width:44px;min-height:44px}'
+ /* Scapin avait une carte a lui sur la page d'accueil et dans le plan du jour,
+    posee la en dur, au-dessus des vrais devoirs du cahier de texte. La piece
+    reste accessible depuis le Francais : elle ne passe plus devant la geo et
+    l'espagnol a rendre. */
+ +'.sd-scapin-carte.sd-signature-scapin,.sd-scapin-carte.chap,.sd-scapin-carte.iv-task{display:none}';
 (function(){
   function poser(){
     if(document.getElementById('charteCss')||!document.head)return;
