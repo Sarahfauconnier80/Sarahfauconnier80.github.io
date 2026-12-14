@@ -1,0 +1,64 @@
+{
+ "titre": "¡Habla español!",
+ "sous": "Vocabulaire · La ciudad",
+ "matiere": "ESP",
+ "prototype": true,
+ "blocs": [
+  {"t": "entete", "titre": "¡Habla español!", "sous": "Vocabulaire · La ciudad", "img": "@esp-avatar"},
+  {"t": "essentiel", "titre": "L’essentiel", "ico": "💡", "couleur": "orange",
+   "texte": "Je connais le vocabulaire de la ville et j’utilise la structure « ==Hay== » pour dire qu’il ==y a== ou qu’il ==n’y a pas==."},
+  {"t": "vocabulaire", "titre": "Vocabulaire clé", "ico": "📘", "matiere": "ESP",
+   "items": [
+    ["la ciudad", "la ville", "🏙️"],
+    ["la calle", "la rue", "🛣️"],
+    ["la plaza", "la place", "⛲"],
+    ["el parque", "le parc", "🌳"],
+    ["la tienda", "le magasin", "🏪"],
+    ["el colegio", "le collège", "🏫"]
+   ]},
+  {"t": "construction", "titre": "La structure", "ico": "⚙️",
+   "formule": "==Hay== + **nom**  =  il y a / il existe",
+   "exemples": [
+    ["**Hay** un parque.", "Il y a un parc."],
+    ["**No hay** tiendas.", "Il n’y a pas de magasins."]
+   ]},
+  {"t": "exemples", "titre": "Exemple en contexte", "ico": "🎬", "couleur": "vert",
+   "items": [
+    {"img": "@esp-ville", "phrase": "En mi ciudad ==hay== una plaza y un parque.",
+     "traduction": "Dans ma ville, il y a une place et un parc."}
+   ]},
+  {"t": "saut"},
+  {"t": "entrainement", "titre": "Je m’entraîne !", "ico": "🎯",
+   "items": [
+    {"titre": "Quiz", "sous": "10 questions", "ico": "▶️", "couleur": "violet"},
+    {"titre": "Cartes mémo", "sous": "", "ico": "🗂️", "couleur": "bleu"},
+    {"titre": "Prononciation", "sous": "répète", "ico": "🎤", "couleur": "rouge"},
+    {"titre": "Vrai ou faux", "sous": "5 phrases", "ico": "✅", "couleur": "orange"}
+   ]},
+  {"t": "oppose", "titre": "Grammaire : Hay / No hay", "ico": "🧩",
+   "items": [
+    {"forme": "oui", "texte": "==Hay== = il y a", "sous": "forme positive"},
+    {"forme": "non", "texte": "==No hay== = il n’y a pas", "sous": "forme négative"}
+   ]},
+  {"t": "exemples", "titre": "Exemples", "ico": "📅", "couleur": "bleu",
+   "items": [
+    {"phrase": "==Hay== una plaza.", "traduction": "Il y a une place."},
+    {"phrase": "==No hay== cine.", "traduction": "Il n’y a pas de cinéma."}
+   ]},
+  {"t": "retenir", "titre": "À retenir !", "ico": "🎯",
+   "items": [
+    "==Hay== s’utilise pour dire qu’il y a, qu’il existe.",
+    "==No hay== s’utilise pour dire qu’il n’y a pas.",
+    "On l’utilise avec ==un nom== : un parc, une école, etc."
+   ]},
+  {"t": "quiz", "titre": "Mini-défi", "ico": "🎮", "couleur": "violet",
+   "questions": [
+    {"q": "Comment dit-on « il y a un parc » ?", "o": ["Hay un parque.", "No hay un parque."], "r": 0,
+     "e": "« Hay » annonce ce qui existe."},
+    {"q": "« No hay cine » veut dire…", "o": ["Il y a un cinéma.", "Il n’y a pas de cinéma."], "r": 1,
+     "e": "« No hay » est la forme négative."},
+    {"q": "Que veut dire « la tienda » ?", "o": ["le magasin", "la rue", "le parc"], "r": 0,
+     "e": "la tienda, le magasin."}
+   ]}
+ ]
+}

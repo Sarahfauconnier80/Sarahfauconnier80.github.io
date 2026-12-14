@@ -1,0 +1,63 @@
+{
+ "titre": "L’urbanisation dans le monde",
+ "sous": "Géographie · Chapitre 3",
+ "matiere": "GEO",
+ "prototype": true,
+ "blocs": [
+  {"t": "entete", "titre": "L’urbanisation dans le monde", "sous": "Géographie · Chapitre 3",
+   "img": "@geo-entete", "large": true},
+  {"t": "essentiel", "titre": "L’essentiel", "ico": "💡", "couleur": "orange",
+   "texte": "La population mondiale vit de plus en plus en ville : c’est ==l’urbanisation==. Les villes grandissent et se transforment."},
+  {"t": "schema", "titre": "Une population de plus en plus urbaine", "ico": "🗺️", "couleur": "bleu",
+   "svg": "<img class=\"b-illu\" src=\"@geo-carte\" alt=\"Part de la population vivant en ville, par continent\">",
+   "legendes": [
+    "Amérique du Nord ≈ 82 %",
+    "Europe ≈ 75 %",
+    "Amérique du Sud ≈ 81 %",
+    "Asie ≈ 54 %",
+    "Afrique ≈ 44 %",
+    "Océanie ≈ 70 %"
+   ]},
+  {"t": "echelle", "titre": "Part de la population vivant en ville", "ico": "🎨",
+   "items": [
+    ["#F2584B", "75 % et plus"],
+    ["#F2994A", "de 60 à 74 %"],
+    ["#F2C94C", "de 45 à 59 %"],
+    ["#6FCF72", "moins de 45 %"]
+   ]},
+  {"t": "retenir", "titre": "À retenir", "ico": "📌",
+   "items": [
+    "Plus de la moitié des habitants du monde vit ==en ville== (≈ 56 %).",
+    "L’urbanisation est plus forte dans ==les pays développés==.",
+    "Elle progresse vite en ==Afrique== et en ==Asie==."
+   ]},
+  {"t": "saut"},
+  {"t": "colonnes", "titre": "Les effets de l’urbanisation", "ico": "⚙️",
+   "colonnes": [
+    {"titre": "Des avantages", "ico": "👍", "ton": "vert",
+     "items": ["Des emplois.", "Des services : écoles, hôpitaux.", "Des activités culturelles."]},
+    {"titre": "Des défis", "ico": "⚠️", "ton": "rouge",
+     "items": ["Des logements insuffisants.", "Des embouteillages.", "De la pollution.", "Des inégalités."]},
+    {"titre": "Des solutions", "ico": "🛠️", "ton": "bleu",
+     "items": ["Construire des villes plus durables.", "Développer les transports collectifs.", "Réduire la pollution."]}
+   ]},
+  {"t": "barres", "titre": "L’évolution mondiale", "ico": "📊", "unite": " %",
+   "items": [
+    ["1950", 30, "var(--violet)"],
+    ["Aujourd’hui", 56, "var(--orange)"]
+   ],
+   "legende": "Part de la population mondiale vivant en ville."},
+  {"t": "mots-cles", "titre": "Mots-clés", "ico": "📘",
+   "items": [
+    ["Urbanisation", "augmentation de la population qui vit en ville."],
+    ["Ville", "espace où la population est dense et les activités variées."],
+    ["Métropole", "très grande ville qui concentre des fonctions importantes : économie, transports, culture."]
+   ]},
+  {"t": "entrainement", "titre": "Je m’entraîne !", "ico": "🎯",
+   "items": [
+    {"titre": "Quiz", "sous": "10 questions", "ico": "▶️", "couleur": "violet"},
+    {"titre": "Cartes mémo", "sous": "mots-clés", "ico": "🗂️", "couleur": "bleu"},
+    {"titre": "Voir / Cacher", "sous": "les réponses", "ico": "👁️", "couleur": "orange"}
+   ]}
+ ]
+}
