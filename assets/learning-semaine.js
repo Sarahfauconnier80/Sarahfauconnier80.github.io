@@ -102,6 +102,21 @@ function schemaSemaine(id){
     +'<path stroke="#342950" fill="none" d="M56 3h168v24H56zM56 41h168v24H56zM98 3v24m42-24v24m42-24v24M77 41v24m21-24v24m21-24v24m21-24v24m21-24v24m21-24v24m21-24v24"/>'
     +'<g fill="#342950" font-size="15"><text x="4" y="20">3/4</text><text x="4" y="59">6/8</text></g></svg>'
     +'<figcaption>Deux barres de même longueur : 3 parts sur 4 et 6 parts sur 8 représentent la même quantité.</figcaption></figure>';
+  if(id==='svt-digestion')return '<figure class="lb-schema-semaine"><svg viewBox="0 0 288 250" width="288" height="250" role="img" aria-label="Le trajet des aliments, de la bouche a l anus">'
+    +'<path fill="none" stroke="#c9b8e8" stroke-width="13" stroke-linecap="round" d="M96 22v52"/>'
+    +'<path fill="#f0e6fb" stroke="#8a6cc4" stroke-width="2" d="M78 78h44c14 0 22 12 20 26-2 13-12 20-26 20H86c-10 0-16-8-15-18z"/>'
+    +'<path fill="none" stroke="#8a6cc4" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" d="M96 128c28 0 28 16 0 16s-28 16 0 16 28 16 0 16 28 16 0 16"/>'
+    +'<path fill="none" stroke="#6b46a8" stroke-width="11" stroke-linejoin="round" d="M66 118v86h74v-86"/>'
+    +'<path fill="none" stroke="#6b46a8" stroke-width="11" stroke-linecap="round" d="M66 204v22"/>'
+    +'<circle cx="96" cy="20" r="9" fill="#6b46a8"/>'
+    +'<g font-size="12" fill="#2e1a47">'
+    +'<text x="116" y="24">1 · la bouche</text>'
+    +'<text x="116" y="56">2 · l’œsophage</text>'
+    +'<text x="156" y="98">3 · l’estomac</text>'
+    +'<text x="150" y="150">4 · l’intestin grêle</text>'
+    +'<text x="150" y="196">5 · le gros intestin</text>'
+    +'<text x="86" y="232">6 · l’anus</text></g></svg>'
+    +'<figcaption>Les aliments descendent de la bouche à l’anus. Le foie et le pancréas ne sont pas traversés.</figcaption></figure>';
   if(id==='math-symetrie')return '<figure class="lb-schema-semaine"><svg width="288" height="69" viewBox="0 0 288 69" aria-hidden="true">'
     +'<path stroke="#7052a0" stroke-width="2" d="M46 51 242 17"/><g fill="#342950"><circle cx="46" cy="51" r="4"/><circle cx="144" cy="34" r="4"/><circle cx="242" cy="17" r="4"/>'
     +'<text x="33" y="36">A</text><text x="149" y="48">O</text><text x="249" y="22">A′</text></g></svg>'
@@ -129,7 +144,7 @@ function anneeSeuleSem(s){return /^\s*\d{4}\s*$/.test(txt(String(s||'')));}
 /* un repere dont la colonne de gauche n'est que des annees : un graphique en
    colonnes, l'enfant voit la courbe monter avant de lire les chiffres. */
 function colonnesSem(paires){
-  if(!paires.every(function(l){return anneeSeuleSem(l[0]);}))return '';
+  if(!paires.every(function(l){return anneeSeuleSem(l[0])&&quantiteSem(l[1]);}))return '';
   var pts=paires.map(function(l){return {an:txt(String(l[0])),v:valeurSem(l[1]),lib:txt(String(l[1]))};});
   if(pts.length<3||pts.some(function(p){return p.v===null;}))return '';
   var max=Math.max.apply(null,pts.map(function(p){return p.v;}));
@@ -143,7 +158,16 @@ function colonnesSem(paires){
 }
 /* des grandeurs du meme ordre : des barres. L'ecart maximum evite de
    comparer un millesime avec un nombre d'habitants. */
+/* une valeur n'est une quantite que si elle commence par un chiffre et tient
+   en peu de mots. « un graphique en courbe de l'ONU, 2023 » contient bien un
+   nombre, mais ce n'est pas une grandeur : en faire une barre a cote de
+   654 millions d'habitants ne veut rien dire. */
+function quantiteSem(v){
+  var t=txt(String(v||'')).trim();
+  return t.length<=20&&/^[\d-]/.test(t)&&valeurSem(t)!==null;
+}
 function barresSem(paires){
+  if(!paires.every(function(l){return quantiteSem(l[1]);}))return '';
   var pts=paires.map(function(l){return {lib:txt(String(l[0])),v:valeurSem(l[1]),val:txt(String(l[1]))};});
   if(pts.length<3||pts.length>10||pts.some(function(p){return p.v===null;}))return '';
   var vs=pts.map(function(p){return p.v;}),max=Math.max.apply(null,vs),min=Math.min.apply(null,vs);
@@ -625,7 +649,9 @@ function remplirCoursSem(zone,meta,d,cartes){
     }).join('')+'</div>';
   return pages;
 }
-function titrePageSem(pg){return pg&&pg[0]?txt(String(pg[0].titre||'')):'';}
+function titrePageSem(pg){
+  return pg&&pg[0]?txt(String(pg[0].titre||'')).replace(/\s*\(suite\)\s*$/,''):'';
+}
 function pagerSemaine(pages){
   if(pages.length<2)return '';
   return '<nav class="sem-nav">'
