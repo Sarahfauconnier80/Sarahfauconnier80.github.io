@@ -8,7 +8,7 @@ export default {
   nom:'vocabulaire',
   rendre:function(b){
     var l=(b.items||[]).map(function(it,i){
-      return '<li class="b-mot">'+vignette({emoji:it[2]})
+      return '<li class="b-mot">'+vignette(it[2] && /^(?:assets\/)/.test(it[2]) ? {img:it[2]} : {emoji:it[2]})
         +'<b class="b-source">'+stabilo(it[0])+'</b>'
         +'<span class="b-cible">'+stabilo(it[1])+'</span>'
         +'<button type="button" class="b-son" data-i="'+i+'" hidden aria-label="Écouter '+esc(it[0])+'">&#128266;</button></li>';

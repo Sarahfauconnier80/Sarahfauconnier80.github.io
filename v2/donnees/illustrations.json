@@ -1,6 +1,15 @@
 {
- "esp-avatar": "assets/esp-avatar.webp",
- "esp-ville": "assets/esp-ville.webp",
- "geo-entete": "assets/geo-entete.webp",
- "geo-carte": "assets/geo-carte.webp"
+  "esp-avatar": "assets/esp-avatar.webp",
+  "esp-ville": "assets/esp-ville.webp",
+  "geo-entete": "assets/geo-entete.webp",
+  "geo-carte": "assets/geo-carte.webp",
+  "kit-ville": "assets/brainer-kit/ville.svg",
+  "kit-rue": "assets/brainer-kit/rue.svg",
+  "kit-place": "assets/brainer-kit/place.svg",
+  "kit-parc": "assets/brainer-kit/parc.svg",
+  "kit-magasin": "assets/brainer-kit/magasin.svg",
+  "kit-college": "assets/brainer-kit/college.svg",
+  "kit-bus": "assets/brainer-kit/bus.svg",
+  "kit-campagne": "assets/brainer-kit/campagne.svg",
+  "kit-energie": "assets/brainer-kit/energie.svg"
 }
