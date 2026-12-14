@@ -202,6 +202,64 @@ function tendanceSem(s){
   if(/\b(stagne|faible|ralentit|nulle|lentement)\b/i.test(t))return '<i class="sem-t flat">→</i>';
   return '';
 }
+/* --- Ce qui aide vraiment a retenir -------------------------------------
+   Un encadre de couleur avec du texte dedans reste du texte. Trois choses
+   font la difference pour un enfant qui memorise mal : un repere visuel
+   propre a la fiche, le mot important qui saute aux yeux dans la phrase, et
+   le moyen mnemotechnique mis en avant au lieu d'etre enterre dans le cours.
+*/
+function banniereSem(meta,d){
+  var m=(typeof MATIERES_IVOIRE!=='undefined'&&MATIERES_IVOIRE[meta.matiere])||null;
+  return '<div class="sem-banniere">'
+    +(m&&typeof imageIvoire==='function'?imageIvoire(m[0],'sem-art'):'')
+    +'<div><b>'+esc(d.titre)+'</b>'
+    +(d.sous?'<em>'+esc(d.sous)+'</em>':'')+'</div></div>';
+}
+/* les moyens mnemotechniques : c'est exactement ce qu'on veut retenir, et ils
+   n'apparaissaient nulle part dans la revision. */
+function memosSem(memos){
+  return '<div class="sem-memos">'+memos.map(function(m){
+    var t=Array.isArray(m)?String(m[0]||''):'',
+        c=Array.isArray(m)?String(m[1]||''):String(m);
+    return '<div class="sem-memo">'+(t?'<b>'+t+'</b>':'')+'<span>'+c+'</span></div>';
+  }).join('')+'</div>';
+}
+/* un piege se retient mieux en deux temps : l'erreur, puis la bonne reponse.
+   La premiere phrase dit ce qu'il ne faut pas faire, la suite corrige. */
+function piegesSem(pieges){
+  return '<div class="sem-pieges">'+pieges.map(function(p){
+    var s=String(p), i=s.indexOf('. ');
+    var err=i>0?s.slice(0,i+1):s, fix=i>0?s.slice(i+2):'';
+    return '<div class="sem-piege"><p class="sem-err"><i>✗</i><span>'+err+'</span></p>'
+      +(fix?'<p class="sem-fix"><i>✓</i><span>'+fix+'</span></p>':'')+'</div>';
+  }).join('')+'</div>';
+}
+/* le mot de la lecon surligne dans la phrase : une seule fois par encadre,
+   sinon tout est surligne et plus rien ne ressort. Jamais a l'interieur d'une
+   balise, sinon on casse le HTML de la fiche. */
+function echapperReSem(t){return t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');}
+function motsClesSem(d,matiere){
+  if(LANGUES_SEMAINE[matiere])return [];
+  return (d.lexique||[]).map(function(x){return typeof x[0]==='string'?x[0]:'';})
+    .filter(function(t){return t.length>=5&&t.length<=28;}).slice(0,10)
+    .sort(function(a,b){return b.length-a.length;});
+}
+function surlignerSem(html,mots){
+  if(!mots.length||!html)return html;
+  var vus={};
+  return html.split(/(<[^>]*>)/).map(function(bout,i){
+    if(i%2)return bout;
+    mots.forEach(function(mot){
+      if(vus[mot])return;
+      var re=new RegExp('(^|[^\\wÀ-ÿ])('+echapperReSem(mot)+')([^\\wÀ-ÿ]|$)','i');
+      if(re.test(bout)){
+        vus[mot]=1;
+        bout=bout.replace(re,'$1<mark class="sem-cle">$2</mark>$3');
+      }
+    });
+    return bout;
+  }).join('');
+}
 var CSS_SEM='.sem-pages{display:flex;align-items:flex-start;overflow-x:auto;scroll-snap-type:x mandatory;'
  +'-webkit-overflow-scrolling:touch;scrollbar-width:none;margin:0 0 10px}'
  +'.sem-pages::-webkit-scrollbar{display:none}'
@@ -240,6 +298,22 @@ var CSS_SEM='.sem-pages{display:flex;align-items:flex-start;overflow-x:auto;scro
  +'.sem-egal{display:inline-flex;align-items:center;gap:6px}'
  +'.sem-t{font-style:normal;font-weight:700;margin-right:5px}'
  +'.sem-t.up{color:#1f8a5b}.sem-t.down{color:#c0392b}.sem-t.flat{color:#b8860b}'
+ +'.sem-banniere{display:flex;align-items:center;gap:12px;background:#f3eefc;border-radius:16px;padding:10px 14px;margin:0 0 12px}'
+ +'.sem-banniere img.sem-art{width:54px;height:54px;flex:0 0 54px;object-fit:contain}'
+ +'.sem-banniere b{display:block;color:#4b2e83;font-size:1.05em;line-height:1.25}'
+ +'.sem-banniere em{display:block;font-style:normal;color:#5c5470;font-size:.82em;margin-top:2px}'
+ +'.sem-memos{display:flex;flex-direction:column;gap:8px}'
+ +'.sem-memo{background:#fff;border-left:5px solid #7e57c2;border-radius:10px;padding:8px 11px}'
+ +'.sem-memo b{display:block;color:#5b3e96;font-size:.95em;margin-bottom:2px}'
+ +'.sem-memo span{display:block;color:#2e1a47;font-size:.88em;line-height:1.4}'
+ +'.sem-pieges{display:flex;flex-direction:column;gap:9px}'
+ +'.sem-piege{background:#fff;border-radius:10px;padding:8px 11px}'
+ +'.sem-piege p{display:flex;gap:7px;margin:0;font-size:.88em;line-height:1.4}'
+ +'.sem-piege p+p{margin-top:4px}'
+ +'.sem-piege i{font-style:normal;font-weight:700;flex:0 0 auto}'
+ +'.sem-err i{color:#c0392b}.sem-err span{color:#7b3030}'
+ +'.sem-fix i{color:#1f8a5b}.sem-fix span{color:#1d5c40}'
+ +'mark.sem-cle{background:#e4d8fa;color:#3d2466;border-radius:5px;padding:1px 3px;margin:0 -2px;font-weight:700}'
  +'@media print{.sem-pages{display:block;overflow:visible}section.sem-page{min-width:0}.sem-nav{display:none}}';
 function cssSemaine(){
   if(document.getElementById('semCss'))return;
@@ -281,13 +355,69 @@ function carteHtmlSem(c){
   return '<div class="sem-carte"><h2 class="sem-h">'+esc(c.titre)+'</h2>'
     +panneauLearningB(c.ton,c.ico+' '+esc(c.role||'À retenir'),c.corps)+'</div>';
 }
-function pagesMesureesSem(cartes,hauteurs,dispo){
-  var pages=[],cur=null,h=0;
+/* Remplir chaque page au maximum avant de passer a la suivante laisse la
+   derniere a moitie vide : six encadres sur une page, un seul sur la
+   suivante. On cherche donc le decoupage qui laisse le moins de vide sur
+   l'ensemble, en gardant l'ordre du cours. Le cout d'une page est le carre
+   du vide restant ; la penalite fixe evite de multiplier les pages pour
+   gagner quelques pixels. */
+function decouperSem(hauteurs,dispo,fin,debut){
+  /* la derniere page porte « Je me teste » et « Je consolide » : il faut leur
+     garder la place, sinon elle est la seule a deborder. */
+  var n=hauteurs.length, INF=Infinity, P=dispo*dispo*0.25;
+  var best=[0], prev=[0], i, j;
+  for(i=1;i<=n;i++){best[i]=INF;prev[i]=0;}
+  for(i=0;i<n;i++){
+    if(best[i]===INF)continue;
+    var h=0;
+    for(j=i;j<n;j++){
+      h+=hauteurs[j];
+      /* la premiere page porte la banniere du chapitre, la derniere les deux
+         boutons : ni l'une ni l'autre n'a toute la hauteur pour ses encadres. */
+      var cap=dispo;
+      if(i===0)cap-=(debut||0);
+      if(j+1===n)cap-=(fin||0);
+      cap=Math.max(200,cap);
+      var trop=h>cap;
+      if(trop&&j>i)break;
+      var reste=trop?0:cap-h;
+      var v=best[i]+reste*reste+P;
+      if(v<best[j+1]){best[j+1]=v;prev[j+1]=i;}
+    }
+  }
+  var coupes=[], k=n;
+  while(k>0){coupes.unshift([prev[k],k]);k=prev[k];}
+  return coupes;
+}
+/* Une carte plus haute que l'ecran ne peut pas tenir, et la faire defiler
+   verticalement est exactement ce qu'on ne veut pas. Les cartes faites d'une
+   liste (les astuces, les pieges, le vocabulaire) savent donc se couper en
+   deux, la suite reprenant sous le meme titre. */
+function clonerCarteSem(c,items,titre){
+  var n={},k;
+  for(k in c)if(Object.prototype.hasOwnProperty.call(c,k))n[k]=c[k];
+  n.items=items; n.titre=titre;
+  n.corps=surlignerSem(c.rendu(items),c.cles||[]);
+  return n;
+}
+function fendreSem(cartes,hauteurs,dispo,fin){
+  var out=[], change=false, der=cartes.length-1;
   cartes.forEach(function(c,i){
-    if(!cur||(h+hauteurs[i]>dispo&&h>0)){cur=[];pages.push(cur);h=0;}
-    cur.push(c);h+=hauteurs[i];
+    /* la derniere carte partage sa page avec les deux boutons de fin : elle a
+       d'autant moins de place. */
+    var plafond=i===der?Math.max(200,dispo-(fin||0)):dispo;
+    if(hauteurs[i]>plafond&&typeof c.rendu==='function'&&c.items&&c.items.length>1){
+      var m=Math.ceil(c.items.length/2);
+      out.push(clonerCarteSem(c,c.items.slice(0,m),c.titre));
+      out.push(clonerCarteSem(c,c.items.slice(m),c.titre+' (suite)'));
+      change=true;
+    }else out.push(c);
   });
-  return pages.length?pages:[[]];
+  return change?out:null;
+}
+function pagesMesureesSem(cartes,hauteurs,dispo,fin,debut){
+  if(!cartes.length)return [[]];
+  return decouperSem(hauteurs,dispo,fin,debut).map(function(c){return cartes.slice(c[0],c[1]);});
 }
 function finPageSem(meta,d){
   return bLearning('Je me teste →','test')+bLearning('Je consolide','rappel','quiet')
@@ -315,35 +445,58 @@ function remplirCoursSem(zone,meta,d,cartes){
   var nav=zone.querySelector('.sem-nav');
   var hautBande=nav?nav.getBoundingClientRect().bottom
                    :zone.getBoundingClientRect().top;
-  var dispo=Math.max(300,window.innerHeight-hautBande-26);
+  var dispo=Math.max(300,window.innerHeight-hautBande-44);
+  /* la hauteur reelle des deux boutons de fin, mesuree une fois. */
+  zone.insertAdjacentHTML('beforeend','<div class="sem-mesure" id="semFin" style="width:'+large+'px">'
+    +finPageSem(meta,d)+'</div><div class="sem-mesure" id="semDeb" style="width:'+large+'px">'
+    +banniereSem(meta,d)+schemaSemaine(meta.id)+'</div>');
+  var zf=zone.querySelector('#semFin'), finHaut=zf?zf.offsetHeight+14:150;
+  var zd=zone.querySelector('#semDeb'), debutHaut=zd?zd.offsetHeight+12:90;
+  if(zf)zf.parentNode.removeChild(zf);
+  if(zd)zd.parentNode.removeChild(zd);
   function rendre(pages){
     zone.innerHTML=pagerSemaine(pages)+'<div class="sem-pages" id="semPages">'
       +pages.map(function(pg,i){
         return '<section class="sem-page" aria-label="Page '+(i+1)+' sur '+pages.length+'">'
-          +(i===0?schemaSemaine(meta.id):'')
+          +(i===0?banniereSem(meta,d)+schemaSemaine(meta.id):'')
           +pg.map(carteHtmlSem).join('')
           +(i===pages.length-1?finPageSem(meta,d):'')+'</section>';
       }).join('')+'</div>';
   }
-  /* La mesure hors ecran reste une estimation. On rend pour de vrai, on
-     regarde ce qui depasse, et on fait glisser le dernier encadre d'une page
-     trop pleine sur la suivante, jusqu'a ce que plus rien ne deborde. Les
-     deux boutons de fin comptent dans la derniere page. */
-  var pages=pagesMesureesSem(cartes,hauteurs,dispo);
-  for(var tour=0;tour<8;tour++){
-    rendre(pages);
-    var secs=zone.querySelectorAll('.sem-page'), bouge=false, neuf=[];
-    for(var i=0;i<pages.length;i++){
-      var pg=pages[i].slice();
-      if(secs[i]&&secs[i].scrollHeight>dispo&&pg.length>1){
-        var c=pg.pop(); neuf.push(pg); bouge=true;
-        if(i+1<pages.length)pages[i+1]=[c].concat(pages[i+1]); else neuf.push([c]);
-      }else neuf.push(pg);
-    }
-    pages=neuf;
-    if(!bouge)break;
-  }
+  /* La mesure hors ecran reste une estimation : elle sous-estime de un ou
+     deux pour cent, ce qui suffit a faire deborder une page. On rend donc
+     pour de vrai, on relit la hauteur de chaque encadre, et on recalcule le
+     decoupage entier avec ces hauteurs. Si une page deborde encore, on
+     reserre la marge et on recommence : deplacer seulement l'encadre fautif
+     reporterait le probleme sur la page suivante, de proche en proche. */
+  var pages=pagesMesureesSem(cartes,hauteurs,dispo,finHaut,debutHaut);
   rendre(pages);
+  var vraies=[].slice.call(zone.querySelectorAll('.sem-carte')).map(function(el){
+    return el.offsetHeight+12;
+  });
+  if(vraies.length===cartes.length){
+    var fendues=fendreSem(cartes,vraies,dispo,finHaut);
+    if(fendues){
+      cartes=fendues;
+      pages=pagesMesureesSem(cartes,hauteurs,dispo,finHaut,debutHaut);
+      rendre(pages);
+      vraies=[].slice.call(zone.querySelectorAll('.sem-carte')).map(function(el){
+        return el.offsetHeight+12;
+      });
+    }
+  }
+  if(vraies.length===cartes.length)for(var marge=0;marge<=70;marge+=14){
+    pages=pagesMesureesSem(cartes,vraies,dispo-marge,finHaut,debutHaut);
+    rendre(pages);
+    var reelles=[].slice.call(zone.querySelectorAll('.sem-carte')).map(function(el){
+      return el.offsetHeight+12;
+    });
+    if(reelles.length===cartes.length)vraies=reelles;
+    var secs=zone.querySelectorAll('.sem-page'), deborde=false;
+    for(var i=0;i<secs.length;i++)
+      if(secs[i].scrollHeight>dispo&&pages[i]&&pages[i].length>1)deborde=true;
+    if(!deborde)break;
+  }
   return pages;
 }
 function titrePageSem(pg){return pg&&pg[0]?txt(String(pg[0].titre||'')):'';}
@@ -440,7 +593,7 @@ function cartesSemaine(meta,d){
   /* plus de plafond serre : trois encadres, puis six, laissaient de cote la
      moitie d'un gros chapitre, et c'est justement ce qui tombe a
      l'evaluation. Les pages se remplissent, douze encadres tiennent. */
-  blocs.slice(0,12).forEach(function(b){
+  blocs.slice(0,14).forEach(function(b){
     cartes.push({titre:b.titre,role:ROLE_REPERE[b.nat]||'À retenir',ton:TON_REPERE[b.nat]||'essential',ico:ICO_REPERE[b.nat]||'📌',corps:b.corps});
   });
   var TITRE_LIGNES={date:'Les dates et les chiffres',verbe:'Les verbes',
@@ -461,14 +614,24 @@ function cartesSemaine(meta,d){
   var mots=(d.lexique||[]).filter(function(x){return typeof x[0]==='string'&&typeof x[1]==='string';});
   if(!mots.length)(d.vocab||[]).forEach(function(g){(g&&g[2]||[]).forEach(function(m){mots.push(m);});});
   if(mots.length)cartes.push({titre:'Les mots à connaître',role:'Je dois les savoir',ton:'definition',ico:'🔤',
-    corps:tableSemaine(mots.slice(0,8))});
+    items:mots.slice(0,8),rendu:tableSemaine,corps:tableSemaine(mots.slice(0,8))});
+
+  var memos=(d.memos||[]).slice(0,5);
+  if(memos.length)cartes.push({titre:'Pour s’en souvenir',role:'Les astuces',ton:'memory',ico:'🧠',
+    items:memos,rendu:memosSem,corps:memosSem(memos)});
 
   var pieges=(d.pieges||[]).slice(0,4);
-  if(pieges.length)cartes.push({titre:'Les pièges',role:'Attention',ton:'warning',ico:'⚠️',corps:listeSemaine(pieges)});
+  if(pieges.length)cartes.push({titre:'Les pièges',role:'Attention',ton:'warning',ico:'⚠️',
+    items:pieges,rendu:piegesSem,corps:piegesSem(pieges)});
 
   if(!cartes.length)cartes.push({titre:'À retenir',ton:'essential',ico:'💡',
     corps:resumeSourceLearning(meta,d).map(function(x){return '<p>'+esc(x)+'</p>';}).join('')});
-  cartes.forEach(function(c){c.poids=poidsCarteSem(c);});
+  var cles=motsClesSem(d,meta.matiere);
+  cartes.forEach(function(c){
+    c.cles=c.titre==='Les mots à connaître'?[]:cles;
+    c.corps=surlignerSem(c.corps,c.cles);
+    c.poids=poidsCarteSem(c);
+  });
   return cartes;
 }
 function vueRevisionSemaine(meta,d,partie,depuisQuiz){
