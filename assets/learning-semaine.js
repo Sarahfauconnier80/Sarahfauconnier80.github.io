@@ -440,37 +440,57 @@ function carteHtmlSem(c){
    du vide restant ; la penalite fixe evite de multiplier les pages pour
    gagner quelques pixels. */
 function decouperSem(hauteurs,dispo,fin,debut){
-  /* la derniere page porte « Je me teste » et « Je consolide » : il faut leur
-     garder la place, sinon elle est la seule a deborder. */
-  var n=hauteurs.length, INF=Infinity, P=dispo*dispo*0.25;
-  var best=[0], prev=[0], i, j;
-  for(i=1;i<=n;i++){best[i]=INF;prev[i]=0;}
+  /* On remplit chaque page au maximum, dans l'ordre du cours. Un encadre plus
+     haut qu'une page part seul : mieux vaut une page qui ne se remplit pas
+     qu'une page qui deborde. */
+  var n=hauteurs.length, pages=[], deb=0, h=0, i;
+  function cap(premiere,derniere){
+    return Math.max(200,dispo-(premiere?debut||0:0)-(derniere?fin||0:0));
+  }
   for(i=0;i<n;i++){
-    if(best[i]===INF)continue;
-    var h=0;
-    for(j=i;j<n;j++){
-      h+=hauteurs[j];
-      /* la premiere page porte la banniere du chapitre, la derniere les deux
-         boutons : ni l'une ni l'autre n'a toute la hauteur pour ses encadres. */
-      var cap=dispo;
-      if(i===0)cap-=(debut||0);
-      if(j+1===n)cap-=(fin||0);
-      cap=Math.max(200,cap);
-      var trop=h>cap;
-      if(trop&&j>i)break;
-      var reste=trop?0:cap-h;
-      var v=best[i]+reste*reste+P;
-      if(v<best[j+1]){best[j+1]=v;prev[j+1]=i;}
+    if(i>deb&&h+hauteurs[i]>cap(deb===0,i===n-1)){pages.push([deb,i]);deb=i;h=0;}
+    h+=hauteurs[i];
+  }
+  pages.push([deb,n]);
+  /* une derniere page presque vide se rattrape en lui passant un encadre. */
+  if(pages.length>1){
+    var der=pages[pages.length-1], av=pages[pages.length-2];
+    var hDer=0;for(i=der[0];i<der[1];i++)hDer+=hauteurs[i];
+    var bouge=hauteurs[av[1]-1];
+    if(av[1]-av[0]>=2&&hDer<cap(false,true)*0.45&&hDer+bouge<=cap(false,true)){
+      av[1]--;der[0]--;
     }
   }
-  var coupes=[], k=n;
-  while(k>0){coupes.unshift([prev[k],k]);k=prev[k];}
-  return coupes;
+  return pages;
 }
 /* Une carte plus haute que l'ecran ne peut pas tenir, et la faire defiler
    verticalement est exactement ce qu'on ne veut pas. Les cartes faites d'une
    liste (les astuces, les pieges, le vocabulaire) savent donc se couper en
    deux, la suite reprenant sous le meme titre. */
+function comblerSem(cartes,hauteurs,pages,dispo,fin,debut){
+  var out=[], change=false, n=cartes.length, pris={};
+  pages.forEach(function(pg,ip){
+    if(ip===pages.length-1)return;
+    var cap=Math.max(200,dispo-(ip===0?(debut||0):0));
+    var h=0,i;for(i=pg[0];i<pg[1];i++)h+=hauteurs[i];
+    var trou=cap-h;
+    if(trou<cap*0.22)return;
+    var j=pg[1];
+    var c=cartes[j];
+    if(!c||typeof c.rendu!=='function'||!c.items||c.items.length<4)return;
+    var parLigne=hauteurs[j]/c.items.length;
+    var k=Math.floor((trou-46)/parLigne);
+    if(k<2||c.items.length-k<2)return;
+    pris[j]=k; change=true;
+  });
+  if(!change)return null;
+  cartes.forEach(function(c,i){
+    if(pris[i]===undefined)return out.push(c);
+    out.push(clonerCarteSem(c,c.items.slice(0,pris[i]),c.titre));
+    out.push(clonerCarteSem(c,c.items.slice(pris[i]),c.titre+' (suite)'));
+  });
+  return out;
+}
 function clonerCarteSem(c,items,titre){
   var n={},k;
   for(k in c)if(Object.prototype.hasOwnProperty.call(c,k))n[k]=c[k];
@@ -478,16 +498,23 @@ function clonerCarteSem(c,items,titre){
   n.corps=surlignerSem(c.rendu(items),c.cles||[]);
   return n;
 }
-function fendreSem(cartes,hauteurs,dispo,fin){
+function fendreSem(cartes,hauteurs,dispo,fin,debut){
   var out=[], change=false, der=cartes.length-1;
   cartes.forEach(function(c,i){
     /* la derniere carte partage sa page avec les deux boutons de fin : elle a
        d'autant moins de place. */
-    var plafond=i===der?Math.max(200,dispo-(fin||0)):dispo;
-    if(hauteurs[i]>plafond&&typeof c.rendu==='function'&&c.items&&c.items.length>1){
-      var m=Math.ceil(c.items.length/2);
-      out.push(clonerCarteSem(c,c.items.slice(0,m),c.titre));
-      out.push(clonerCarteSem(c,c.items.slice(m),c.titre+' (suite)'));
+    var plafond=Math.max(200,dispo-(i===der?(fin||0):0)-(i===0?(debut||0):0));
+    /* Un encadre trop haut ne tient avec aucun voisin : il part seul sur sa
+       page et laisse un grand vide dessous. On ne coupe donc plus seulement
+       ce qui depasse une page entiere, mais tout ce qui depasse un tiers,
+       en autant de morceaux qu'il faut, pour que les pages se remplissent. */
+    var cible=Math.min(plafond,Math.max(180,Math.round(dispo*0.34)));
+    if(hauteurs[i]>cible&&typeof c.rendu==='function'&&c.items&&c.items.length>1){
+      var morceaux=Math.max(2,Math.min(Math.max(2,Math.floor(c.items.length/2)),
+                                       Math.ceil(hauteurs[i]/cible)));
+      var par=Math.ceil(c.items.length/morceaux);
+      for(var j=0;j<c.items.length;j+=par)
+        out.push(clonerCarteSem(c,c.items.slice(j,j+par),j?c.titre+' (suite)':c.titre));
       change=true;
     }else out.push(c);
   });
@@ -507,74 +534,57 @@ function finPageSem(meta,d){
 function remplirCoursSem(zone,meta,d,cartes){
   if(!zone)return [];
   var large=zone.clientWidth||360;
+  /* UNE seule mesure, a la vraie largeur et dans une vraie page : banniere,
+     encadres et boutons de fin. Les mesures en deux temps se contredisaient
+     d'un rendu a l'autre, et c'est ce qui laissait une page au tiers pleine
+     et une autre qui deborde. */
   zone.innerHTML=pagerSemaine([1,2])
-    +'<div class="sem-mesure" id="semMesure" style="width:'+large+'px">'
-    +cartes.map(carteHtmlSem).join('')+'</div>';
+    +'<div class="sem-pages"><section class="sem-page sem-mesure" id="semMesure" style="width:'+large+'px">'
+    +'<div id="semDeb">'+banniereSem(meta,d)+schemaSemaine(meta.id)+'</div>'
+    +cartes.map(carteHtmlSem).join('')
+    +'<div id="semFin">'+finPageSem(meta,d)+'</div></section></div>';
   var mes=zone.querySelector('#semMesure');
-  /* on mesure l'ecart entre deux encadres, pas leur hauteur propre : les
-     marges se fondent dans celle du voisin et manqueraient a l'appel. */
-  var els=[].slice.call(mes.children);
-  var hauteurs=els.map(function(el,i){
-    return (i+1<els.length?els[i+1].offsetTop:mes.offsetHeight)-el.offsetTop;
-  });
-  /* la hauteur utile se compte sous la barre de navigation, pas depuis le
-     haut du document : le conteneur de mesure est hors flux, son sommet est
-     celui de la page et aurait donne deux cents pixels de trop. */
-  var nav=zone.querySelector('.sem-nav');
-  var hautBande=nav?nav.getBoundingClientRect().bottom
-                   :zone.getBoundingClientRect().top;
-  var dispo=Math.max(300,window.innerHeight-hautBande-44);
-  /* la hauteur reelle des deux boutons de fin, mesuree une fois. */
-  zone.insertAdjacentHTML('beforeend','<div class="sem-mesure" id="semFin" style="width:'+large+'px">'
-    +finPageSem(meta,d)+'</div><div class="sem-mesure" id="semDeb" style="width:'+large+'px">'
-    +banniereSem(meta,d)+schemaSemaine(meta.id)+'</div>');
-  var zf=zone.querySelector('#semFin'), finHaut=zf?zf.offsetHeight+14:150;
-  var zd=zone.querySelector('#semDeb'), debutHaut=zd?zd.offsetHeight+12:90;
-  if(zf)zf.parentNode.removeChild(zf);
-  if(zd)zd.parentNode.removeChild(zd);
-  function rendre(pages){
-    zone.innerHTML=pagerSemaine(pages)+'<div class="sem-pages" id="semPages">'
-      +pages.map(function(pg,i){
-        return '<section class="sem-page" aria-label="Page '+(i+1)+' sur '+pages.length+'">'
-          +(i===0?banniereSem(meta,d)+schemaSemaine(meta.id):'')
-          +pg.map(carteHtmlSem).join('')
-          +(i===pages.length-1?finPageSem(meta,d):'')+'</section>';
-      }).join('')+'</div>';
+  var deb=zone.querySelector('#semDeb'), fi=zone.querySelector('#semFin');
+  var debutHaut=deb?deb.offsetHeight+12:100, finHaut=fi?fi.offsetHeight+14:150;
+  function mesurer(){
+    return [].slice.call(mes.children).filter(function(el){
+      return el.className.indexOf('sem-carte')>=0;
+    }).map(function(el){return el.offsetHeight+12;});
   }
-  /* La mesure hors ecran reste une estimation : elle sous-estime de un ou
-     deux pour cent, ce qui suffit a faire deborder une page. On rend donc
-     pour de vrai, on relit la hauteur de chaque encadre, et on recalcule le
-     decoupage entier avec ces hauteurs. Si une page deborde encore, on
-     reserre la marge et on recommence : deplacer seulement l'encadre fautif
-     reporterait le probleme sur la page suivante, de proche en proche. */
-  var pages=pagesMesureesSem(cartes,hauteurs,dispo,finHaut,debutHaut);
-  rendre(pages);
-  var vraies=[].slice.call(zone.querySelectorAll('.sem-carte')).map(function(el){
-    return el.offsetHeight+12;
-  });
-  if(vraies.length===cartes.length){
-    var fendues=fendreSem(cartes,vraies,dispo,finHaut);
+  var hauteurs=mesurer();
+  var nav=zone.querySelector('.sem-nav');
+  var hautBande=nav?nav.getBoundingClientRect().bottom:zone.getBoundingClientRect().top;
+  /* la page a ses propres marges interieures : si on ne les retire pas, une
+     page calculee pleine deborde de vingt a trente pixels a l'ecran. */
+  var st=window.getComputedStyle?window.getComputedStyle(mes):null;
+  var marges=st?(parseFloat(st.paddingTop)||0)+(parseFloat(st.paddingBottom)||0):24;
+  var dispo=Math.max(300,window.innerHeight-hautBande-44-marges);
+  if(hauteurs.length===cartes.length){
+    var fendues=fendreSem(cartes,hauteurs,dispo,finHaut,debutHaut);
     if(fendues){
       cartes=fendues;
-      pages=pagesMesureesSem(cartes,hauteurs,dispo,finHaut,debutHaut);
-      rendre(pages);
-      vraies=[].slice.call(zone.querySelectorAll('.sem-carte')).map(function(el){
-        return el.offsetHeight+12;
-      });
+      mes.innerHTML=cartes.map(carteHtmlSem).join('');
+      hauteurs=mesurer();
     }
   }
-  if(vraies.length===cartes.length)for(var marge=0;marge<=70;marge+=14){
-    pages=pagesMesureesSem(cartes,vraies,dispo-marge,finHaut,debutHaut);
-    rendre(pages);
-    var reelles=[].slice.call(zone.querySelectorAll('.sem-carte')).map(function(el){
-      return el.offsetHeight+12;
-    });
-    if(reelles.length===cartes.length)vraies=reelles;
-    var secs=zone.querySelectorAll('.sem-page'), deborde=false;
-    for(var i=0;i<secs.length;i++)
-      if(secs[i].scrollHeight>dispo&&pages[i]&&pages[i].length>1)deborde=true;
-    if(!deborde)break;
+  var pages=pagesMesureesSem(cartes,hauteurs,dispo,finHaut,debutHaut);
+  /* Un trou d'un tiers de page vient toujours du meme cas : l'encadre suivant
+     est trop haut pour entrer en entier. On lui prend alors le nombre de
+     lignes qui tiennent, le reste passe a la page d'apres. */
+  var comble=comblerSem(cartes,hauteurs,pages,dispo,finHaut,debutHaut);
+  if(comble){
+    cartes=comble;
+    mes.innerHTML=cartes.map(carteHtmlSem).join('');
+    hauteurs=mesurer();
+    pages=pagesMesureesSem(cartes,hauteurs,dispo,finHaut,debutHaut);
   }
+  zone.innerHTML=pagerSemaine(pages)+'<div class="sem-pages" id="semPages">'
+    +pages.map(function(pg,i){
+      return '<section class="sem-page" aria-label="Page '+(i+1)+' sur '+pages.length+'">'
+        +(i===0?banniereSem(meta,d)+schemaSemaine(meta.id):'')
+        +pg.map(carteHtmlSem).join('')
+        +(i===pages.length-1?finPageSem(meta,d):'')+'</section>';
+    }).join('')+'</div>';
   return pages;
 }
 function titrePageSem(pg){return pg&&pg[0]?txt(String(pg[0].titre||'')):'';}
@@ -651,6 +661,22 @@ function tableSemaine(paires){
 function listeSemaine(items){
   return '<ul class="liste">'+items.map(function(i){return '<li>'+i+'</li>';}).join('')+'</ul>';
 }
+/* Un tableau, une frise, une suite d'etapes se coupent sans dommage. Un
+   graphique en barres ou en colonnes, non : les barres sont a l'echelle du
+   groupe, et deux moities donneraient deux echelles differentes, donc une
+   comparaison fausse. */
+function secableSem(paires,titre){
+  if(!paires||paires.length<3)return false;
+  if(barresSem(paires)||colonnesSem(paires))return false;
+  return schemaRepereSem(paires,titre)?paires.length>=5:true;
+}
+/* le rendu d'un tableau coupe en morceaux : la remarque du bas ne suit que le
+   premier morceau, sinon elle se repeterait a chaque page. */
+function renduPairesSem(titre,premiere,note){
+  return function(items){
+    return avecSchemaSem(items,titre)+(note&&items[0]===premiere?note:'');
+  };
+}
 function cartesSemaine(meta,d){
   var cartes=[];
   var ess=typeof d.essentiel==='string'?d.essentiel:'';
@@ -664,7 +690,8 @@ function cartesSemaine(meta,d){
   (d.reperes||[]).forEach(function(r){
     if(!r||!r[0])return;
     var nat=r[4]||'regle';
-    if(Array.isArray(r[1]))blocs.push({titre:r[0],nat:nat,
+    if(Array.isArray(r[1]))blocs.push({titre:r[0],nat:nat,paires:r[1],
+      note:r[2]?'<p class="muted">'+r[2]+'</p>':'',
       corps:avecSchemaSem(r[1],r[0])+(r[2]?'<p class="muted">'+r[2]+'</p>':'')});
     else (lignes[nat]=lignes[nat]||[]).push([r[0],r[1]||'']);
   });
@@ -672,15 +699,25 @@ function cartesSemaine(meta,d){
      moitie d'un gros chapitre, et c'est justement ce qui tombe a
      l'evaluation. Les pages se remplissent, douze encadres tiennent. */
   blocs.slice(0,14).forEach(function(b){
-    cartes.push({titre:b.titre,role:ROLE_REPERE[b.nat]||'À retenir',ton:TON_REPERE[b.nat]||'essential',ico:ICO_REPERE[b.nat]||'📌',corps:b.corps});
+    var c={titre:b.titre,role:ROLE_REPERE[b.nat]||'À retenir',ton:TON_REPERE[b.nat]||'essential',ico:ICO_REPERE[b.nat]||'📌',corps:b.corps};
+    /* Un tableau de dix lignes tient rarement avec un voisin : il part seul et
+       laisse la moitie de la page en blanc. On le rend donc coupable en
+       morceaux. Un schema, lui, ne se coupe jamais en deux. */
+    if(secableSem(b.paires,b.titre))
+      {c.items=b.paires;c.rendu=renduPairesSem(b.titre,b.paires[0],b.note);}
+    cartes.push(c);
   });
   var TITRE_LIGNES={date:'Les dates et les chiffres',verbe:'Les verbes',
                     reciter:'À réciter par cœur',regle:'Les repères clés'};
   ['date','verbe','reciter','regle'].forEach(function(nat){
     var ls=lignes[nat];
     if(!ls||!ls.length||cartes.length>=14)return;
-    cartes.push({titre:TITRE_LIGNES[nat],role:ROLE_REPERE[nat]||'À retenir',ton:TON_REPERE[nat]||'essential',ico:ICO_REPERE[nat]||'📌',
-      corps:avecSchemaSem(ls.slice(0,8),TITRE_LIGNES[nat])+(ls.length>8?'<p class="muted">Les autres sont dans le cours détaillé.</p>':'')});
+    var pr=ls.slice(0,8), nte=ls.length>8?'<p class="muted">Les autres sont dans le cours détaillé.</p>':'';
+    var cl={titre:TITRE_LIGNES[nat],role:ROLE_REPERE[nat]||'À retenir',ton:TON_REPERE[nat]||'essential',ico:ICO_REPERE[nat]||'📌',
+      corps:avecSchemaSem(pr,TITRE_LIGNES[nat])+nte};
+    if(secableSem(pr,TITRE_LIGNES[nat]))
+      {cl.items=pr;cl.rendu=renduPairesSem(TITRE_LIGNES[nat],pr[0],nte);}
+    cartes.push(cl);
   });
 
   /* pas de reperes : on decoupe le cours, une partie par carte. */
@@ -713,6 +750,11 @@ function cartesSemaine(meta,d){
   return cartes;
 }
 function vueRevisionSemaine(meta,d,partie,depuisQuiz){
+  /* Ouvrir un chapitre tombait sur un menu de quatre boutons : un ecran de
+     plus a traverser, et presque vide. On va droit au contenu. Les deux
+     boutons du menu vivent deja au bas de la derniere page. */
+  var parLeChapitre=partie==='chapitre';
+  if(parLeChapitre){partie='cours';CARTE_SEMAINE[meta.id]=0;}
   if(meta.id==='ang-christmas'&&partie!=='chapitre')return vueChristmasLearning(meta,d,partie);
   var parcours=PARCOURS_FICHES_LEARNING[meta.id];
   if(parcours&&partie!=='chapitre')return vueFichesLearning(meta,partie,parcours,d);
@@ -749,7 +791,7 @@ function vueRevisionSemaine(meta,d,partie,depuisQuiz){
   APP.innerHTML='<main class="lb-main">'+h+'</main>';
   window.scrollTo(0,0);brancherReglages();
   if(partie==='cours')pagesSem=remplirCoursSem(APP.querySelector('#semZone'),meta,d,cartes);
-  var actions={retour:partie==='chapitre'?retourChapitre(meta):'#f-'+meta.id,
+  var actions={retour:(partie==='chapitre'||parLeChapitre)?retourChapitre(meta):'#f-'+meta.id,
     cours:'#revision-'+meta.id,rappel:'#rappel-'+meta.id,test:'#q-'+meta.id};
   APP.querySelectorAll('[data-lb]').forEach(function(b){b.onclick=function(){
     var a=actions[b.dataset.lb];
