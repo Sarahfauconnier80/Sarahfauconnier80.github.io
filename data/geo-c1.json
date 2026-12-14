@@ -1,6 +1,6 @@
 {
  "titre": "La croissance démographique et ses effets",
- "sous": "Thème 1 · études de cas : la Chine, les États-Unis et l’Europe",
+ "sous": "Thème 1 · trois études de cas : la Chine, le Nigeria, les USA et l’Europe",
  "essentiel": "La population mondiale augmente, mais pas au même rythme partout.",
  "lexique": [
   [
@@ -94,6 +94,18 @@
   [
    "Population jeune",
    "Une population où les enfants sont très nombreux."
+  ],
+  [
+   "Pays développé",
+   "Un pays riche, aux conditions de vie élevées."
+  ],
+  [
+   "Pays moins avancé",
+   "Un pays parmi les plus pauvres du monde."
+  ],
+  [
+   "Générations futures",
+   "Ceux qui vivront après nous."
   ]
  ],
  "reperesTitre": "Les chiffres et les repères",
@@ -147,22 +159,46 @@
    "regle"
   ],
   [
-   "Le bilan des trois rythmes",
+   "Le bilan des trois études de cas",
    [
     [
-     "Afrique",
-     "croissance forte, population jeune"
+     "La Chine",
+     "pays émergent · croissance ralentie"
     ],
     [
-     "Asie",
-     "croissance qui ralentit"
+     "Sa cause",
+     "la politique de l’enfant unique"
     ],
     [
-     "Europe et USA",
-     "croissance très faible, population vieillissante"
+     "Sa conséquence",
+     "la population vieillit"
+    ],
+    [
+     "Le Nigeria",
+     "pays moins avancé · croissance forte"
+    ],
+    [
+     "Sa cause",
+     "la mortalité baisse, la natalité reste forte"
+    ],
+    [
+     "Sa conséquence",
+     "une population jeune à nourrir et à former"
+    ],
+    [
+     "Les USA et l’Europe",
+     "pays développés · croissance faible"
+    ],
+    [
+     "Leur cause",
+     "moins de 2 enfants par femme"
+    ],
+    [
+     "Leur conséquence",
+     "vieillissement, et des immigrés plus nombreux"
     ]
    ],
-   "Le tableau bilan fait en classe.",
+   "Le tableau bilan fait en classe, les trois cas dans l’ordre.",
    null,
    "regle"
   ],
@@ -485,6 +521,70 @@
    "Plus nous sommes nombreux, plus ces besoins augmentent.",
    null,
    "regle"
+  ],
+  [
+   "Les trois piliers du développement durable",
+   [
+    [
+     "Pilier environnemental",
+     "gérer les ressources, protéger l’environnement"
+    ],
+    [
+     "Pilier social",
+     "réduire les inégalités, améliorer les conditions de vie"
+    ],
+    [
+     "Pilier économique",
+     "créer des richesses"
+    ],
+    [
+     "Les trois ensemble",
+     "17 objectifs de développement durable"
+    ]
+   ],
+   "Le schéma collé dans le cahier. Les trois piliers tiennent ensemble.",
+   null,
+   "regle"
+  ],
+  [
+   "Les chiffres des documents",
+   [
+    [
+     "Europe en 1950",
+     "554 millions"
+    ],
+    [
+     "Europe en 2023",
+     "742 millions"
+    ],
+    [
+     "Europe en 2050",
+     "703 millions"
+    ],
+    [
+     "États-Unis en 1950",
+     "148 millions"
+    ],
+    [
+     "États-Unis en 2023",
+     "339 millions"
+    ],
+    [
+     "États-Unis en 2050",
+     "375 millions"
+    ],
+    [
+     "65 ans et plus en 1950",
+     "8 % des deux côtés"
+    ],
+    [
+     "65 ans et plus en 2050",
+     "28 % en Europe, 23 % aux USA"
+    ]
+   ],
+   "Source ONU, 2023. L’Europe baisse après 2023, les USA montent encore.",
+   null,
+   "date"
   ]
  ],
  "cours": [
@@ -659,6 +759,14 @@
   [
    "Durable et équitable",
    "Durable : pour demain.<br>Équitable : pour chacun."
+  ],
+  [
+   "Trois cas, trois niveaux",
+   "Chine : émergent.<br>Nigeria : moins avancé.<br>USA et Europe : développés."
+  ],
+  [
+   "Entre 9 et 10",
+   "Nous serons entre 9 et 10 milliards d’habitants."
   ]
  ],
  "pieges": [
@@ -676,7 +784,10 @@
   "Oublier pourquoi les USA accueillent des immigrés. Pour compenser le manque de main-d’œuvre.",
   "Confondre vieillissement et baisse de population. Une population peut vieillir et augmenter encore.",
   "Oublier le pays d’Afrique. Le programme en demande un : le Nigeria ici.",
-  "Citer seulement l’eau et la nourriture. L’énergie et les minerais comptent aussi."
+  "Citer seulement l’eau et la nourriture. L’énergie et les minerais comptent aussi.",
+  "Dire que le développement durable c’est « sans compromettre la fin du monde ». C’est sans compromettre les besoins des <b>générations futures</b>.",
+  "Oublier un pilier du développement durable. Ils sont <b>trois</b> : environnemental, social, économique.",
+  "Classer la Chine dans les pays développés. C’est un pays <b>émergent</b>."
  ],
  "qcm": [
   {
@@ -1122,6 +1233,100 @@
    ],
    "r": 0,
    "e": "La base, ce sont les plus jeunes. Large en bas : population jeune."
+  },
+  {
+   "t": "assoc",
+   "q": "Associe chaque cas à son niveau de développement.",
+   "g": [
+    [
+     "La Chine",
+     "Pays émergent"
+    ],
+    [
+     "Le Nigeria",
+     "Pays moins avancé"
+    ],
+    [
+     "Les États-Unis",
+     "Pays développé"
+    ]
+   ],
+   "e": "Ce sont les trois lignes du tableau bilan."
+  },
+  {
+   "t": "qcm",
+   "q": "Combien de piliers compte le développement durable ?",
+   "o": [
+    "Trois",
+    "Deux",
+    "Cinq",
+    "Dix-sept"
+   ],
+   "r": 0,
+   "e": "Environnemental, social et économique. Les 17, ce sont les objectifs."
+  },
+  {
+   "t": "assoc",
+   "q": "Associe chaque pilier à son rôle.",
+   "g": [
+    [
+     "Pilier environnemental",
+     "Protéger l’environnement"
+    ],
+    [
+     "Pilier social",
+     "Réduire les inégalités"
+    ],
+    [
+     "Pilier économique",
+     "Créer des richesses"
+    ]
+   ],
+   "e": "Trois piliers, trois rôles différents."
+  },
+  {
+   "t": "qcm",
+   "q": "Que veut dire « immigration » ?",
+   "o": [
+    "S’installer dans un autre pays que le sien",
+    "Quitter son pays pour les vacances",
+    "Changer de ville",
+    "Revenir dans son pays"
+   ],
+   "r": 0,
+   "e": "C’est la définition donnée dans la correction."
+  },
+  {
+   "t": "trou",
+   "q": "Complète la définition du développement durable.",
+   "parts": [
+    "Répondre aux besoins d’aujourd’hui sans compromettre ceux des ",
+    0,
+    "."
+   ],
+   "sel": [
+    {
+     "o": [
+      "générations futures",
+      "pays riches",
+      "grandes villes"
+     ],
+     "r": 0
+    }
+   ],
+   "e": "Sans compromettre les générations futures, pas « la fin du monde »."
+  },
+  {
+   "t": "qcm",
+   "q": "Combien serons-nous d’habitants sur Terre demain ?",
+   "o": [
+    "Entre 9 et 10 milliards",
+    "Entre 2 et 3 milliards",
+    "Entre 20 et 30 milliards",
+    "Autant qu’aujourd’hui"
+   ],
+   "r": 0,
+   "e": "C’est la projection notée en classe."
   }
  ],
  "extras": [
