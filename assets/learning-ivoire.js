@@ -56,8 +56,12 @@ function vueRevisions(focusMatieres){
     +'<span class="iv-meter"><progress value="'+rang.pc+'" max="1" aria-label="Progression du rang"></progress><b>'+rang.pal+'/4</b></span></a></div></section>'
     +cartesRepriseLearning()
     +'<section class="iv-today plan" aria-labelledby="ivToday"><a class="iv-today-head" href="#plan-jour">'+imageIvoire('agenda')
-    +'<span><strong id="ivToday">À faire aujourd’hui</strong><small>'+(plan.afaire.length+Number(scapinJour))+' à faire'+'</small></span>'+chevron+'</a>'
-    +(plan.afaire.length||scapinJour?'<div class="iv-tasks">'+(scapinJour?carteScapin(p,'iv-task',true):'')+plan.afaire.slice(0,scapinJour?2:3).map(tacheIvoire).join('')+'</div>':'<p class="iv-empty" role="status">'+messagePlanVide(plan)+'</p>')
+    +'<span><strong id="ivToday">À faire aujourd’hui</strong><small>'+plan.afaire.length+' à faire'+'</small></span>'+chevron+'</a>'
+    /* Scapin avait sa propre carte, posee en haut de la liste par-dessus les
+       vrais devoirs du jour : la repetition de la piece passait avant la geo
+       et l'espagnol a rendre. Le plan du jour ne montre plus que ce que le
+       cahier de texte demande. */
+    +(plan.afaire.length?'<div class="iv-tasks">'+plan.afaire.slice(0,3).map(tacheIvoire).join('')+'</div>':'<p class="iv-empty" role="status">'+messagePlanVide(plan)+'</p>')
     +(plan.faits.length||Object.keys(p.historiquePlan||{}).some(function(date){return Object.keys(p.historiquePlan[date]).length;})?'<a class="sd-back" href="#plan-jour">Tâches terminées</a>':'')+'</section>'
     +'<section aria-label="Matières" id="ivMatieres" tabindex="-1"><div class="iv-grid">'+codes.map(carteMatiereIvoire).join('')+'</div>'
     +(autres.length?'<details class="iv-other"><summary>Autres matières</summary><div class="iv-grid">'+autres.map(function(m){return carteMatiereIvoire(m.code);}).join('')+'</div></details>':'')+'</section>'
