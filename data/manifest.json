@@ -63,6 +63,18 @@
  ],
  "fiches": [
   {
+   "id": "esp-muertos-20261214",
+   "matiere": "ESP",
+   "chapitre": "S3",
+   "titre": "El Día de los Muertos y « hay »",
+   "sous": "Espagnol · la fête des morts · hay = il y a",
+   "ajout": "2026-12-14",
+   "court": "Los Muertos",
+   "devoir": "2026-12-17",
+   "type": "devoir",
+   "consigne": "Apprends la leçon et le vocabulaire de la fête des morts, {quand}"
+  },
+  {
    "id": "esp-comida-mexicana",
    "matiere": "ESP",
    "chapitre": "Séance",
@@ -131,7 +143,7 @@
    "matiere": "GEO",
    "chapitre": "C1",
    "titre": "La croissance démographique et ses effets",
-   "sous": "Deux études de cas : la Chine, les USA et l’Europe",
+   "sous": "Trois études de cas : la Chine, le Nigeria, les USA et l’Europe",
    "ajout": "2026-11-30",
    "court": "Croissance démographique",
    "eval": "2026-12-17",
