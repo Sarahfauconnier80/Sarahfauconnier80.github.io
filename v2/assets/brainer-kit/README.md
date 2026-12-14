@@ -1,0 +1,3 @@
+# Brainer — lot vectoriel 01
+
+9 SVG originaux autonomes, prototypes à valider visuellement. Aucun emoji, dépendance ou fichier externe. Catalogue dans catalogue.json. Ne pas remplacer les illustrations cartoon HD validées par ces prototypes sans contrôle. Ne pas modifier main. Intégrer via donnees/illustrations.json après validation. Les cartes géographiques doivent utiliser des données géographiques exactes, et les graphiques des valeurs sourcées. Les textes pédagogiques restent HTML. Ressource absente : noter dans ressources-manquantes.md, sans découper de maquette. Vérifier les écrans 320, 390 et 430 px, les ressources chargées, la navigation et les contrastes avant publication.

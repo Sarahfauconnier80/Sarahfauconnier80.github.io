@@ -1,0 +1,92 @@
+[
+  {
+    "id": "ville",
+    "path": "assets/brainer-kit/ville.svg",
+    "keywords": [
+      "ville",
+      "la ciudad",
+      "city"
+    ],
+    "status": "prototype-vectoriel"
+  },
+  {
+    "id": "rue",
+    "path": "assets/brainer-kit/rue.svg",
+    "keywords": [
+      "rue",
+      "la calle",
+      "street"
+    ],
+    "status": "prototype-vectoriel"
+  },
+  {
+    "id": "place",
+    "path": "assets/brainer-kit/place.svg",
+    "keywords": [
+      "place",
+      "la plaza",
+      "square"
+    ],
+    "status": "prototype-vectoriel"
+  },
+  {
+    "id": "parc",
+    "path": "assets/brainer-kit/parc.svg",
+    "keywords": [
+      "parc",
+      "el parque",
+      "park"
+    ],
+    "status": "prototype-vectoriel"
+  },
+  {
+    "id": "magasin",
+    "path": "assets/brainer-kit/magasin.svg",
+    "keywords": [
+      "magasin",
+      "la tienda",
+      "shop"
+    ],
+    "status": "prototype-vectoriel"
+  },
+  {
+    "id": "college",
+    "path": "assets/brainer-kit/college.svg",
+    "keywords": [
+      "college",
+      "el colegio",
+      "school"
+    ],
+    "status": "prototype-vectoriel"
+  },
+  {
+    "id": "bus",
+    "path": "assets/brainer-kit/bus.svg",
+    "keywords": [
+      "bus",
+      "el autobus",
+      "bus"
+    ],
+    "status": "prototype-vectoriel"
+  },
+  {
+    "id": "campagne",
+    "path": "assets/brainer-kit/campagne.svg",
+    "keywords": [
+      "campagne",
+      "el campo",
+      "countryside"
+    ],
+    "status": "prototype-vectoriel"
+  },
+  {
+    "id": "energie",
+    "path": "assets/brainer-kit/energie.svg",
+    "keywords": [
+      "energie",
+      "energia renovable",
+      "renewable energy"
+    ],
+    "status": "prototype-vectoriel"
+  }
+]
