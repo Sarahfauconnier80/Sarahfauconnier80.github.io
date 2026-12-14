@@ -1,0 +1,24 @@
+{
+ "ecole": "5e",
+ "fiches": [
+  {
+   "id": "esp-ciudad",
+   "matiere": "ESP",
+   "titre": "¡Habla español! La ciudad",
+   "court": "La ciudad",
+   "chapitre": "Vocabulaire",
+   "nature": "cumulatif",
+   "prototype": true
+  },
+  {
+   "id": "geo-urbanisation",
+   "matiere": "GEO",
+   "titre": "L’urbanisation dans le monde",
+   "court": "L’urbanisation",
+   "chapitre": "Chapitre 3",
+   "nature": "ponctuel",
+   "eval": "2026-12-18",
+   "prototype": true
+  }
+ ]
+}
