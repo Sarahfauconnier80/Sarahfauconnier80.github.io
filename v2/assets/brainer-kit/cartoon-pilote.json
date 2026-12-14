@@ -1,0 +1,25 @@
+[
+  {
+    "id": "cartoon-ville",
+    "path": "assets/brainer-kit/cartoon-ville.webp",
+    "width": 97,
+    "height": 81,
+    "keywords": [
+      "ville",
+      "la ciudad",
+      "city"
+    ],
+    "status": "basse-resolution-pilote"
+  },
+  {
+    "id": "cartoon-nebuleuse",
+    "path": "assets/brainer-kit/cartoon-nebuleuse.webp",
+    "width": 279,
+    "height": 77,
+    "keywords": [
+      "nébuleuse",
+      "Stardust"
+    ],
+    "status": "basse-resolution-pilote"
+  }
+]
