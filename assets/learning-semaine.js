@@ -180,19 +180,81 @@ function formuleSem(paires){
     +'<span class="sem-egal"><span class="sem-op">=</span>'
     +'<span class="sem-res">'+esc(txt(String(p0[0])))+'</span></span></div>';
 }
-function schemaRepereSem(paires){
+/* un libelle de frise doit tenir sur deux mots : on prend le passage en gras
+   quand il y en a un, sinon la premiere phrase. */
+function libelleCourtSem(v){
+  var g=String(v||'').match(/<b>(.*?)<\/b>/);
+  var t=txt(String(g?g[1]:v||'')).replace(/\s+/g,' ').trim();
+  t=t.split(/[.;:]/)[0];
+  return t.length>30?t.slice(0,28).replace(/\s+\S*$/,'')+'…':t;
+}
+/* L'histoire et l'EMC rangent la date a gauche et l'evenement a droite :
+   la frise horizontale ne la trouvait pas. Et une date de cours ne ressemble
+   pas toujours a 1944 : le Moyen Age donne 622, 969 ou 1258, et les siecles
+   s'ecrivent en chiffres romains. Les deux ensemble privaient toute
+   l'histoire de schema. Avec sept ou dix dates, une frise verticale se lit
+   bien mieux sur un telephone qu'une frise couchee. */
+function dateGaucheSem(v){
+  var t=txt(String(v||'')).replace(/ /g,' ').trim();
+  if(/^\d{3,4}$/.test(t))return t;
+  if(/^-?\d{1,4}\s*(av\.?\s*J|avant)/i.test(t))return t;
+  if(/^[IVXLC]+\s*(e|er|ème|eme)?\s*s/i.test(t))return t;
+  var m=t.match(/^(\d{3,4})\s*(à|-|et)\s*(\d{3,4})$/);
+  if(m)return t;
+  return null;
+}
+function chronoSem(paires){
+  var pts=[];
+  paires.forEach(function(l){
+    var a=dateGaucheSem(l[0]);
+    if(a)pts.push({an:a,lib:libelleCourtSem(l[1])});
+  });
+  if(pts.length<3||pts.length<paires.length-1)return '';
+  return '<div class="sem-fig sem-chrono" role="img" aria-label="Frise chronologique">'
+    +pts.map(function(p){
+      return '<span class="sem-temps"><b>'+esc(p.an)+'</b><em>'+esc(p.lib)+'</em></span>';
+    }).join('')+'</div>';
+}
+/* une methode, c'est une suite d'etapes : numerotees, elles se retiennent
+   dans l'ordre au lieu de former un tableau de plus. */
+function etapesSem(titre,paires){
+  var numerotees=paires.every(function(l){return /^\s*\d+\s*[.)]/.test(txt(String(l[0])));});
+  var annonce=/\ben\s+\d+\s+temps\b|\bétapes?\b|\bméthode\b/i.test(txt(String(titre||'')));
+  if(!numerotees&&!annonce)return '';
+  if(paires.length<3||paires.length>6)return '';
+  return '<div class="sem-fig sem-etapes" role="img" aria-label="Les etapes dans l ordre">'
+    +paires.map(function(l,i){
+      var g=txt(String(l[0])).replace(/^\s*\d+\s*[.)]\s*/,'');
+      return '<span class="sem-etape"><i>'+(i+1)+'</i><span><b>'+esc(g)+'</b>'
+        +'<em>'+l[1]+'</em></span></span>';
+    }).join('')+'</div>';
+}
+function schemaRepereSem(paires,titre){
   if(!Array.isArray(paires)||paires.length<2)return '';
-  return formuleSem(paires)||colonnesSem(paires)||friseSem(paires)||barresSem(paires)||'';
+  return formuleSem(paires)||colonnesSem(paires)||etapesSem(titre,paires)
+       ||chronoSem(paires)||friseSem(paires)||barresSem(paires)||'';
 }
 /* un graphique en colonnes ou en barres porte deja le libelle et la valeur :
    repeter le tableau dessous, c'est lire deux fois la meme chose. La frise et
    la formule, elles, ne montrent qu'une partie des lignes : le tableau reste. */
-function avecSchemaSem(paires){
-  var fig=schemaRepereSem(paires);
-  if(/sem-cols|sem-barres/.test(fig))return fig;
+function avecSchemaSem(paires,titre){
+  var fig=schemaRepereSem(paires,titre);
+  if(/sem-cols|sem-barres|sem-chrono|sem-etapes/.test(fig))return fig;
   /* la formule dessinee vient de la premiere ligne : la relire juste en
      dessous ne sert a rien. */
   return fig+tableSemaine(/sem-formule/.test(fig)?paires.slice(1):paires);
+}
+/* en SVT, « rouge » et « bleu » designent les couleurs d'un schema : une
+   pastille de la bonne couleur devant le mot vaut mieux que le mot seul. */
+var COULEURS_SEM={rouge:'#d64545',bleu:'#3b74c4',vert:'#2f9e5f',jaune:'#e3b505',
+  orange:'#e07b2f',violet:'#7e57c2',rose:'#d96a9a',blanc:'#ffffff',noir:'#2b2b2b',
+  gris:'#9a9a9a',marron:'#8a5a3b'};
+function pastilleSem(s){
+  var t=txt(String(s||'')).trim().toLowerCase();
+  var m=t.match(/^(rouge|bleue?|verte?|jaune|orange|violette?|rose|blanche?|noire?|grise?|marron)\b/);
+  if(!m)return '';
+  var c=COULEURS_SEM[m[1].replace(/e$/,'')]||COULEURS_SEM[m[1]];
+  return c?'<i class="sem-pastille" style="background:'+c+'"></i>':'';
 }
 /* une tendance se lit en un coup d'oeil quand elle porte une fleche. */
 function tendanceSem(s){
@@ -313,7 +375,23 @@ var CSS_SEM='.sem-pages{display:flex;align-items:flex-start;overflow-x:auto;scro
  +'.sem-piege i{font-style:normal;font-weight:700;flex:0 0 auto}'
  +'.sem-err i{color:#c0392b}.sem-err span{color:#7b3030}'
  +'.sem-fix i{color:#1f8a5b}.sem-fix span{color:#1d5c40}'
- +'mark.sem-cle{background:#e4d8fa;color:#3d2466;border-radius:5px;padding:1px 3px;margin:0 -2px;font-weight:700}'
+ +'.sem-chrono{display:flex;flex-direction:column;gap:0;border-left:3px solid #dcd2ef;padding-left:14px;margin-left:6px}'
+ +'.sem-temps{position:relative;padding:5px 0}'
+ +'.sem-temps:before{content:"";position:absolute;left:-21px;top:11px;width:11px;height:11px;border-radius:50%;background:#6b46a8}'
+ +'.sem-temps b{color:#4b2e83;font-size:.92em;margin-right:7px}'
+ +'.sem-temps em{font-style:normal;color:#2e1a47;font-size:.88em}'
+ +'.sem-etapes{display:flex;flex-direction:column;gap:9px}'
+ +'.sem-etape{display:flex;gap:9px;align-items:flex-start}'
+ +'.sem-etape>i{flex:0 0 26px;width:26px;height:26px;border-radius:50%;background:#6b46a8;color:#fff;'
+ +'font-style:normal;font-weight:700;font-size:.82em;display:flex;align-items:center;justify-content:center}'
+ +'.sem-etape b{display:block;color:#4b2e83;font-size:.9em}'
+ +'.sem-etape em{font-style:normal;color:#2e1a47;font-size:.86em;line-height:1.35}'
+ +'.sem-pastille{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;'
+ +'vertical-align:-1px;border:1px solid rgba(0,0,0,.18)}'
+ /* Vingt-quatre fiches sur trente-deux contiennent deja leurs propres
+   balises de surlignage, en jaune. Deux surligneurs differents dans la meme
+   phrase, dont un invisible sur un encadre jaune : on n'en garde qu'un. */
+ +'.sem-carte mark,mark.sem-cle{background:#e4d8fa;color:#3d2466;border-radius:5px;padding:1px 3px;margin:0 -2px;font-weight:700}'
  +'@media print{.sem-pages{display:block;overflow:visible}section.sem-page{min-width:0}.sem-nav{display:none}}';
 function cssSemaine(){
   if(document.getElementById('semCss'))return;
@@ -566,7 +644,7 @@ function tableSemaine(paires){
      la ligne que les libelles vraiment longs. */
   return '<table class="tbl">'+paires.map(function(l){
     var court=txt(String(l[0]||'')).length<=16;
-    return '<tr><td class="g"'+(court?' style="white-space:nowrap"':'')+'>'+l[0]+'</td>'
+    return '<tr><td class="g"'+(court?' style="white-space:nowrap"':'')+'>'+pastilleSem(l[0])+l[0]+'</td>'
       +'<td class="d">'+tendanceSem(l[1])+l[1]+'</td></tr>';
   }).join('')+'</table>';
 }
@@ -587,7 +665,7 @@ function cartesSemaine(meta,d){
     if(!r||!r[0])return;
     var nat=r[4]||'regle';
     if(Array.isArray(r[1]))blocs.push({titre:r[0],nat:nat,
-      corps:avecSchemaSem(r[1])+(r[2]?'<p class="muted">'+r[2]+'</p>':'')});
+      corps:avecSchemaSem(r[1],r[0])+(r[2]?'<p class="muted">'+r[2]+'</p>':'')});
     else (lignes[nat]=lignes[nat]||[]).push([r[0],r[1]||'']);
   });
   /* plus de plafond serre : trois encadres, puis six, laissaient de cote la
@@ -602,7 +680,7 @@ function cartesSemaine(meta,d){
     var ls=lignes[nat];
     if(!ls||!ls.length||cartes.length>=14)return;
     cartes.push({titre:TITRE_LIGNES[nat],role:ROLE_REPERE[nat]||'À retenir',ton:TON_REPERE[nat]||'essential',ico:ICO_REPERE[nat]||'📌',
-      corps:avecSchemaSem(ls.slice(0,8))+(ls.length>8?'<p class="muted">Les autres sont dans le cours détaillé.</p>':'')});
+      corps:avecSchemaSem(ls.slice(0,8),TITRE_LIGNES[nat])+(ls.length>8?'<p class="muted">Les autres sont dans le cours détaillé.</p>':'')});
   });
 
   /* pas de reperes : on decoupe le cours, une partie par carte. */
@@ -704,3 +782,34 @@ function vueRevisionSemaine(meta,d,partie,depuisQuiz){
     brancherActiviteLearning(zone,ex,tentative,{aide:true,reponse:function(){},choix:function(){}});
   }
 }
+
+/* --- La charte, remise d'aplomb partout -----------------------------------
+   L'audit des vingt-six ecrans a montre trois choses : le Plan du jour parle
+   une autre langue graphique que le reste de l'appli (bandeau orange, panneau
+   violet fonce, bouton dore), deux boutons de la modale de bilan ecrivent en
+   violet fonce sur vert fonce et sont donc illisibles, et les boutons de
+   taille de texte font 28 pixels la ou un doigt d'enfant en demande 44.
+   Tout cela vit dans index.html, qu'on ne peut pas republier d'ici : on le
+   corrige par une feuille de style posee par-dessus. */
+var CSS_CHARTE='mark{background:#e4d8fa;color:#3d2466;border-radius:5px;padding:1px 3px}'
+ +'.sd-activity.sd-flash{background:#fff0b7;color:#6b4a07}'
+ +'section.plan.sd-plan{background:#f4e9fb;color:#2e1a47}'
+ +'section.plan.sd-plan h2,section.plan.sd-plan h2 .cpta{color:#4b2e83}'
+ +'.plan.sd-plan .chap.sd-school-chapter{background:#ffffff;color:#2e1a47}'
+ +'.plan.sd-plan .sd-plan-actions{background:#ffffff}'
+ +'.sd-plan-revise{background:#6b46a8;color:#ffffff}'
+ +'.interro{background:#fff0b7;color:#6b4a07}'
+ +'dialog.sd-bilan .sd-bilan-close{background:#e9dff5;color:#4b2e83}'
+ +'dialog.sd-bilan .sd-bilan-actions button{background:#e9dff5;color:#4b2e83;border:0}'
+ +'dialog.sd-bilan .sd-bilan-actions button:last-child{background:#6b46a8;color:#ffffff}'
+ +'.reglages button.mini{min-width:44px;min-height:44px}';
+(function(){
+  function poser(){
+    if(document.getElementById('charteCss')||!document.head)return;
+    var s=document.createElement('style');s.id='charteCss';s.textContent=CSS_CHARTE;
+    document.head.appendChild(s);
+  }
+  poser();
+  if(!document.getElementById('charteCss'))
+    document.addEventListener('DOMContentLoaded',poser);
+})();
