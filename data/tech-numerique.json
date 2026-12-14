@@ -1,0 +1,414 @@
+{
+ "titre": "Le numérique : fichiers, stockage et réseau",
+ "sous": "Fiches de révision « Le Numérique » · fichier, dossier, arborescence, lecteurs, adresse IP",
+ "essentiel": "Un <mark>fichier</mark> est un document rangé dans un <mark>dossier</mark>. Les dossiers forment une <mark>arborescence</mark>. Sur un réseau, chaque appareil a une <mark>adresse IP</mark>.",
+ "reflexeSous": "Quand je lis…, je pense…",
+ "reflexe": [
+  [
+   "Un nom qui finit par <b>.docx</b>, <b>.odt</b>",
+   "un fichier <b>texte</b>"
+  ],
+  [
+   "<b>.xlsx</b>, <b>.ods</b>",
+   "un fichier <b>tableur</b> (Excel)"
+  ],
+  [
+   "<b>.jpg</b>, <b>.png</b>",
+   "une <b>image</b>"
+  ],
+  [
+   "<b>.mp3</b>",
+   "un fichier <b>audio</b>"
+  ],
+  [
+   "<b>.mp4</b>",
+   "une <b>vidéo</b>"
+  ],
+  [
+   "Clé USB, disque dur, carte SD, CD",
+   "un <b>lecteur local</b>"
+  ],
+  [
+   "Serveur du collège, Drive, OneDrive, ENT",
+   "un <b>lecteur à distance</b>"
+  ],
+  [
+   "192.168.10.4",
+   "une <b>adresse IP</b> : le numéro d'un appareil"
+  ]
+ ],
+ "lexique": [
+  [
+   "Fichier",
+   "Document conservé sur un disque : texte, image, son, vidéo ou programme."
+  ],
+  [
+   "Extension",
+   "Les lettres après le point, qui donnent le type du fichier."
+  ],
+  [
+   "Dossier",
+   "Endroit de rangement pour classer les fichiers."
+  ],
+  [
+   "Répertoire",
+   "Autre nom du dossier. Dossier et répertoire sont synonymes."
+  ],
+  [
+   "Sous-dossier",
+   "Dossier rangé à l'intérieur d'un autre dossier."
+  ],
+  [
+   "Arborescence",
+   "Organisation des dossiers et fichiers, rangés les uns dans les autres."
+  ],
+  [
+   "Chemin d'accès",
+   "L'adresse d'un fichier : la suite des dossiers pour y arriver."
+  ],
+  [
+   "Lecteur local",
+   "Stockage relié à l'ordinateur sur lequel on travaille."
+  ],
+  [
+   "Lecteur à distance",
+   "Stockage en réseau, accessible depuis n'importe quel ordinateur."
+  ],
+  [
+   "Serveur",
+   "Ordinateur qui stocke et partage des données sur un réseau."
+  ],
+  [
+   "Réseau",
+   "Ordinateurs et appareils reliés pour échanger des données."
+  ],
+  [
+   "Adresse IP",
+   "Numéro qui identifie chaque appareil sur un réseau (Internet Protocol)."
+  ]
+ ],
+ "reperesTitre": "Ce que ton professeur attend",
+ "reperes": [
+  [
+   "Les extensions à connaître",
+   [
+    [
+     "Texte",
+     "<b>.docx</b>, <b>.odt</b>"
+    ],
+    [
+     "Tableur",
+     "<b>.xlsx</b>, <b>.ods</b>"
+    ],
+    [
+     "Image",
+     "<b>.jpg</b>, <b>.png</b>"
+    ],
+    [
+     "Audio",
+     "<b>.mp3</b>"
+    ],
+    [
+     "Vidéo",
+     "<b>.mp4</b>"
+    ]
+   ],
+   "L'extension, c'est la suite de lettres après le point.",
+   null,
+   "reciter"
+  ],
+  [
+   "L'arborescence, comme une armoire",
+   [
+    [
+     "Le disque dur",
+     "l'armoire"
+    ],
+    [
+     "Les dossiers",
+     "les tiroirs et les chemises"
+    ],
+    [
+     "Les sous-dossiers",
+     "les sous-chemises"
+    ],
+    [
+     "Les fichiers",
+     "les feuilles rangées dedans"
+    ]
+   ],
+   "Exemple de chemin : CE PC:/Documents/EDF_Gaz/Factures/Décembre2023.pdf",
+   null,
+   "regle"
+  ],
+  [
+   "Où sont stockées les données ?",
+   [
+    [
+     "Lecteur local",
+     "clé USB, disque dur externe, disque dur, carte SD, carte MS, DVD, CD"
+    ],
+    [
+     "Lecteur à distance",
+     "serveur du réseau du collège, serveur en ligne (Google Drive, OneDrive, ENT)"
+    ]
+   ],
+   "Local : depuis l'ordinateur où l'on travaille. À distance : depuis n'importe quel ordinateur.",
+   null,
+   "regle"
+  ],
+  [
+   "L'adresse IP, comme une adresse postale",
+   [
+    [
+     "Même réseau",
+     "tous les ordinateurs ont le même début, le code du réseau : 192.168.10"
+    ],
+    [
+     "Chaque appareil",
+     "a son numéro à la fin : 192.168.10.<b>1</b>, 192.168.10.<b>6</b>"
+    ],
+    [
+     "Comme le courrier",
+     "la ville et le code postal, puis l'adresse du destinataire"
+    ]
+   ],
+   "L'imprimante et le serveur ont aussi une adresse IP.",
+   null,
+   "regle"
+  ]
+ ],
+ "cours": [
+  {
+   "titre": "Qu'est-ce qu'un fichier ?",
+   "items": [
+    "Un <b>fichier</b> est un document conservé sur un disque (disque dur, clé USB, cloud…).",
+    "Il peut contenir du texte, des images, des sons, de la vidéo ou des programmes : chacun est un <b>type de fichier</b> différent.",
+    "Le type d'un fichier est donné par son <b>extension</b> : la suite de lettres située après le point.",
+    "<b>.docx</b>, <b>.odt</b> : texte (Word, LibreOffice) · <b>.xlsx</b>, <b>.ods</b> : Excel · <b>.jpg</b>, <b>.png</b> : image · <b>.mp3</b> : audio · <b>.mp4</b> : vidéo."
+   ]
+  },
+  {
+   "titre": "Qu'est-ce qu'un dossier ?",
+   "items": [
+    "Ranger tous les fichiers sur le bureau, ce serait vite le bazar : on ne retrouverait plus rien.",
+    "Un <b>dossier</b> est un endroit de rangement pour nos fichiers. Exemple : un dossier « photos », un dossier « musiques ».",
+    "On parle aussi de <b>répertoires</b> et de sous-répertoires : dossier et répertoire sont synonymes."
+   ]
+  },
+  {
+   "titre": "Qu'est-ce qu'une arborescence ?",
+   "items": [
+    "Imagine une armoire avec des tiroirs, des chemises et des sous-chemises qui contiennent des feuilles.",
+    "Le <b>disque dur</b> est l'armoire, les <b>dossiers</b> sont les tiroirs et les chemises, les <b>sous-dossiers</b> les sous-chemises, les <b>fichiers</b> les feuilles.",
+    "Exemple : dans Documents, des sous-dossiers Banques, Assurances, EDF_Gaz pour classer les fichiers par catégorie.",
+    "Le chemin pour arriver au fichier : <b>CE PC:/Documents/EDF_Gaz/Factures/Décembre2023.pdf</b>."
+   ]
+  },
+  {
+   "titre": "Le stockage des données",
+   "items": [
+    "<b>Lecteur local</b> : on y accède depuis l'ordinateur sur lequel on travaille. Supports amovibles ou fixes : clé USB, disque dur externe, disque dur, carte SD, carte MS, DVD, CD.",
+    "<b>Lecteur à distance</b> : les données sont accessibles depuis n'importe quel ordinateur. Supports fixes en réseau : le serveur du réseau du collège, ou un serveur en ligne (Google Drive, OneDrive, ENT)."
+   ]
+  },
+  {
+   "titre": "L'adresse IP",
+   "items": [
+    "Pour qu'une lettre arrive, il faut la ville, le code postal, puis l'adresse du destinataire.",
+    "Pour que des ordinateurs appartiennent au <b>même réseau</b>, ils ont tous <b>un même code</b> : celui du réseau.",
+    "Pour échanger des documents, il faut savoir avec qui on communique : on attribue à chaque ordinateur <b>un numéro</b>.",
+    "Cette adresse s'appelle l'<b>adresse IP</b> (Internet Protocol). Elle identifie chaque poste, mais aussi l'imprimante ou le téléphone.",
+    "Dans la salle de technologie : 192.168.10.1, 192.168.10.2… jusqu'à l'imprimante en 192.168.10.6."
+   ]
+  },
+  {
+   "titre": "Pour aller plus loin (animations du professeur)",
+   "items": [
+    "« Les périphériques » : les périphériques d'entrée et de sortie (site techno-flash).",
+    "« Le réseau informatique du collège » : topologie, commutateur, serveur, borne wi-fi (site techno-flash)."
+   ]
+  }
+ ],
+ "memos": [
+  [
+   "Après le point, le type",
+   "L'extension dit ce qu'il y a dans le fichier."
+  ],
+  [
+   "Armoire = disque dur",
+   "Tiroirs et chemises = dossiers. Feuilles = fichiers."
+  ],
+  [
+   "Dossier = répertoire",
+   "Deux mots pour la même chose."
+  ],
+  [
+   "Local = ici, à distance = partout",
+   "Une clé USB est locale. Le Drive est à distance."
+  ],
+  [
+   "IP = adresse postale",
+   "Début commun = le réseau. Fin = l'appareil."
+  ]
+ ],
+ "pieges": [
+  "Confondre <b>fichier</b> et <b>dossier</b> : le dossier range, le fichier est le document.",
+  "Croire que <b>.jpg</b> est un fichier texte : c'est une image.",
+  "Ranger le Drive ou l'ENT dans les lecteurs locaux : ce sont des serveurs en ligne, donc à distance.",
+  "Penser que seuls les ordinateurs ont une adresse IP : l'imprimante aussi.",
+  "Oublier les <b>/</b> entre les dossiers quand on écrit un chemin."
+ ],
+ "qcm": [
+  {
+   "t": "qcm",
+   "q": "Qu'est-ce qu'un fichier ?",
+   "o": [
+    "Un document conservé sur un disque",
+    "Un endroit de rangement",
+    "Un câble réseau"
+   ],
+   "r": 0,
+   "e": "Le fichier est le document. Le dossier sert à le ranger."
+  },
+  {
+   "t": "qcm",
+   "q": "Qu'est-ce qui donne le type d'un fichier ?",
+   "o": [
+    "Son extension",
+    "Sa taille",
+    "Sa date"
+   ],
+   "r": 0,
+   "e": "L'extension : les lettres après le point."
+  },
+  {
+   "t": "qcm",
+   "q": "Quelle extension correspond à une image ?",
+   "o": [
+    ".png",
+    ".mp3",
+    ".docx"
+   ],
+   "r": 0,
+   "e": ".jpg et .png sont des images."
+  },
+  {
+   "t": "qcm",
+   "q": "Un fichier « exposé.odt » contient…",
+   "o": [
+    "du texte",
+    "une vidéo",
+    "un son"
+   ],
+   "r": 0,
+   "e": ".odt et .docx : fichiers texte (LibreOffice, Word)."
+  },
+  {
+   "t": "qcm",
+   "q": "Quelle extension correspond à une vidéo ?",
+   "o": [
+    ".mp4",
+    ".xlsx",
+    ".mp3"
+   ],
+   "r": 0,
+   "e": ".mp4 pour les vidéos, .mp3 pour l'audio."
+  },
+  {
+   "t": "qcm",
+   "q": "Dans l'image de l'armoire, que représente le disque dur ?",
+   "o": [
+    "L'armoire",
+    "Une feuille",
+    "Un tiroir"
+   ],
+   "r": 0,
+   "e": "Le disque dur est l'armoire, les dossiers sont les tiroirs."
+  },
+  {
+   "t": "qcm",
+   "q": "Quel mot est un synonyme de « dossier » ?",
+   "o": [
+    "Répertoire",
+    "Extension",
+    "Serveur"
+   ],
+   "r": 0,
+   "e": "Dossier et répertoire sont synonymes."
+  },
+  {
+   "t": "qcm",
+   "q": "Lequel est un lecteur à distance ?",
+   "o": [
+    "Le serveur du collège",
+    "Une clé USB",
+    "Un CD"
+   ],
+   "r": 0,
+   "e": "Le serveur est accessible depuis n'importe quel ordinateur du réseau."
+  },
+  {
+   "t": "qcm",
+   "q": "Lequel est un lecteur local ?",
+   "o": [
+    "Une carte SD",
+    "OneDrive",
+    "L'ENT"
+   ],
+   "r": 0,
+   "e": "La carte SD se branche sur l'ordinateur où l'on travaille."
+  },
+  {
+   "t": "qcm",
+   "q": "À quoi sert l'adresse IP ?",
+   "o": [
+    "À identifier chaque appareil d'un réseau",
+    "À ouvrir un fichier image",
+    "À ranger des dossiers"
+   ],
+   "r": 0,
+   "e": "Comme une adresse postale, elle dit à qui on envoie les données."
+  },
+  {
+   "t": "qcm",
+   "q": "192.168.10.3 et 192.168.10.5 : que montre le début commun ?",
+   "o": [
+    "Qu'ils sont sur le même réseau",
+    "Qu'ils ont le même fichier",
+    "Qu'ils sont éteints"
+   ],
+   "r": 0,
+   "e": "Le début est le code du réseau. La fin identifie l'appareil."
+  },
+  {
+   "t": "qcm",
+   "q": "Que veut dire IP ?",
+   "o": [
+    "Internet Protocol",
+    "Image Portable",
+    "Impression Papier"
+   ],
+   "r": 0,
+   "e": "IP : Internet Protocol."
+  },
+  {
+   "t": "vf",
+   "q": "Une imprimante peut avoir une adresse IP.",
+   "r": 0,
+   "e": "Vrai. Dans la salle de techno, l'imprimante est en 192.168.10.6."
+  },
+  {
+   "t": "vf",
+   "q": "Dans un chemin d'accès, le fichier est écrit en premier.",
+   "r": 1,
+   "e": "Faux. On part du disque, on traverse les dossiers, le fichier arrive à la fin."
+  },
+  {
+   "t": "vf",
+   "q": "Google Drive est un serveur en ligne.",
+   "r": 0,
+   "e": "Vrai. Comme OneDrive et l'ENT."
+  }
+ ]
+}
