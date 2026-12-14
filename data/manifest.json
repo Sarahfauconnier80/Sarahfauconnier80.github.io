@@ -31,6 +31,12 @@
    "couleur": "#2F6FB5"
   },
   {
+   "code": "TECH",
+   "nom": "Technologie",
+   "ico": "⚙️",
+   "couleur": "#4F6DB8"
+  },
+  {
    "code": "ANG",
    "nom": "Anglais",
    "ico": "🇬🇧",
@@ -101,6 +107,45 @@
    "ajout": "2026-12-08",
    "eval": "2026-12-10",
    "type": "devoir"
+  },
+  {
+   "id": "svt-digestion",
+   "matiere": "SVT",
+   "chapitre": "C4",
+   "titre": "La digestion : organes et actions",
+   "sous": "SVT · Devoir du lundi 14 décembre",
+   "ajout": "2026-12-10",
+   "eval": "2026-12-14",
+   "type": "devoir",
+   "court": "La digestion",
+   "consigne": "Apprends le début du chapitre 4 et complète le tableau de l'activité 1 pour {quand}"
+  },
+  {
+   "id": "fr-scapin-sac",
+   "matiere": "FR",
+   "chapitre": "Séance 7",
+   "titre": "Scapin, acte III scène 2 : la scène du sac",
+   "sous": "Français · séance du 8 décembre",
+   "ajout": "2026-12-10",
+   "court": "La scène du sac"
+  },
+  {
+   "id": "tech-impression-3d",
+   "matiere": "TECH",
+   "chapitre": "S1",
+   "titre": "L'impression 3D",
+   "sous": "Technologie · séance du 9 décembre",
+   "ajout": "2026-12-10",
+   "court": "Impression 3D"
+  },
+  {
+   "id": "tech-numerique",
+   "matiere": "TECH",
+   "chapitre": "N1",
+   "titre": "Le numérique : fichiers, stockage et réseau",
+   "sous": "Technologie · évaluation « Le Numérique »",
+   "ajout": "2026-12-10",
+   "court": "Le numérique"
   },
   {
    "id": "math-fractions",
@@ -265,7 +310,10 @@
    "chapitre": "C1",
    "titre": "Mélanges et tests de reconnaissance",
    "sous": "Fiches 3 et 4 · évaluation du 26/11",
-   "ajout": "2026-11-22"
+   "ajout": "2026-11-22",
+   "eval": "2026-12-18",
+   "type": "devoir",
+   "consigne": "Fais l'expérience de la fiche 6, schématise le résultat au dos (noté), puis les exercices 3, 5, 12, 13 et 19 p. 29 à 33 pour {quand}"
   },
   {
    "id": "math-c3",
