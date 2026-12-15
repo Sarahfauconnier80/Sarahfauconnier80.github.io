@@ -118,14 +118,29 @@ function brancherExerciceLearning(form,exercice){
 
 function bilanLearning(S){
   var l=S.d.learning;
+  function ligne(c){
+    var q=c.q;
+    var reponse=q.t==='assoc'?q.g.map(function(pa){return pa.join(' → ');}).join(' · '):q.t==='vf'?(q.r===0?'Vrai':'Faux'):q.t==='trou'?q.sel.map(function(s){return s.o[s.r];}).join(' · '):(q.t==='multi'?q.r.map(function(i){return q.o[i];}).join(' · '):(q.o?q.o[q.r]:''));
+    return '<li><strong>'+esc(q.q)+'</strong><p>'+(c.bon?'Réponse juste. ':'À reprendre. ')+esc(q.e)+'</p>'
+      +(!c.bon&&reponse?'<p>Réponse attendue : '+esc(reponse)+'</p>':'')+'</li>';
+  }
+  var corrections=S.correctionsLearning;
+  var groupes='';
+  if(S.meta&&estPiloteGeo(S.meta.id)){
+    var erreurs=new Map();
+    corrections.filter(function(c){return !c.bon;}).forEach(function(c){
+      var notion=c.q.notionEvaluation||'Autres repères';
+      if(!erreurs.has(notion))erreurs.set(notion,[]);
+      erreurs.get(notion).push(c);
+    });
+    groupes=Array.from(erreurs,function(g){
+      return '<h3>'+esc(g[0])+'</h3><ul>'+g[1].map(ligne).join('')+'</ul>';
+    }).join('');
+    corrections=corrections.filter(function(c){return c.bon;});
+  }
   return blocLearning('methode','Correction de mon test',
-    '<details><summary>Voir les explications</summary><ol>'+S.correctionsLearning.map(function(c){
-      var q=c.q;
-      var reponse=q.t==='trou'?q.sel.map(function(s){return s.o[s.r];}).join(' · '):(q.t==='multi'?q.r.map(function(i){return q.o[i];}).join(' · '):(q.o?q.o[q.r]:''));
-      return '<li><strong>'+esc(q.q)+'</strong><p>'+(c.bon?'Réponse juste. ':'À reprendre. ')+esc(q.e)+'</p>'
-        +(!c.bon&&reponse?'<p>Réponse attendue : '+esc(reponse)+'</p>':'')+'</li>';
-    }).join('')+'</ol></details>')
-    +blocLearning('repere','Avec mes mots (facultatif)',reformulationLearning(l.reformulation,l.modele));
+    groupes+(corrections.length?'<details><summary>Voir les explications</summary><ol>'+corrections.map(ligne).join('')+'</ol></details>':''))
+    +(l?blocLearning('repere','Avec mes mots (facultatif)',reformulationLearning(l.reformulation,l.modele)):'');
 }
 
 function memoriserReponseLearning(S,cq){

@@ -1,0 +1,70 @@
+/* Pilote géographie. Reprend la charte de apercu-geo/fiche.css (Codex, 1e5537a),
+   limitée au conteneur .geo-pilote pour ne rien changer aux autres écrans. */
+.geo-pilote{--ivoire:#fffaf3;--encre:#342950;--trait:#e2d4eb;width:min(100%,40rem);margin:auto;padding:4px 0 28px;color:var(--encre);font-family:Lexend,system-ui,sans-serif;line-height:1.48;overflow-wrap:break-word;-webkit-hyphens:auto;hyphens:auto}
+.geo-pilote [hidden]{display:none!important}
+.geo-pilote :focus-visible{outline:3px solid #754ca0;outline-offset:3px}
+.geo-pilote button{font:inherit;font-weight:650;min-height:44px;cursor:pointer;color:inherit;background:#f5edfb;border:1px solid #bba8d1;border-radius:12px;padding:6px 12px}
+.geo-pilote .b-entete{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 12px 12px 14px;border-radius:18px;border:1px solid #dec18d;background:linear-gradient(125deg,#fffefa,#f6ebfe);box-shadow:0 4px 12px #35235114}
+.geo-pilote .b-entete-txt{min-width:0}
+.geo-pilote h1{margin:0;font-size:1.42rem;line-height:1.16;letter-spacing:-.025em}
+.geo-pilote .b-sous{margin:5px 0 0;font-size:.84rem}
+.geo-pilote .b-entete-img{width:clamp(63px,23vw,97px);height:auto}
+.geo-pages{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px}
+.geo-pages button[aria-selected=true]{background:var(--encre);color:#fff;border-color:var(--encre)}
+.geo-audio{margin-top:6px}
+.geo-page>h2{font-size:1.12rem;margin:10px 0 7px}
+.geo-pilote .b-bloc{padding:10px 12px;margin:0 0 9px;border:1px solid var(--trait);background:#fffdf9;border-radius:15px}
+.geo-pilote .b-pastille{font-size:1rem;width:fit-content;margin:0 0 6px;border-radius:8px;padding:2px 8px;background:#eee2f9}
+.geo-pilote .b-pastille.b-orange{background:#ffedc3}.geo-pilote .b-pastille.b-bleu{background:#ddecff}.geo-pilote .b-pastille.b-vert{background:#dbefe4}
+.geo-pilote .b-corps p{margin:0}
+.geo-pilote .b-stabilo{color:inherit;font-weight:750;background:linear-gradient(transparent 37%,#ffe075 37%,#ffe075 93%,transparent 93%)}
+.geo-pilote .graphique,.geo-pilote .b-masquable{padding:0;margin:0;list-style:none}
+.geo-pilote .unite{font-size:.82rem}
+.geo-pilote .graphique li{display:grid;grid-template-columns:3.2em minmax(0,1fr) 1.6em;gap:8px;align-items:center;font-variant-numeric:tabular-nums}
+.geo-pilote .geo-jauge{display:block;background:#efe7f6;border-radius:4px}
+.geo-pilote .geo-jauge i{height:.63em;display:block;background:#7550a4;border-radius:4px}
+.geo-pilote .geo-note{margin-top:6px!important;font-size:.88rem}
+.geo-pilote .b-devoiler{width:100%;text-align:start;display:flex;justify-content:space-between;align-items:center;gap:7px}
+.geo-pilote .b-oeil{font-size:.8em}
+.geo-pilote .b-masquable li+li{margin-top:6px}
+.geo-pilote .b-reponse{padding:8px;margin:0}
+.geo-pilote .integral{margin-top:12px}
+.geo-pilote summary{padding:10px 4px;font-weight:650;min-height:44px;cursor:pointer}
+.geo-pilote .cours{margin:0;padding-left:1.1em}
+.geo-pilote .cours li+li{margin-top:4px}
+/* tableau de mémorisation : gauche gras = à retenir ; droite normal = explication */
+.geo-memo{width:100%;border-collapse:collapse;table-layout:fixed}
+.geo-memo td{padding:6px 0;vertical-align:top;border-bottom:1px solid var(--trait);line-height:1.38}
+.geo-memo tr:last-child td{border-bottom:0}
+.geo-memo td.retenir{width:46%;padding-right:10px;font-weight:700}
+.geo-memo td.explique{font-weight:400}
+.geo-memo .geo-voir{display:none}
+.geo-memo tr.geo-cache td.retenir span{display:none}
+.geo-memo tr.geo-cache .geo-voir{display:inline-block;min-height:36px;padding:2px 10px;font-size:.85em}
+.geo-titre-etape{margin-bottom:4px!important}
+.geo-consigne{margin:0 0 8px;font-size:.92rem}
+.geo-bascule{margin-bottom:10px;width:100%}
+.geo-bascule[aria-pressed=true]{background:var(--encre)!important;color:#fff}
+.geo-suite{display:grid;place-content:center;text-align:center;width:100%;min-height:48px;margin-top:10px;padding:8px;border-radius:12px;background:#342950!important;color:#fff!important;font-weight:700;text-decoration:none;border:0!important}
+.geo-retour{display:inline-flex;align-items:center;min-height:44px;margin-bottom:6px}
+.expl.geo-enregistre{background:#eef0f4}
+/* texte agrandi ou écran étroit : la ligne se lit de haut en bas plutôt que de couper les mots */
+.geo-pilote{container-type:inline-size}
+@container (max-width: 19em){
+  .geo-memo,.geo-memo tbody,.geo-memo tr,.geo-memo td{display:block;width:auto!important}
+  .geo-memo td.retenir{padding:6px 0 0;border-bottom:0}
+  .geo-memo td.explique{padding:0 0 6px}
+}
+.geo-planisphere{position:relative;max-width:36rem;margin:.5rem auto;aspect-ratio:360/150}
+.geo-planisphere img{display:block;width:100%;height:100%}
+.geo-pilote .geo-point{position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-50%);border-radius:50%;min-height:0;width:clamp(17px,5.4vw,27px);aspect-ratio:1;padding:0;background:#342950;color:white;border:1px solid white;font-size:.7rem;line-height:1}
+.geo-pilote .geo-point:focus-visible{z-index:1}
+.geo-legende{columns:2;padding-inline-start:1.75rem}
+.geo-cible{font-weight:750}
+.geo-pilote textarea{display:block;width:100%;margin:.3rem 0 .6rem;font:inherit;border:1px solid #bba8d1;border-radius:8px;padding:.5rem}
+.geo-pilote .graphique li{grid-template-columns:5em minmax(0,1fr) 2em}
+.geo-planisphere .geo-traits{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;fill:none;stroke:#342950;stroke-width:1}
+.geo-choix-points{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}
+.geo-choix-points button{padding:2px}
+.geo-mini{min-inline-size:0;margin:0 0 .65rem;padding:5px;border:1px solid var(--trait)}
+.geo-mini button{margin:2px;max-width:100%}

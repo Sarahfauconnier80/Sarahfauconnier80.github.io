@@ -72,9 +72,10 @@ function miniatureFlashLearningB(f,suite){
   ouvrirDialogueLearningB('<div class="stack"><h2 id="lb-modal-title">⚡ Petit défi mémoire</h2><h1>'+esc(f.question)+'</h1>'
     +choix+'<div role="status"></div>'+bLearning('Passer','passer','quiet')+'</div>',actions);
 }
-function choisirBrouillonChapitre(id){
+function choisirBrouillonChapitre(id,autonome){
   return Object.values(brouillonsQuiz()).filter(function(b){
-    return b.session.meta&&b.session.meta.id===id;
+    /* autonome précisé : un test autonome ne reprend pas un entraînement, et inversement */
+    return b.session.meta&&b.session.meta.id===id&&(autonome===undefined||Boolean(b.session.autonome)===autonome);
   }).sort(function(a,b){
     function part(x){return x.session.reponses.length/x.session.total;}
     return Number(b.session.mode==='reprise')-Number(a.session.mode==='reprise')||part(b)-part(a);
@@ -199,10 +200,10 @@ function vueLearningB(meta,d,etape){
 }
 
 function afficherResultatLearningB(S,arret,n,gain,reste,reprise){
-  var respiration=S.meta.id===PILOTE_LEARNING;
+  var respiration=S.meta.id===PILOTE_LEARNING, geo=estPiloteGeo(S.meta.id), correctionGeo=geo&&S.mode==='reprise';
   var h=enteteLearningB('fiche',false,respiration?undefined:titreRevisionSemaine(S.meta))+'<section class="center stack lb-resultat sd-resultat-b">'
     +(gain.jeton?'<img class="lb-coin" src="assets/stardust-piece.svg" alt="" width="56" height="56">':'<div class="big" aria-hidden="true">⭐</div>')
-    +'<h1>'+S.justes+'/'+n+'</h1><h2 role="status">'+(gain.jeton?'+1 jeton !':esc(encouragementFlow(arret?'pause':S.justes?'bon':'essai')))+'</h2>'
+    +'<h1>'+(correctionGeo?'Mes corrections':S.justes+'/'+n)+'</h1><h2 role="status">'+(gain.jeton?'+1 jeton !':esc(encouragementFlow(arret?'pause':S.justes?'bon':'essai')))+'</h2>'
     /* Les étoiles gagnées se voient tout de suite. Cachées dans « Détails du
        résultat », tout le système de récompense passait inaperçu. */
     +(gain.gagne?'<p class="lb-gain-etoiles"><strong>+'+gain.gagne+' étoile'+(gain.gagne>1?'s':'')+'</strong>'
@@ -220,18 +221,19 @@ function afficherResultatLearningB(S,arret,n,gain,reste,reprise){
   if(gain.gagne||gain.neufs.length)h+='<details><summary>Détails du résultat</summary><p>+'+gain.gagne+' étoiles</p>'
     +gain.neufs.map(function(b){return '<p>'+b.em+' '+esc(b.nom)+'</p>';}).join('')+'</details>';
   if(S.aideConsultee)h+='<p>Test avec consultation de la leçon.</p>';
-  if(S.autonome)h+='<details><summary>Corrections et reformulation</summary><div class="lb-reformulation">'+bilanLearning(S)+'</div></details>';
+  if(S.autonome)h+='<details'+(S.correctionsAuBilan?' open':'')+'><summary>'+(S.d&&S.d.learning?'Corrections et reformulation':'La correction de mon test')+'</summary><div class="lb-reformulation">'+(S.correctionsAuBilan?bilanLearning(S).replace('<details>','<details open>'):bilanLearning(S))+'</div></details>';
   var experts=[];
-  if(!respiration&&!arret&&S.d&&S.mode!=='champion'&&S.mode!=='reprise'&&S.justes/n>=0.6){
+  if(!geo&&!respiration&&!arret&&S.d&&S.mode!=='champion'&&S.mode!=='reprise'&&S.justes/n>=0.6){
     experts=questionsExpertes(S.d);
   }
   if(experts.length>=2)h+='<details><summary>Manche d’approfondissement</summary><p>'+experts.length+' questions. Points doublés.</p>'
     +bLearning('Je tente','experts','secondary')+'</details>';
-  h+=bLearning('Revoir la fiche','fiche','secondary');
-  if(S.meta.id!=='ang-c4')h+=bLearning('Je consolide','consolide','quiet');
+  if(!correctionGeo)h+=bLearning('Revoir la fiche','fiche','secondary');
+  if(!geo&&S.meta.id!=='ang-c4')h+=bLearning('Je consolide','consolide','quiet');
+  if(geo&&!arret&&reprise&&!gain.deja)h+=bLearning('Me le rappeler demain','rappel-geo','quiet')+'<p class="geo-rappel-statut" role="status"></p>';
   APP.innerHTML='<main class="lb-main">'+h+'</main>';
   window.scrollTo(0,0);brancherReglages();
-  var actions={fiche:function(){go('#f-'+S.meta.id);},accueil:function(){go('#plan-jour');},master:function(){go(routeLearning(3));},consolide:function(){go(respiration?routeLearning(4):'#rappel-'+S.meta.id);},
+  var actions={fiche:function(){go('#f-'+S.meta.id);},accueil:function(){go(geo?(S.retour||retourChapitre(S.meta)):'#plan-jour');},'rappel-geo':function(){programmerRappelGeo();},master:function(){go(routeLearning(3));},consolide:function(){go(respiration?routeLearning(4):'#rappel-'+S.meta.id);},
     corriger:function(){SESSION=reprise;afficherQuestion();},
     experts:function(){
       lancer({titre:'Manche d’approfondissement',items:experts.map(function(q){

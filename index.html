@@ -441,6 +441,7 @@ footer{text-align:center;font-size:.78em;color:var(--encre2);margin-top:36px}
 <link rel="stylesheet" href="assets/stardust-learning.css?v=5">
 <link rel="stylesheet" href="assets/learning-b.css?v=51">
 <link rel="stylesheet" href="assets/learning-ivoire.css?v=58">
+<link rel="stylesheet" href="assets/geo-parcours.css?v=1">
 </head>
 <body>
 <div class="wrap" id="app">Chargement...</div>
@@ -449,9 +450,10 @@ footer{text-align:center;font-size:.78em;color:var(--encre2);margin-top:36px}
 <script src="assets/stardust-revision.js?v=39"></script>
 <script src="assets/stardust-quiz-save.js?v=55"></script>
 <script src="assets/stardust-grammaire.js?v=37"></script>
-<script src="assets/stardust-learning.js?v=54"></script>
+<script src="assets/stardust-learning.js?v=20261215geo"></script>
+<script src="assets/geo-parcours.js?v=1"></script>
 <script src="assets/stardust-parcours.js?v=53"></script>
-<script src="assets/learning-b.js?v=56"></script>
+<script src="assets/learning-b.js?v=20261215geo"></script>
 <script src="assets/learning-semaine.js?v=57"></script>
 <script src="assets/learning-theatre.js?v=55"></script>
 <script src="assets/learning-evaluations.js?v=1"></script>
@@ -472,12 +474,22 @@ var MAN=null, CACHE={}, APP=document.getElementById('app');
 function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');}
 function melange(a){var b=a.slice();for(var i=b.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=b[i];b[i]=b[j];b[j]=t;}return b;}
 function chapitreRoute(hash){
-  var m=hash.match(/^#(?:f|e|q|revision|rappel|cours-complet)-(.+)$/);
+  var m=hash.match(/^#(?:f|e|q|revision|rappel|cours-complet|memo|entrainement)-(.+)$/);
   return m?m[1]:/^#learning-respiration-[0-4]$/.test(hash)?PILOTE_LEARNING:null;
 }
 function retourChapitre(meta){
   var state=history.state;
   return state&&state.chapitre===meta.id&&state.origine||'#m-'+meta.matiere;
+}
+function libelleRetour(route){
+  /* le manifeste peut ne pas etre encore charge : on ne casse jamais pour un libelle */
+  if(/^#m-[A-Z]+$/.test(route)){
+    var code=route.slice(3);
+    try{return nomMat(code)||code;}catch(e){return code;}
+  }
+  var noms={'#plan-jour':'Plan du jour','#je-revise':'Je révise','#matieres-learning':'Mes matières',
+    '#recompenses-learning':'Ma progression','#scapin':'Scapin','#x2':'Défi flash','#reprendre':'Tests en pause'};
+  return noms[route]||'Retour';
 }
 function go(h){
   var actuel=location.hash, id=chapitreRoute(h), state=history.state, origine;
@@ -1312,7 +1324,13 @@ function matDe(code){
 }
 
 /* plus le chiffre est petit, plus ca presse */
+function revisionPrioritaireActive(p,f){
+  var x=p.fiches&&p.fiches[f.id];
+  return f.revisionPrioritaire&&jour()>=f.revisionPrioritaire&&(!f.eval||jour()<=f.eval)&&!(x&&x.faitLe>=f.revisionPrioritaire);
+}
 function urgenceDe(p,f){
+  if(revisionPrioritaireActive(p,f))return -1;
+
   var k=quandInterro(f.eval);
   if(k)return k.n;                                   /* 0 aujourd'hui, 1 demain, 2 apres-demain */
   var x=p.fiches&&p.fiches[f.id];
@@ -1333,7 +1351,7 @@ function raisonDe(p,f,k){
 
 /* acquis : l'interro est passee et ca s'est bien passe, ou le score tient tout seul */
 function estAcquis(p,f){
-  if(quandInterro(f.eval))return false;
+  if(revisionPrioritaireActive(p,f)||quandInterro(f.eval)||(estPiloteGeo(f.id)&&p.fiches?.[f.id]?.relance===jour()))return false;
   var x=p.fiches&&p.fiches[f.id];
   if(!x)return false;
   if(x.bilan==='top')return true;        /* « je suis au top » apres l'interro suffit */
@@ -1375,6 +1393,7 @@ function lignePlan(p,f,fait){
      +'<div class="sd-plan-links">'
      +'<a class="sd-plan-revise" href="#f-'+f.id+'">Je révise d’abord</a>'
      +'<a class="sd-plan-test" href="#q-'+f.id+'">Je me teste direct</a>'
+     +(estPiloteGeo(f.id)&&p.fiches?.[f.id]?.relance===jour()?lienRappelGeo():'')
      +'</div></div>';
   }
   return h+'</div>';
@@ -2117,13 +2136,15 @@ function vuePlanRevisions(){
    +'</div>'
    +'<div class="sd-learning"><div class="sd-today">'+cartesRepriseLearning();
   var PLAN=planDuJour(p), scapinJour=Boolean(programmeScapin());
+  var priorite=PLAN.afaire.find(function(f){return revisionPrioritaireActive(p,f);});
 
   h+='<section class="plan sd-plan" aria-labelledby="sdPlanTitle">'
    +'<h2 id="sdPlanTitle">À faire aujourd’hui'
    +'<span class="cpta">'+(PLAN.afaire.length+Number(scapinJour))+' à faire'+'</span></h2>';
+  if(priorite)h+=lignePlan(p,priorite,false);
   if(scapinJour)h+=carteScapin(p,'chap',true);
   if(PLAN.afaire.length){
-    PLAN.afaire.forEach(function(f){h+=lignePlan(p,f,false);});
+    PLAN.afaire.forEach(function(f){if(f!==priorite)h+=lignePlan(p,f,false);});
   }else if(!scapinJour){
     h+='<p class="sd-plan-empty" role="status">'+messagePlanVide(PLAN)+'</p>';
   }
@@ -2229,7 +2250,7 @@ function vuePlanRevisions(){
   });
   /* le rappel d'interro ne doit pas être la toute première chose qu'ils voient :
      on les laisse d'abord voir leur prénom, leurs étoiles et leur rang. */
-  if(!estProgression&&!APP.dataset.actualisationPlan)ouvrirBilanAccueil(p);
+  if(!estProgression&&!APP.dataset.actualisationPlan&&!priorite)ouvrirBilanAccueil(p);
   brancherAbandonRespiration();
   var bp=document.getElementById('envBilan'); if(bp)bp.onclick=envoyerBilan;
   var cj=document.getElementById('cjeux'); if(cj)cj.onclick=function(){go('#jeux');};
@@ -2343,8 +2364,8 @@ function vueMatiere(code){
      +caseFaite(f.id,fait)+'</div>'
      +(fait?'<div class="faitbar">✓ C’est fait. '+esc(motFait(f.id))+'</div>':'')
      +(k?'<div class="interbar"'+(fait?' style="display:none"':'')+'>'+esc(consigneDe(f,k))+'</div>':'')
-     +'<div class="sd-subject-actions"><a class="sd-back" href="#f-'+f.id+'" aria-label="Je révise : '+esc(f.titre)+'">Je révise</a>'
-     +'<a class="sd-back" href="#q-'+f.id+'" aria-label="Je me teste : '+esc(f.titre)+'">Je me teste</a></div></article>';
+     +'<div class="sd-subject-actions"><a class="sd-back" href="#f-'+f.id+'" aria-label="Je révise : '+esc(f.titre)+'">'+(estPiloteGeo(f.id)?'Je révise d’abord':'Je révise')+'</a>'
+     +'<a class="sd-back" href="#q-'+f.id+'" aria-label="Je me teste : '+esc(f.titre)+'">'+(estPiloteGeo(f.id)?'Je me teste direct':'Je me teste')+'</a></div></article>';
   });
   APP.innerHTML=h+'</div></main>';
   window.scrollTo(0,0);
@@ -2664,6 +2685,7 @@ function replier(ids){
 }
 
 function rendreFiche(meta,d,complet){
+  if(!complet&&estPiloteGeo(meta.id))return vueDecouvreGeo(meta,d);
   if(!complet&&meta.id==='ang-vocabbox')return vueVocabBoxLearning(meta,d);
   if(!complet&&estLearningBChapitre(meta.id))return vueRevisionSemaine(meta,d,'chapitre');
   if(meta.id===PILOTE_LEARNING)return vueLearningB(meta,d,0);
@@ -2922,7 +2944,8 @@ function charger(id){
 /* --- session sur un chapitre --- */
 function vueQcm(id){
   stopVoix();
-  var reprise=choisirBrouillonChapitre(id);
+  var geo=estPiloteGeo(id);
+  var reprise=choisirBrouillonChapitre(id,geo?true:undefined);
   if(reprise){reprendreQuiz(reprise.session.id);return;}
   var meta=MAN.fiches.filter(function(f){return f.id===id;})[0];
   if(!meta)return go('');
@@ -2935,7 +2958,7 @@ function vueQcm(id){
       APP.innerHTML='<div class="hero"><h1>Pas encore de QCM</h1></div>';return;
     }
     var items=d.qcm.map(function(q,i){return {fid:id,d:d,qi:i,meta:meta};});
-    lancer({titre:d.titre, items:selectionQuiz(items,d,lire()), mode:'chapitre', meta:meta, d:d});
+    lancer({titre:d.titre, items:geo?selectionEvaluationGeo(items,d):selectionQuiz(items,d,lire()), mode:'chapitre', meta:meta, d:d, autonome:geo, correctionsAuBilan:geo, retour:geo?retourChapitre(meta):undefined});
   }).catch(function(){if(location.hash===route)go(retourChapitre(meta));});
 }
 
@@ -3078,7 +3101,8 @@ function creerSessionQuiz(cfg){
            serie:0, serieMax:0, bonusSerie:0, paliersVus:{},
            racine:cfg.racine||{erreurs:new Set(),reprises:new Set(),corrigees:new Set(),total:cfg.items.length},
            corrections:[], etoilesReprise:0, reponses:new Set(),
-           autonome:Boolean(cfg.d&&cfg.d.learning&&cfg.mode==='chapitre'), correctionsLearning:[],
+           autonome:Boolean(cfg.autonome||cfg.d&&cfg.d.learning&&cfg.mode==='chapitre'), correctionsLearning:[],
+           correctionsAuBilan:Boolean(cfg.correctionsAuBilan), entrainement:Boolean(cfg.entrainement),
            total:cfg.items.length, mode:cfg.mode, meta:cfg.meta, d:cfg.d, retour:cfg.retour||''};
 }
 function lancer(cfg){
@@ -3108,6 +3132,10 @@ function afficherQuestion(){
    +(S.autonome?'':'<span>'+(S.serie>=2?'<span class="serie'+(S.serie>=5?' chaude':'')+'" id="chipSerie">\u{1F525} '+S.serie+'</span> ':'')
      +'✅ '+S.justes+'</span>')+'</div>'
    +'<div class="carteq'+(S.autonome?' sd-learning-autonome':'')+(pilote?' sd-grammar-quiz'+(themeDe(lire())[0]==='creme'?' sd-learning-qcm':''):'')+'" id="cq" style="--sd-school-color:'+couleurMat(it.meta.matiere)+'">';
+  }
+  if(S.mode==='reprise'&&it.origine&&S.meta&&estPiloteGeo(S.meta.id)){
+    var original=it.origine.q||it.origine.d.qcm[it.origine.qi];
+    h+='<p class="feedback">À retenir · '+esc(original.e||'')+'</p>';
   }
   h+='<div class="quiz-lecon-actions"><button type="button" id="revoirLeconQuiz" class="'+(quizB?'secondary':'sd-back')+'">Revoir la leçon</button></div>';
   if(S.mode==='x2'&&S.pos===0)h+='<small>Environ 2 à 3 minutes</small><a href="#defi">Défi toutes matières</a>';
@@ -3312,6 +3340,7 @@ function corriger(cq,q,it,restauration){
   ex.setAttribute('role','status');
   ex.innerHTML='<b>'+esc(mot)+'</b>'+sol+esc(q.e||'');
   cq.classList.add(bon?'ok':'ko');
+  if(S.correctionsAuBilan&&S.mode!=='reprise')masquerCorrectionGeo(cq);
   if(!restauration){
     if(it.vkey)majV(it.fid, it.vkey, bon); else majQ(it.fid, it.qi, bon);
     if(it.flashCle){var profilFlash=lire();traceFlashLangues(profilFlash,it,bon);ecrire(profilFlash);}
@@ -3704,7 +3733,7 @@ function router(){
   var vieux=document.getElementById('rappel'); if(vieux&&vieux.parentNode)vieux.parentNode.removeChild(vieux);
   var h=(location.hash||'').replace(/^#/,'');
   document.getElementById('retour-test-lecon')?.remove();
-  document.body.classList.toggle('learning-ivoire',!!QUI&&/^(?:je-revise$|matieres-learning$|plan-jour$|recompenses-learning$|qui$|mon-profil$|preferences$|sauvegarde$|cartable$|emploi-du-temps$|decodage$|scapin$|lecon-quiz-|bilan$|x2$|reprendre(?:-|$)|defi|dico-|[fqme]-|learning-|revision-|rappel-|cours-complet-)/.test(h));
+  document.body.classList.toggle('learning-ivoire',!!QUI&&/^(?:je-revise$|matieres-learning$|plan-jour$|recompenses-learning$|qui$|mon-profil$|preferences$|sauvegarde$|cartable$|emploi-du-temps$|decodage$|scapin$|lecon-quiz-|bilan$|x2$|reprendre(?:-|$)|defi|dico-|[fqme]-|learning-|revision-|rappel-|cours-complet-|memo-geo-c1$|entrainement-geo-c1$)/.test(h));
   if(!QUI){vueBienvenue();return;}
   if(h==='suivi'){vueSuivi();return;}
   if(h==='qui'){vueParametres();return;}
@@ -3715,6 +3744,14 @@ function router(){
   if(h==='emploi-du-temps'){vuePlanning();return;}
   if(h==='cartable'){vueCartable();return;}
   if(h==='decodage'){vueDecodage();return;}
+  var etapeGeo=h.match(/^(memo|entrainement)-(.+)$/);
+  if(etapeGeo&&estPiloteGeo(etapeGeo[2])){
+    if(etapeGeo[1]==='entrainement'){vueEntrainementGeo(etapeGeo[2]);return;}
+    var ficheGeo=MAN.fiches.find(function(f){return f.id===etapeGeo[2];});
+    charger(ficheGeo.id).then(function(d){if(location.hash==='#'+h)vueMemoriseGeo(ficheGeo,d);})
+      .catch(function(){go('#m-'+ficheGeo.matiere);});
+    return;
+  }
   var semaine=h.match(/^(revision|rappel|cours-complet)-(.+)$/);
   if(semaine&&estLearningBChapitre(semaine[2])){
     if(semaine[1]==='cours-complet'){vueFiche(semaine[2],true);return;}
